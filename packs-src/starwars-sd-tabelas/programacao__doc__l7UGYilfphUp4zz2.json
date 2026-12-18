@@ -1,0 +1,125 @@
+{
+  "folder": "5b2tXhQFyUsxFcvl",
+  "name": "Programação",
+  "_id": "l7UGYilfphUp4zz2",
+  "img": "systems/olddragon2e/assets/icons/d6.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        30
+      ],
+      "drawn": false,
+      "_id": "EWjsIsiegqbAdEAd",
+      "name": "",
+      "description": "Hangar civil · Mecânica 80% · Astrografia 75% · Computação 70% · Segurança 35% · Pilotagem 20% · Diagnóstico 80%",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!l7UGYilfphUp4zz2.EWjsIsiegqbAdEAd"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        31,
+        50
+      ],
+      "drawn": false,
+      "_id": "60pertQouMqraP7v",
+      "name": "",
+      "description": "Estaleiro · Mecânica 85% · Astrografia 50% · Computação 50% · Segurança 20% · Pilotagem 15% · Diagnóstico 95%",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!l7UGYilfphUp4zz2.60pertQouMqraP7v"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        65
+      ],
+      "drawn": false,
+      "_id": "hmjVo7RBI7uUOZB4",
+      "name": "",
+      "description": "Nave de exploração · Mecânica 75% · Astrografia 90% · Computação 70% · Segurança 20% · Pilotagem 25% · Diagnóstico 80%",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!l7UGYilfphUp4zz2.hmjVo7RBI7uUOZB4"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        66,
+        80
+      ],
+      "drawn": false,
+      "_id": "jgPw5HRUZrGc243W",
+      "name": "",
+      "description": "Alfândega imperial · Mecânica 60% · Astrografia 50% · Computação 85% · Segurança 50% · Pilotagem 15% · Diagnóstico 80%",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!l7UGYilfphUp4zz2.jgPw5HRUZrGc243W"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        81,
+        90
+      ],
+      "drawn": false,
+      "_id": "ZtVz3QvYCcu1MhAh",
+      "name": "",
+      "description": "Esquadrão de caça · Mecânica 75% · Astrografia 70% · Computação 50% · Segurança 20% · Pilotagem 40% · Diagnóstico 80%",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!l7UGYilfphUp4zz2.ZtVz3QvYCcu1MhAh"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "_id": "RNm4y1KdfIimPUfr",
+      "name": "",
+      "description": "Oficina de sucata · Mecânica 75% · Astrografia 50% · Computação 50% · Segurança 20% · Pilotagem 15% · Diagnóstico 95%",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!l7UGYilfphUp4zz2.RNm4y1KdfIimPUfr"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "formula": "1d100",
+  "sort": 1400000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!l7UGYilfphUp4zz2"
+}

@@ -1,0 +1,157 @@
+{
+  "folder": "5b2tXhQFyUsxFcvl",
+  "name": "Personalidade e memória",
+  "_id": "oTVarJfrwpBNoWZk",
+  "img": "systems/olddragon2e/assets/icons/d6.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        15
+      ],
+      "drawn": false,
+      "_id": "9crjvb72aXLdjuT9",
+      "name": "",
+      "description": "Protetor · O que acontece na primeira oportunidade Trava a escotilha antes que um tripulante ferido saia para lutar.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.9crjvb72aXLdjuT9"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        30
+      ],
+      "drawn": false,
+      "_id": "A52lJ60vBxHZ6Al6",
+      "name": "",
+      "description": "Colecionador · O que acontece na primeira oportunidade Oferece uma peça roubada de um caça ainda estacionado no hangar.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.A52lJ60vBxHZ6Al6"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        31,
+        45
+      ],
+      "drawn": false,
+      "_id": "uWZJYckydJB8YOoV",
+      "name": "",
+      "description": "Desconfiado · O que acontece na primeira oportunidade Pede a senha do antigo dono sempre que alguém de uniforme se aproxima.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.uWZJYckydJB8YOoV"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        46,
+        60
+      ],
+      "drawn": false,
+      "_id": "EDbDk0VTRM5YJVS8",
+      "name": "",
+      "description": "Teimoso · O que acontece na primeira oportunidade Insiste em desviar a nave para um sinal de socorro gravado anos atrás.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.EDbDk0VTRM5YJVS8"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        61,
+        75
+      ],
+      "drawn": false,
+      "_id": "kxgjK08ojQ6BfHqE",
+      "name": "",
+      "description": "Discreto · O que acontece na primeira oportunidade Apaga o próprio número de série dos registros de atracação.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.kxgjK08ojQ6BfHqE"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        76,
+        85
+      ],
+      "drawn": false,
+      "_id": "5t4PFqMLEdT2vNPE",
+      "name": "",
+      "description": "Competitivo · O que acontece na primeira oportunidade Desafia o computador de bordo a calcular uma rota mais curta.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.5t4PFqMLEdT2vNPE"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        86,
+        95
+      ],
+      "drawn": false,
+      "_id": "PstoUE7MbW8eBuFa",
+      "name": "",
+      "description": "Ressentido · O que acontece na primeira oportunidade Reconhece a voz de quem o vendeu como sucata e exige uma explicação.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.PstoUE7MbW8eBuFa"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        96,
+        100
+      ],
+      "drawn": false,
+      "_id": "BWDUwCrGCzIJSyDE",
+      "name": "",
+      "description": "Curioso · O que acontece na primeira oportunidade Reproduz parte de uma conversa secreta e pede ajuda para decifrar o resto.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!oTVarJfrwpBNoWZk.BWDUwCrGCzIJSyDE"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "formula": "1d100",
+  "sort": 1600000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!oTVarJfrwpBNoWZk"
+}

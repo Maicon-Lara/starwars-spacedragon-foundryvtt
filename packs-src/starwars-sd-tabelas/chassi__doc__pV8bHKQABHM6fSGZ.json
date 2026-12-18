@@ -1,0 +1,125 @@
+{
+  "folder": "5b2tXhQFyUsxFcvl",
+  "name": "Chassi",
+  "_id": "pV8bHKQABHM6fSGZ",
+  "img": "systems/olddragon2e/assets/icons/d6.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        10
+      ],
+      "drawn": false,
+      "_id": "WigmSEhBVz0BLRLk",
+      "name": "",
+      "description": "C1 · CP 15 · DV 3 · PV fixos 12 · Movimento 6 m · Espaços 6",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!pV8bHKQABHM6fSGZ.WigmSEhBVz0BLRLk"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        11,
+        45
+      ],
+      "drawn": false,
+      "_id": "SSChRaRosjAgKAJp",
+      "name": "",
+      "description": "R2 · CP 14 · DV 2+2 · PV fixos 10 · Movimento 6 m · Espaços 5",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!pV8bHKQABHM6fSGZ.SSChRaRosjAgKAJp"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        46,
+        55
+      ],
+      "drawn": false,
+      "_id": "6mAmFoXM2kIwCVM9",
+      "name": "",
+      "description": "R3 · CP 14 · DV 2+2 · PV fixos 10 · Movimento 6 m · Espaços 5",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!pV8bHKQABHM6fSGZ.6mAmFoXM2kIwCVM9"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        56,
+        70
+      ],
+      "drawn": false,
+      "_id": "iS0AWH2SFb6w7Dij",
+      "name": "",
+      "description": "R4 · CP 15 · DV 3 · PV fixos 12 · Movimento 6 m · Espaços 4",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!pV8bHKQABHM6fSGZ.iS0AWH2SFb6w7Dij"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        71,
+        90
+      ],
+      "drawn": false,
+      "_id": "abpv06ZbS0aNyGqc",
+      "name": "",
+      "description": "R5 · CP 13 · DV 2 · PV fixos 8 · Movimento 6 m · Espaços 4",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!pV8bHKQABHM6fSGZ.abpv06ZbS0aNyGqc"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "_id": "83hSi8bt6uanJbbh",
+      "name": "",
+      "description": "BB · CP 14 · DV 2 · PV fixos 8 · Movimento 12 m · Espaços 3",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!pV8bHKQABHM6fSGZ.83hSi8bt6uanJbbh"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "formula": "1d100",
+  "sort": 1300000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!pV8bHKQABHM6fSGZ"
+}

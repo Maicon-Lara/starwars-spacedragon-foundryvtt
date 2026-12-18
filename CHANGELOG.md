@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.54.0 — Droides astromecânicos
+
+O Mestre pode gerar um ajudante na lista de Atores. A ficha inclui programas com testes percentuais, módulos e personalidade. O diário traz as regras opcionais e o compêndio de tabelas inclui quatro tabelas em 1d100.
+
+A interface ainda precisa de validação em uma mesa do Foundry VTT.
+
 ## 1.53.0 — os Pontos de Força seguem a regra
 
 O painel de Pontos de Força foi conferido contra a regra do cofre, e cinco

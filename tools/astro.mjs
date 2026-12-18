@@ -1,0 +1,38 @@
+﻿import { readFileSync, writeFileSync } from "node:fs";
+
+const md = readFileSync(new URL("./astromecanicos.md", import.meta.url), "utf8").replaceAll("\r","");
+const rows = block => block.split("\n").filter(s => s.startsWith("|") && !s.startsWith("|---"))
+  .map(s => s.slice(1,-1).split("|").map(v => v.trim()));
+const parts = md.split(/^### \d\. /m).slice(1,5);
+export const tabelasAstro = parts.map(part => {
+  const [head,...data] = rows(part.split(/^## /m)[0]);
+  let next = 1;
+  const resultados = data.map(([interval,...values]) => {
+    const range = interval.split("–").map(Number);
+    if (range[0] !== next || range[1] < next) throw Error(interval);
+    next = range[1]+1;
+    return {range, values, text: values.map((v,i) => i ? head[i+1]+" "+v : v).join(" · ")};
+  });
+  if (next !== 101) throw Error("Tabela incompleta");
+  return {nome: part.split("\n")[0], pasta:"Astromecânicos", formula:"1d100", resultados};
+});
+writeFileSync(new URL("../starwars-sd-module/module/astro-dados.js", import.meta.url),
+  "// Gerado por tools/astro.mjs\nexport default "+JSON.stringify(tabelasAstro.map(t=>t.resultados.map(({range,values})=>[...range,...values])),null,2)+";\n");
+
+function html(text) {
+  return text.trim().split(/\n\s*\n/).map(block => {
+    if (block.startsWith("|")) return "<table>"+rows(block).map((row,i)=>{
+      const tag = i ? "td":"th";
+      return "<tr>"+row.map(v=>"<"+tag+">"+v+"</"+tag+">").join("")+"</tr>";
+    }).join("")+"</table>";
+    return "<p>"+block.replace(/^### (.*)$/gm,"<strong>$1</strong>").replace(/^> ?/gm,"")
+      .replace(/\[!info\] /g,"").replace(/\[\[([^\]]+)\]\]/g,(_,v)=>v.split("|").pop().replace(/^(SW-SUP-|SD-\d+-)/,"").replace(/[-_]/g," "))
+      .replace(/\*\*(.*?)\*\*/g,"<strong>$1</strong>").replace(/\*(.*?)\*/g,"<em>$1</em>").replaceAll("\n","<br>")+"</p>";
+  }).join("");
+}
+const [intro,...sections] = md.split("\n# Droides astromecânicos")[1].trim().split(/^## /m);
+export const astroJournal = {title:"Droides astromecânicos", pages:[
+  {title:"Companheiros da tripulação",content:html(intro)+"<p>O Mestre pode usar <strong>Gerar astromecânico</strong> na lista de Atores. Abra Astromecânico na ficha de ajudante para consultar os módulos e testar programas. As quatro tabelas também estão no compêndio de Tabelas.</p>"},
+  ...sections.map(s=>({title:s.split("\n")[0],content:html(s.slice(s.indexOf("\n")).trim())}))
+]};
+

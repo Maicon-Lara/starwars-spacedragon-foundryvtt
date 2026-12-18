@@ -119,3 +119,6 @@ Hooks.once("ready", () => {
 
   game.starwarsSD = {};
 });
+
+import { registrarAstro } from "./astro.js";
+registrarAstro();

@@ -1,0 +1,189 @@
+{
+  "folder": "5b2tXhQFyUsxFcvl",
+  "name": "Módulos instalados",
+  "_id": "IJBVSv1jHtsxghC6",
+  "img": "systems/olddragon2e/assets/icons/d6.svg",
+  "description": "",
+  "results": [
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        1,
+        15
+      ],
+      "drawn": false,
+      "_id": "ssnXk94VKxJ3I0gF",
+      "name": "",
+      "description": "Soldador a arco · Espaços 1 · Efeito Permite soldar placas e vedar fissuras com material adequado.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.ssnXk94VKxJ3I0gF"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        16,
+        28
+      ],
+      "drawn": false,
+      "_id": "ZClc65JupJuJOHtl",
+      "name": "",
+      "description": "Projetor holográfico · Espaços 1 · Efeito Grava e projeta mensagens sem precisar de um terminal.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.ZClc65JupJuJOHtl"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        29,
+        40
+      ],
+      "drawn": false,
+      "_id": "iYDgOLfjuexW5imw",
+      "name": "",
+      "description": "Compartimento oculto · Espaços 1 · Efeito Esconde um objeto do tamanho de um sabre de luz de uma inspeção visual.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.iYDgOLfjuexW5imw"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        41,
+        50
+      ],
+      "drawn": false,
+      "_id": "p7YJzADJzAWwEVZu",
+      "name": "",
+      "description": "Serra circular · Espaços 1 · Efeito Corta chapas leves ou ataca por contato a +1 (1d6), no lugar da descarga.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.p7YJzADJzAWwEVZu"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        51,
+        60
+      ],
+      "drawn": false,
+      "_id": "GjxqKuUfn4IJQ00r",
+      "name": "",
+      "description": "Extintor · Espaços 1 · Efeito Apaga um foco de incêndio ao alcance em uma ação. Recarregue após o uso.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.GjxqKuUfn4IJQ00r"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        61,
+        68
+      ],
+      "drawn": false,
+      "_id": "hKxPrr1Z1VBZtrLB",
+      "name": "",
+      "description": "Lançador de óleo · Espaços 1 · Efeito Cobre 3 m de piso. Quem correr ali testa DES para não cair. Uma aplicação por recarga.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.hKxPrr1Z1VBZtrLB"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        69,
+        78
+      ],
+      "drawn": false,
+      "_id": "nBi44QCSxbMKjJfW",
+      "name": "",
+      "description": "Decodificador imperial · Espaços 1 · Efeito +10 pontos percentuais em Segurança contra sistemas imperiais.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.nBi44QCSxbMKjJfW"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        79,
+        88
+      ],
+      "drawn": false,
+      "_id": "iySKi2wCO5Sxn6r8",
+      "name": "",
+      "description": "Sensores aprimorados · Espaços 1 · Efeito +10 pontos percentuais em Diagnóstico, até 95%.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.iySKi2wCO5Sxn6r8"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        89,
+        95
+      ],
+      "drawn": false,
+      "_id": "st3EMXnQAmsetmWh",
+      "name": "",
+      "description": "Propulsores · Espaços 2 · Efeito Voa 6 m por rodada por até três rodadas entre recargas.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.st3EMXnQAmsetmWh"
+    },
+    {
+      "type": "text",
+      "weight": 1,
+      "range": [
+        96,
+        100
+      ],
+      "drawn": false,
+      "_id": "td74xdBj0LKecUbZ",
+      "name": "",
+      "description": "Blindagem reforçada · Espaços 2 · Efeito +2 ao CP. Anote o total na ficha.",
+      "documentUuid": null,
+      "flags": {},
+      "img": "systems/olddragon2e/assets/icons/d6.svg",
+      "_key": "!tables.results!IJBVSv1jHtsxghC6.td74xdBj0LKecUbZ"
+    }
+  ],
+  "replacement": true,
+  "displayRoll": true,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "formula": "1d100",
+  "sort": 1500000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!tables!IJBVSv1jHtsxghC6"
+}

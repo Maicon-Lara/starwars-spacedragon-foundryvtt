@@ -1,0 +1,209 @@
+{
+  "folder": null,
+  "name": "Droides astromecânicos",
+  "_id": "3u80fsQQrDw3r5P0",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Companheiros da tripulação",
+      "type": "text",
+      "_id": "AEMECIIDQ2RK4AxN",
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><div class=\"abertura\"><div class=\"n\">11</div><h1>Droides astromecânicos</h1><p class=\"epigrafe\">Uma oficina sobre rodas.</p></div><p>Regra opcional de cenário<br>O astromecânico é um <strong>companheiro da tripulação</strong>. Tem ficha própria, cumpre ordens e melhora quando a equipe encontra peças ou programas. Não recebe classe, nível ou XP.</p><p>Para colocar um droide em cena agora, use o R2 K7 ou role nas quatro tabelas abaixo. Para montar um modelo sob encomenda, escolha os resultados.</p><p>O Mestre pode usar <strong>Gerar astromecânico</strong> na lista de Atores. Abra Astromecânico na ficha de ajudante para consultar os módulos e testar programas. As quatro tabelas também estão no compêndio de Tabelas.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.342",
+        "systemId": "olddragon2e",
+        "systemVersion": "This is auto replaced",
+        "createdTime": 0,
+        "modifiedTime": 0,
+        "lastModifiedBy": "starwarssdbuild1",
+        "exportSource": null
+      },
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.AEMECIIDQ2RK4AxN"
+    },
+    {
+      "sort": 200000,
+      "name": "Gerador de astromecânicos",
+      "type": "text",
+      "_id": "ABcTDGpUoEx25r3e",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><p>Role <strong>1d100 por tabela</strong>, lendo 00 como 100. As duas primeiras rolagens definem o que ele sabe fazer. A terceira equipa o chassi. A última dá ao Mestre uma pista de como interpretá-lo.</p><p><strong>1. Chassi</strong></p><table><tr><th>1d100</th><th>Série</th><th>CP</th><th>DV</th><th>PV fixos</th><th>Movimento</th><th>Espaços</th></tr><tr><td>01–10</td><td>C1</td><td>15</td><td>3</td><td>12</td><td>6 m</td><td>6</td></tr><tr><td>11–45</td><td>R2</td><td>14</td><td>2+2</td><td>10</td><td>6 m</td><td>5</td></tr><tr><td>46–55</td><td>R3</td><td>14</td><td>2+2</td><td>10</td><td>6 m</td><td>5</td></tr><tr><td>56–70</td><td>R4</td><td>15</td><td>3</td><td>12</td><td>6 m</td><td>4</td></tr><tr><td>71–90</td><td>R5</td><td>13</td><td>2</td><td>8</td><td>6 m</td><td>4</td></tr><tr><td>91–100</td><td>BB</td><td>14</td><td>2</td><td>8</td><td>12 m</td><td>3</td></tr></table><p><strong>Ficha comum</strong> — Robótico pequeno, JP 15, Moral 90%. FOR 8, DES 12, CON 14, INT 12, CIE 16, COM 6. Uma descarga elétrica por contato +1 (1d4). Comunica-se em binário e exibe mensagens em terminais compatíveis. A carcaça já está incluída no CP.</p><p>Todo chassi vem com conector de dados, manipulador simples e ferramentas de manutenção básica. Esses itens não ocupam espaços. Para desativação, use <strong>Serviçal</strong>, conforme Classes.</p><p><strong>2. Programação</strong></p><p>A oficina que empregava o droide determina os programas instalados. Copie a linha inteira. Os valores são chances de sucesso em 1d100.</p><table><tr><th>1d100</th><th>Procedência</th><th>Mecânica</th><th>Astrografia</th><th>Computação</th><th>Segurança</th><th>Pilotagem</th><th>Diagnóstico</th></tr><tr><td>01–30</td><td>Hangar civil</td><td>80%</td><td>75%</td><td>70%</td><td>35%</td><td>20%</td><td>80%</td></tr><tr><td>31–50</td><td>Estaleiro</td><td>85%</td><td>50%</td><td>50%</td><td>20%</td><td>15%</td><td>95%</td></tr><tr><td>51–65</td><td>Nave de exploração</td><td>75%</td><td>90%</td><td>70%</td><td>20%</td><td>25%</td><td>80%</td></tr><tr><td>66–80</td><td>Alfândega imperial</td><td>60%</td><td>50%</td><td>85%</td><td>50%</td><td>15%</td><td>80%</td></tr><tr><td>81–90</td><td>Esquadrão de caça</td><td>75%</td><td>70%</td><td>50%</td><td>20%</td><td>40%</td><td>80%</td></tr><tr><td>91–100</td><td>Oficina de sucata</td><td>75%</td><td>50%</td><td>50%</td><td>20%</td><td>15%</td><td>95%</td></tr></table><p>Os <strong>80% de Mecânica</strong> do hangar civil seguem o mecânico contratado de Aventuras Espaciais, que usa a chance do Cientista de 1º nível em Classes. As outras distribuições são propostas para este suplemento.</p><p><strong>3. Módulos instalados</strong></p><p>Role uma vez por módulo até preencher o chassi. Repita resultados duplicados ou que excedam o espaço restante. Para gerar um droide usado incompleto, deixe o último espaço livre antes de começar.</p><table><tr><th>1d100</th><th>Módulo</th><th>Espaços</th><th>Efeito</th></tr><tr><td>01–15</td><td>Soldador a arco</td><td>1</td><td>Permite soldar placas e vedar fissuras com material adequado.</td></tr><tr><td>16–28</td><td>Projetor holográfico</td><td>1</td><td>Grava e projeta mensagens sem precisar de um terminal.</td></tr><tr><td>29–40</td><td>Compartimento oculto</td><td>1</td><td>Esconde um objeto do tamanho de um sabre de luz de uma inspeção visual.</td></tr><tr><td>41–50</td><td>Serra circular</td><td>1</td><td>Corta chapas leves ou ataca por contato a +1 (1d6), no lugar da descarga.</td></tr><tr><td>51–60</td><td>Extintor</td><td>1</td><td>Apaga um foco de incêndio ao alcance em uma ação. Recarregue após o uso.</td></tr><tr><td>61–68</td><td>Lançador de óleo</td><td>1</td><td>Cobre 3 m de piso. Quem correr ali testa DES para não cair. Uma aplicação por recarga.</td></tr><tr><td>69–78</td><td>Decodificador imperial</td><td>1</td><td>+10 pontos percentuais em Segurança contra sistemas imperiais.</td></tr><tr><td>79–88</td><td>Sensores aprimorados</td><td>1</td><td>+10 pontos percentuais em Diagnóstico, até 95%.</td></tr><tr><td>89–95</td><td>Propulsores</td><td>2</td><td>Voa 6 m por rodada por até três rodadas entre recargas.</td></tr><tr><td>96–100</td><td>Blindagem reforçada</td><td>2</td><td>+2 ao CP. Anote o total na ficha.</td></tr></table><p>Reabasteça os consumíveis numa oficina ou com suprimentos adequados a bordo. Módulos iguais não se acumulam.</p><p><strong>4. Personalidade e memória</strong></p><table><tr><th>1d100</th><th>Traço</th><th>O que acontece na primeira oportunidade</th></tr><tr><td>01–15</td><td>Protetor</td><td>Trava a escotilha antes que um tripulante ferido saia para lutar.</td></tr><tr><td>16–30</td><td>Colecionador</td><td>Oferece uma peça roubada de um caça ainda estacionado no hangar.</td></tr><tr><td>31–45</td><td>Desconfiado</td><td>Pede a senha do antigo dono sempre que alguém de uniforme se aproxima.</td></tr><tr><td>46–60</td><td>Teimoso</td><td>Insiste em desviar a nave para um sinal de socorro gravado anos atrás.</td></tr><tr><td>61–75</td><td>Discreto</td><td>Apaga o próprio número de série dos registros de atracação.</td></tr><tr><td>76–85</td><td>Competitivo</td><td>Desafia o computador de bordo a calcular uma rota mais curta.</td></tr><tr><td>86–95</td><td>Ressentido</td><td>Reconhece a voz de quem o vendeu como sucata e exige uma explicação.</td></tr><tr><td>96–100</td><td>Curioso</td><td>Reproduz parte de uma conversa secreta e pede ajuda para decifrar o resto.</td></tr></table><p><strong>Designação rápida.</strong> Junte a série a uma letra escolhida pelo grupo e ao algarismo das unidades da última rolagem. Um R2 com resultado 57 e letra K vira <strong>R2-K7</strong>.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.342",
+        "systemId": "olddragon2e",
+        "systemVersion": "This is auto replaced",
+        "createdTime": 0,
+        "modifiedTime": 0,
+        "lastModifiedBy": "starwarssdbuild1",
+        "exportSource": null
+      },
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.ABcTDGpUoEx25r3e"
+    },
+    {
+      "sort": 300000,
+      "name": "O droide em jogo",
+      "type": "text",
+      "_id": "iqB7zwukprYsIvir",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><p>Um jogador declara a ordem e faz as rolagens. O Mestre interpreta a resposta. Uma ordem simples pode ser dada ao falar. O droide age na vez de quem o comanda, com um movimento e uma ação por rodada, mesmo que receba ordens de vários tripulantes. Sem outra instrução, continua a tarefa anterior.</p><p><strong>Quando rolar</strong></p><p>Se houver acesso, ferramentas e tempo para uma tarefa rotineira, ela funciona. Se houver risco, role <strong>1d100 igual ou abaixo da programação</strong>. Escolha uma única programação pelo obstáculo principal. Uma falha consome a ação. Fora de combate, só repita se mudar a abordagem ou aceitar um custo, como perder tempo enquanto uma patrulha se aproxima.</p><p>- <strong>Mecânica</strong> substitui Operar Máquinas para operar ou reparar equipamentos. Soldar uma ruptura exige soldador e material.<br>- <strong>Astrografia</strong> calcula uma rota desconhecida com dados disponíveis. Seguir uma rota válida armazenada é rotina.<br>- <strong>Computação</strong> recupera registros corrompidos e opera interfaces desconhecidas.<br>- <strong>Segurança</strong> contorna bloqueios. Abrir uma porta protegida exige apenas Segurança. Uma porta destrancada e emperrada exige Mecânica.<br>- <strong>Pilotagem</strong> permite assumir os controles em emergência, usando os limites da nave.<br>- <strong>Diagnóstico</strong> identifica a causa de um defeito oculto. Se a avaria já for conhecida, vá direto ao reparo.</p><p><strong>Em combate espacial</strong>, o droide conectado pode ocupar Engenharia. Use Mecânica na ação de reparar de Combate Tatico de Naves. Um sucesso remove uma avaria ou recupera 1d10 PV da nave. O droide usa a ação do posto. A tripulação não ganha um segundo reparo pelo mesmo posto na rodada.</p><p><strong>Autonomia</strong></p><p>Ordens comuns dispensam teste. Quando houver conflito, faça um teste percentual contra a Moral, aplicando apenas a condição mais grave e, se couber, o bônus de proteção.</p><table><tr><th>Situação</th><th>Ajuste em pontos percentuais</th></tr><tr><td>Contraria a personalidade</td><td>−10</td></tr><tr><td>Expõe o droide a dano provável</td><td>−20</td></tr><tr><td>Implica destruição quase certa</td><td>−50</td></tr><tr><td>Protege um companheiro querido</td><td>+20</td></tr></table><p>Limite a chance a 100%. Se falhar, o droide hesita, recusa ou tenta cumprir o objetivo de outro jeito. Não repita a mesma ordem para forçar outra rolagem. Para um Serviçal construído pelo Técnico, preserve a obediência ao criador prevista em <strong>Construir Robô</strong>. Nesse caso, a personalidade afeta a maneira de cumprir a ordem.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.342",
+        "systemId": "olddragon2e",
+        "systemVersion": "This is auto replaced",
+        "createdTime": 0,
+        "modifiedTime": 0,
+        "lastModifiedBy": "starwarssdbuild1",
+        "exportSource": null
+      },
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.iqB7zwukprYsIvir"
+    },
+    {
+      "sort": 400000,
+      "name": "Oficina",
+      "type": "text",
+      "_id": "ZW6YUILHHcRLREsP",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><p><strong>Construção.</strong> Use <em>Construir Robô</em> (2º NT) de Aparatos Tecnologicos e Feitos Cientificos e a coluna Serviçal da tabela T3-2 de Classes. São três sucessos consecutivos em 1d20, uma tentativa por mês. Com A, os sucessos são automáticos em três meses. Com D, conclua em um mês. O Mestre define o custo. Escolha o chassi e os programas conforme as peças disponíveis.</p><p><strong>Recuperação.</strong> A 0 PV, o astromecânico fica inativo. Se o cérebro positrônico estiver intacto, conserva as memórias. Use <em>Reparos Robóticos</em> para o corpo. Cada NT empregado recupera 1d10 PV até o máximo, custa $10.000 na escala do básico e leva 1d10 minutos. Danos ao cérebro exigem o feito específico. Veja Aparatos e Feitos.</p><p><strong>Melhorias.</strong> Em oficina, troque módulos respeitando os espaços. Um programa encontrado pode substituir o percentual de uma habilidade pelo valor da tabela abaixo. Conserve o maior valor. Uma cópia repetida não concede bônus. A equipe pode retirar um programa de um droide recuperado com acesso autorizado ou após vencer a Segurança do aparelho.</p><table><tr><th>Programa</th><th>Básico</th><th>Avançado</th><th>Especializado</th></tr><tr><td>Mecânica</td><td>60%</td><td>75%</td><td>85%</td></tr><tr><td>Astrografia</td><td>50%</td><td>70%</td><td>90%</td></tr><tr><td>Computação</td><td>50%</td><td>70%</td><td>85%</td></tr><tr><td>Segurança</td><td>20%</td><td>35%</td><td>50%</td></tr><tr><td>Pilotagem</td><td>15%</td><td>25%</td><td>40%</td></tr><tr><td>Diagnóstico</td><td>60%</td><td>80%</td><td>95%</td></tr></table></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.342",
+        "systemId": "olddragon2e",
+        "systemVersion": "This is auto replaced",
+        "createdTime": 0,
+        "modifiedTime": 0,
+        "lastModifiedBy": "starwarssdbuild1",
+        "exportSource": null
+      },
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.ZW6YUILHHcRLREsP"
+    },
+    {
+      "sort": 500000,
+      "name": "R2-K7 pronto para jogar",
+      "type": "text",
+      "_id": "brV8MRpOyTdJC0hG",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><p><strong>Rolagens</strong> — 32 (R2), 18 (hangar civil), 09, 21, 36 e 93 (quatro módulos, cinco espaços), 57 (teimoso).</p><p><strong>CP</strong> 14 · <strong>JP</strong> 15 · <strong>PV</strong> 10/10 · <strong>DV</strong> 2+2 · <strong>Movimento</strong> 6 m · <strong>Moral</strong> 90% · <strong>Descarga</strong> +1 (1d4)</p><p><strong>Programas</strong> — Mecânica 80%, Astrografia 75%, Computação 70%, Segurança 35%, Pilotagem 20%, Diagnóstico 80%.</p><p><strong>Módulos</strong> — Soldador, projetor holográfico, compartimento oculto e propulsores. <strong>5/5 espaços</strong>.</p><p>Ao receber a ordem de apagar uma antiga rota de resgate, K7 projeta a imagem de uma piloto desaparecida. A ordem contraria sua personalidade, então sua chance de obedecer cai para 80%. Com 84, ele se recusa e abre o compartimento oculto. Lá dentro está a insígnia da piloto.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.342",
+        "systemId": "olddragon2e",
+        "systemVersion": "This is auto replaced",
+        "createdTime": 0,
+        "modifiedTime": 0,
+        "lastModifiedBy": "starwarssdbuild1",
+        "exportSource": null
+      },
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.brV8MRpOyTdJC0hG"
+    }
+  ],
+  "flags": {},
+  "sort": 1100000,
+  "ownership": {
+    "default": 0
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "_key": "!journal!3u80fsQQrDw3r5P0"
+}

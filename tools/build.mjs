@@ -44,6 +44,7 @@ import { mestreJournal } from "./data/mestre-journal.mjs";
 import { criacaoJournal } from "./data/criacao-journal.mjs";
 import { macros } from "./data/macros.mjs";
 import { CORES_DE_PASTA } from "./data/pastas.mjs";
+import { astroJournal, tabelasAstro } from './astro.mjs';
 import { tabelas } from "./data/tabelas.mjs";
 import { EFEITOS_CRITICOS, templateDoQdV, QDV_ID, QDV_FLAG } from "./data/efeitos-criticos.mjs";
 
@@ -540,6 +541,7 @@ const CAPITULOS = [
     // tanque e os postos.
     "Motores, combustível e gente."],
   [bestiarioJournal, "bestiario", "O que vive lá fora, e o que ele quer de você."],
+  [astroJournal, 'naves', 'Uma oficina sobre rodas.'],
   [mestreJournal, "mestre", "A parte que os jogadores não leem."],
 ];
 
@@ -556,7 +558,7 @@ function buildJournalDocs() {
 function buildTabelasDocs() {
   const docs = [];
   const pastas = new Map();
-  tabelas.forEach((t, i) => {
+  [...tabelas,...tabelasAstro].forEach((t, i) => {
     if (!pastas.has(t.pasta)) {
       const f = folderDoc(t.pasta, "RollTable", "tabelas");
       pastas.set(t.pasta, f);
