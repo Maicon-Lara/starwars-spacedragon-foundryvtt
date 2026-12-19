@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Concussor Amálgamo de Íons Negativos",
+  "type": "weapon",
+  "_id": "puHIpLqR28NPGTCw",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "concussor-amalgamo-de-ions-negativos",
+    "description": "Arsenal Galáctico vol. I, p. 21, por Alexandre Zuin Alegria. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d8.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $80.000. Peso: 2 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nEsta arma, utilizada somente pela Companhia de Caça Intra-Asteroidal, é famosa por sua capacidade de causar dano e, muitas vezes, atordoamento nas presas, sem causar qualquer tipo de ferimento aparente, senso assim perfeita para a caça de seres no intuito da venda de peles.\nEssa propriedade é oriunda de seu Rotator Iônico, que utiliza a eletromagnetividade do ar ou do vácuo para efetuar os disparos.\nQuem quiser adquirir a arma deve encontrála, ou melhor, tirá-la à força de membros da Companhia (você pode também se juntar a ela, mas isso é bem menos divertido). Você também pode adquiri-la no mercado negro, a preços extremamente variantes e, muitas vezes, exorbitantes.",
+    "quantity": 1,
+    "cost": "80.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 2000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d8",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 110,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!puHIpLqR28NPGTCw"
+}

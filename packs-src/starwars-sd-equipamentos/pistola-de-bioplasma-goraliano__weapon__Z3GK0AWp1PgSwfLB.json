@@ -1,0 +1,38 @@
+{
+  "folder": "W3yBHYBMqgNBsq3E",
+  "name": "Pistola de BioPlasma Goraliano",
+  "type": "weapon",
+  "_id": "Z3GK0AWp1PgSwfLB",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "pistola-de-bioplasma-goraliano",
+    "description": "Arsenal Galáctico vol. I, p. 41, por Leandro Pugliesi. Recompensa rara.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 1d6.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $30.000.000. Peso: 8 Kg / 9 Kg (carregada).\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nA famigerada Pistola de BioPlasma Golariano ( BP-C30 ) é uma arma banida em qualquer região aonde a lei ainda exista e seja respeitada e até mesmo criminosos tem suas reservas ao usar a arma. Criada durante a guerra do setor Delta-6 em Goralia, essa é a pistola que tirou o titulo do planeta de “Planeta Médico” para “Planeta da Morte”. Essa arma carrega um litro do que é chamado de BioPlasma, oq eu ná verdade é um composto de líquidos orgânicos com um terrível concentrado de nano robôs que tem uma programação única. Identificar e destruir o DNA do alvo. O liquido quando atinge o alvo é como um atestado de morte, pois logo os nano robôs irão liquefazer o alvo que terá uma morte não tão rápida porem extremamente dolorosa. A arma teve como objetivo criar o medo nos invasores de Golaria. Teve sucesso. Um acidente nas fabricas de Golaria devastou o planeta que agora é um deserto de mutações e aberrações resultantes do BioPlasmoa que se espalhou pela atmosfera e destruindo a fonte de munição da arma, por isso o preço e a raridade da mesma. O dano da arma funciona como dano acido, mas ao invés de subtrair -1 do dano a cada rodada, deve-se somar +1 no dano. Um teste de ciência em um lugar propicio pode evitar a morte.",
+    "quantity": 1,
+    "cost": "30.000.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 8000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 310,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Z3GK0AWp1PgSwfLB"
+}

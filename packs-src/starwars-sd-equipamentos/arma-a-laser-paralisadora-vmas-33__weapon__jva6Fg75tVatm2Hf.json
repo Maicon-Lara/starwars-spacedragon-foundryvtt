@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Arma a Laser Paralisadora VMAS-33",
+  "type": "weapon",
+  "_id": "jva6Fg75tVatm2Hf",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "arma-a-laser-paralisadora-vmas-33",
+    "description": "Arsenal Galáctico vol. I, p. 11, por Victor Mendonça. Recompensa comum.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 1d2.\nAlcance: 6/ 11 / 16 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $20.000. Peso: 2 Kg.\nO alvo fica paralisado por três rodadas sendo que a única coisa que ele pode fazer é uma jogada de proteção apenas em seu turno para anular o efeito laser, sendo que quando atacado estando paralisado, não pode reagir.\nEla só pode ser usado até duas vezes por hora, podendo se autodestruir por sobrecarga (uma jogada de 1d6 pode decidir se ela explodirá sendo que um resultado entre 1 e 3 representa uma explosão).O dano da explosão fica a critério do mestre.",
+    "quantity": 1,
+    "cost": "20.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 2000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d2",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 6,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 10,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!jva6Fg75tVatm2Hf"
+}

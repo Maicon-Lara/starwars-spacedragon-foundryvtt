@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Nightmare HPL",
+  "type": "weapon",
+  "_id": "lYmOycQ3enJ5sjzj",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "nightmare-hpl",
+    "description": "Arsenal Galáctico vol. I, p. 36, por Atailton Miranda. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6.\nAlcance: 15 / 35 / 90 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $200.000. Peso: 0,2 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nEncontradas nas ruinas de mundo desolado Lovecraft, essas armas são criações de algum abominável povo extinto. Esse engenho terrível dispara raios negros de uma energia desconhecida, que afeta apenas seres vivos (construtos e objetos não sofrem dano). Aqueles atingidos costumam levar pelo resto de sua vida cicatrizes negras de formas pertubadoras, dificeis de tratar mesmo com tecnologia avançada. Aqueles que portam essas raras armas por muito tempo costumam ter pesadelos com grotescas entidades que desafiam a razão. Segundo os rumores, aqueles que tentaram desmontar a arma para descobrir seus segredos ( e a fonte da misteriosa energia negra) enlouqueceram ao vislumbrar um pertubador dispositivo baseado em geometria não-euclidiana... e segredos horrendos (mestres podem exigir testes para evitar uma forma permanente de loucura para os tolos que tentarem abrir essa exótica arma). Essas armas são dificeis de obter: podem ser encontradas apenas em exóticos antiquarios e mercados negros administrados por saqueadores de tumbas.",
+    "quantity": 1,
+    "cost": "200.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 200,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 15,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 260,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lYmOycQ3enJ5sjzj"
+}

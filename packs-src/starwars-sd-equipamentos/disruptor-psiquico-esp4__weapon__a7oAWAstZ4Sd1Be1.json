@@ -1,0 +1,38 @@
+{
+  "folder": "W3yBHYBMqgNBsq3E",
+  "name": "Disruptor Psíquico ESP4",
+  "type": "weapon",
+  "_id": "a7oAWAstZ4Sd1Be1",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "disruptor-psiquico-esp4",
+    "description": "Arsenal Galáctico vol. I, p. 26, por Atailton Miranda. Recompensa rara.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver texto (a ficha não rola dano: ver o texto).\nAlcance: Apenas curto (5m). Preço: $250.000. Peso: 0,5 Kg.\nO raio vermelho dessa arma não causa dano, mas inibe o funcionamento dos poderes mentais durante 1d4 rounds. Dizem que possuir uma arma dessas por muito tempo é desagradável, pois seu Indutor Dreliano gera uma frequencia prejudicial ao cerébro (após 1d4 dias usando a arma, o personagem recebe uma penalidade de -2 em todos os testes devido as frequentes dores de cabeça; ao se afastar do disruptor as penalidades desaparecem apos 1d10 dias).",
+    "quantity": 1,
+    "cost": "250.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 500,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 5,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 160,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!a7oAWAstZ4Sd1Be1"
+}

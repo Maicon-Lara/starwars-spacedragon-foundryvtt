@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Canhão Plasmático de Médio Alcance MX-39",
+  "type": "weapon",
+  "_id": "iDamgFNMaxQFX3U5",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "canhao-plasmatico-de-medio-alcance-mx-39",
+    "description": "Arsenal Galáctico vol. I, p. 18, por Aquila Gomes. Recompensa valiosa.\nTipo: arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: 1d12.\nAlcance: 20 / 40 / 60 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $70.000. Peso: 6 Kg.\nO Canhão Plasmático de Médio Alcançe MX-39 é utilizado em combate aberto por tropas estrelares, em guerras urbanas, em escaramuças terreno acidentado ou onde quer que se seja necessário poder de fogo, estabilidade e alcançe moderado.\nO Canhão Plasmático possui um pedestal para que possa ser feita mira telescópica e captação do espectro infravermelho, levando seu usuário à um tiro com precisão mesmo à distância razoável. É preferencialmente utilizado com pedestal, mas pode ser usado com duas mãos utilizando uma penalidade de -2/-4/-6 para os alcançes respectivos.\nPor ser um aparato pesado ele leva cerca de 20seg para ser montado por um utilizador treinado e o mesmo tempo para ser desmontado.",
+    "quantity": 1,
+    "cost": "70.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 6000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d12",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 20,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": true,
+    "versatile": false
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 80,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!iDamgFNMaxQFX3U5"
+}

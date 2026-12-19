@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Grillo",
+  "type": "weapon",
+  "_id": "PvZ0enH0dp9TMeXv",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "grillo",
+    "description": "Arsenal Galáctico vol. I, p. 30, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d10.\nAlcance: 5 / 10 / 15 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $150.000. Peso: 0,2 Kg.\nEssa arma é um protótipo criado por Jay K , um cientista que trabalhou no projeto de um mini reator e foi convidado para criar esse conceito em uma arma para uma organização secreta que investiga e monitora atividades de alienígenas e mentálicos na Terra. A Grillo é uma ótima arma para ser camuflada e possui um dano incomum para uma pistola, mas por conta disso possui dois defeitos : O Reator não é instável em um compartimento tão pequeno e caso a arma seja quebrada, cria um círculo de explosão de 3d12 de dano por 3 rodadas. O outro problema é que o recuo da arma é muito forte, e a cada tiro disparado é necessário fazer um teste de força com dificuldade +5 para não ser jogado para trás.\nAtualmente existem poucos modelos dessa arma no mercado negro e a Organização busca todas elas de forma impiedosa...",
+    "quantity": 1,
+    "cost": "150.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 200,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d10",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 5,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 200,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!PvZ0enH0dp9TMeXv"
+}

@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Banshee Y5",
+  "type": "weapon",
+  "_id": "mYMecqvs9ULFKgKk",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "banshee-y5",
+    "description": "Arsenal Galáctico vol. I, p. 13, por Atailton Miranda. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6+2.\nAlcance: 5 / 10 / -. Preço: $100.000. Peso: 0,2 Kg.\nEssa arma sônica é poderosa em curto alcance (além do dano, vítimas atingidas ficam surdas durante 1d6 rounds), porem inofensiva em longo alcance (não causa dano). Não funciona no vácuo, pois não existem moléculas para transmitir a terrível onda vibratória. Seres cristalinos sofrem dano duplo da Banshee.\nDesnecessário dizer, essas armas não são nem um pouco discretas; cada disparo causa um som agudo que pode ser ouvido a milhas de distância!",
+    "quantity": 1,
+    "cost": "100.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 200,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6+2",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 5,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 30,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!mYMecqvs9ULFKgKk"
+}

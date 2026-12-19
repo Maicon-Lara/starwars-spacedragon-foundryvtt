@@ -1,0 +1,38 @@
+{
+  "folder": "W3yBHYBMqgNBsq3E",
+  "name": "Transmutador de Estados Físicos da Matéria",
+  "type": "weapon",
+  "_id": "tSqwpI2uEG7AA0BS",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "transmutador-de-estados-fisicos-da-materia",
+    "description": "Arsenal Galáctico vol. I, p. 56, por Francisco Martellini. Recompensa rara.\nTipo: à distância. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver descrição (a ficha não rola dano: ver o texto).\nAlcance: 1 / 3 / 5 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $500.000. Peso: 0,3 Kg.\nEsta arma na verdade é um avançado equipamento de laboratório, que permite a alteração de estados físicos básicos da matéria do alvo, necessário na fabricação de componentes de precisão de galactocomputadores e naves estelares.\nInfelizmente, por mais que as forças policiais da Galáxia se esforcem, algumas unidades deste equipamento são contrabandeadas e adaptadas com células de energia de ponto zero, que lhes garante autonomia fora dos laboratórios (funciona por 1d6 dias sem ser disparada e cada disparo reduz este número em 1d4 horas).\nO principal interesse destes criminosos é vendê-la para espiões e ladrões, que usam sua capacidade para invadir residências e burlar sistemas de alarme (cada disparo muda o estado físico dominante do alvo para um estado escolhido no seletor da arma, que se transforma em 1d8 turnos; mudar o estado no seletor leva 1 turno), mas existem casos registrados de criminosos que a usaram contra criaturas vivas com consequências terríveis (o alvo deve fazer um JP de CON e se falhar, morre instantaneamente).",
+    "quantity": 1,
+    "cost": "500.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 300,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 1,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 460,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!tSqwpI2uEG7AA0BS"
+}

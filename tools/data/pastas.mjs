@@ -72,6 +72,7 @@ export const CORES_DE_PASTA = {
   "Miudezas, Energia e Sobrevivência": "#62666c",
 
   // ── Tabelas roláveis ──
+  "Críticos": "#933f37",
   "Gerador de PNJ": "#42679c",
   "Relíquia tecnológica": "#786436",
 

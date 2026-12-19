@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Bio Intensificador de Cristais Mentais (B.I.C.M.)",
+  "type": "weapon",
+  "_id": "F2yo4xHFRgON4bNd",
+  "img": "systems/olddragon2e/assets/icons/melee.svg",
+  "system": {
+    "odo_id": "bio-intensificador-de-cristais-mentais-b-i-c-m",
+    "description": "Arsenal Galáctico vol. I, p. 14, por Arthur Seixas De Martino. Recompensa comum.\nTipo: marcial (corpo a corpo). Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d8.\nAlcance: Corporal. Preço: $50.000. Peso: 1 Kg.\nCriado pelos Jovenianos, os pós humanos do pequeno império solar Ionon os Bio Intensificadores de Cristais Mentais (ou como são chamados pela galáxia, B.I.C.M) sáo armas bastante populares entre Mentálicos que viajam entre os planetas do sistema de Ionon.\nCom um simples apertar de um botão, o B.I.C.M. dispara contra a mente de seu usuário um raio esverdeado que potencializa seus pequeninos cristais mentais, abrindo uma das janelas infinitas da mente.\nEnquanto o raio fazer contato com a mente do usuário, uma lamina cristalina cresce em uma região do seu corpo. Tal lamina obedece a vontade de seu usuário, assumindo a forma que ele desejar e até mesmo aumentando seu tamanho, nunca passando de 1,30 metros de largura (São relatados desmaios para qualquer forma maior do que isso).\nPor ser uma arma de combate corpo-acorpo contida em uma pequenino gatilho, é perfeita para estudiosos da mente, mercenários ou espiões portarem a bordo de outras naves ou em sistemas com alta fiscalização policial.",
+    "quantity": 1,
+    "cost": "50.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 1000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "melee",
+    "damage_type": "none",
+    "damage": "1d8",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 0,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 40,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!F2yo4xHFRgON4bNd"
+}

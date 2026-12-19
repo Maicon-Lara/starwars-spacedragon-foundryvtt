@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.55.0 — Arsenal Galáctico e QdV
+
+Arsenal Galáctico vol. I traz 49 armas, seis tabelas roláveis, guia com créditos e quatro modelos de efeitos para o QdV. Ative a automação de armas no Space Dragon, marque o alvo e use BAD ou BAC na ficha. O guia explica os modos de disparo e as ações que dependem do Mestre.
+
+Os testes incluíram 96 cenários simulados. A interface ainda precisa de validação em uma mesa do Foundry VTT com o QdV ativo.
+
 ## 1.54.0 — Droides astromecânicos
 
 O Mestre pode gerar um ajudante na lista de Atores. A ficha inclui programas com testes percentuais, módulos e personalidade. O diário traz as regras opcionais e o compêndio de tabelas inclui quatro tabelas em 1d100.

@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Peanut Repeater",
+  "type": "weapon",
+  "_id": "1wZQoFMnoIiNtbDr",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "peanut-repeater",
+    "description": "Arsenal Galáctico vol. I, p. 38, por Luis Marsoti. Recompensa valiosa.\nTipo: à distância. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d4 + efeito (ver texto) (a ficha rola 1d4; o resto está no texto).\nAlcance: 10. Preço: $100.000. Peso: 0,2 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nEsta pequena arma só pode ser adquirida através de um assassinato ou comprada no mercado negro por preços assustadoramente altos (e quando se encontra um vendedor disponível com uma dessas belezinhas). Feita de uma liga entre metais super-leves e casca de amendoim, foi elaborada pelos habitantes de Docimulus IV, um planetinha quase tão insignificante quanto a Terra no sistema solar, ela é uma arma de contenção e proteção usadas apenas pelos policiais de Docimulus IV, para conter manifestações de seus habitantes.\nEsta arma dificilmente é utilizada em ações onde força letal é autorizada. O Peanut Repeater lança sobre seu(s) alvo(s) um jato carregado estaticamente uma gosma que se colocada na boca, incrivelmente tem a textura e gosto de pasta de amendoim.\nEstá carga estática tem a finalidade de atordoar e retardar a vítima. Até hoje houveram apenas 3 dessas armas vistas fora de Docimulus IV, sendo que uma delas era de um policial que foi enviado para fora do planeta por acidente.\nEspecial: Esta arma quando atinge seu alvo diminui seu deslocamento para 1 automaticamente. Este efeito dura 1d6 rounds.",
+    "quantity": 1,
+    "cost": "100.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 200,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d4",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 280,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1wZQoFMnoIiNtbDr"
+}

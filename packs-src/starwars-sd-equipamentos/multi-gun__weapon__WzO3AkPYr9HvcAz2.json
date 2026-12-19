@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Multi Gun",
+  "type": "weapon",
+  "_id": "WzO3AkPYr9HvcAz2",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "multi-gun",
+    "description": "Arsenal Galáctico vol. I, p. 35, por Atailton Miranda. Recompensa comum.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 1d6.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $50.000. Peso: 1 Kg.\nEssa arma é adorada por mercenários, soldados e outras pessoas que enfrentam grandes batalhas no Espaço.\nDano: Raio 1d6 / Projétil Explosivo 4d6 / Vibrobaioneta 1d6+2 Alcance: Raio 10/20/30, Projétil Explosivo 5/10/15, Baioneta Corporal Preço: $50.000 ($25.000 a versão falsificada)\nEssa pesada arma é proibida em muitos mundos, pois combina arma arma de raios, um lançador de projéteis explosivos ( ela só pode ser carregada com um projétil por vez) e uma terrível baioneta vibratória.\nOriginalmente fabricada pelos Mercadores Negros√, agora existem versões falsificadas (e mais baratas) que apresentam risco de travamento (a cada disparo de raios, 5% de chance cumulativo de superaquecimento interno; a arma fica incapaz de atirar durante 1d4 rounds enquanto resfria). Essas armas falsas tem risco de 10% de explodir ao tentar lançar um projétil explosivo...",
+    "quantity": 1,
+    "cost": "50.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 1000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 250,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!WzO3AkPYr9HvcAz2"
+}

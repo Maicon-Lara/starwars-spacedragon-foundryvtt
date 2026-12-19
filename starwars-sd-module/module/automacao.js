@@ -89,9 +89,14 @@ export const PROPRIOS = {
 };
 
 /** Entrega as tabelas ao motor do Space Dragon. Uma vez, no `ready`. */
+import catalogo from "./arsenal-catalogo.js";
+import { registrarArsenal } from "./arsenal-regras.js";
+import { ligarArsenal } from "./arsenal-chat.js";
+
 export function registrarAutomacao() {
   const api = globalThis.game?.modules?.get?.("spacedragon")?.api?.automacao;
   if (!api?.registrar) return false;
-  api.registrar({ ...EQUIVALENTES, ...PROPRIOS });
+  api.registrar({ ...EQUIVALENTES, ...PROPRIOS, ...registrarArsenal(catalogo) });
+  ligarArsenal();
   return true;
 }

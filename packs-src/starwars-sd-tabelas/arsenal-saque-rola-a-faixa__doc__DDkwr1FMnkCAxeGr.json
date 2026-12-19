@@ -1,0 +1,66 @@
+{
+  "_id": "DDkwr1FMnkCAxeGr",
+  "name": "Arsenal — Saque (rola a faixa)",
+  "img": "icons/svg/chest.svg",
+  "description": "<p>1d100: 01–60 comum, 61–90 valiosa, 91–100 rara. O resultado já rola a tabela da faixa.</p>",
+  "formula": "1d100",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "ybt9YfqM2DHyLn7D",
+  "sort": 1,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "5kD4OBAUqv2TFHq5",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-tabelas.RollTable.c4IkKSiKbje02zKX",
+      "name": "Arsenal — Recompensa comum",
+      "img": "icons/svg/chest.svg",
+      "description": "",
+      "weight": 60,
+      "range": [
+        1,
+        60
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DDkwr1FMnkCAxeGr.5kD4OBAUqv2TFHq5"
+    },
+    {
+      "_id": "btAzrSkxWBugBKrb",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-tabelas.RollTable.oO8bjmPZ3y78UiqE",
+      "name": "Arsenal — Recompensa valiosa",
+      "img": "icons/svg/chest.svg",
+      "description": "",
+      "weight": 30,
+      "range": [
+        61,
+        90
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DDkwr1FMnkCAxeGr.btAzrSkxWBugBKrb"
+    },
+    {
+      "_id": "VJU1z29bSekTnGbj",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-tabelas.RollTable.A6qpJxb759tABHL8",
+      "name": "Arsenal — Recompensa rara",
+      "img": "icons/svg/chest.svg",
+      "description": "",
+      "weight": 10,
+      "range": [
+        91,
+        100
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!DDkwr1FMnkCAxeGr.VJU1z29bSekTnGbj"
+    }
+  ],
+  "_key": "!tables!DDkwr1FMnkCAxeGr"
+}

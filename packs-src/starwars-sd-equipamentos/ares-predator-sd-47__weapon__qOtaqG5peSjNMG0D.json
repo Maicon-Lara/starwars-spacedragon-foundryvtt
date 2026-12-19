@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Ares Predator SD-47",
+  "type": "weapon",
+  "_id": "qOtaqG5peSjNMG0D",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "ares-predator-sd-47",
+    "description": "Arsenal Galáctico vol. I, p. 10, por Francisco Martellini. Recompensa comum.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d10.\nAlcance: 15 / 25 / 40 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $45.000. Peso: 0,9 Kg.\nA melhor pistola pesada de assalto da Galáxia, ganhadora por três anos consecutivos do prêmio da Academia Militar de Júpiter, nas categorias Neutralizadora Pessoal de Ameaças e Pacificadora de Multidões.\nO modelo SD-47 da Ares Predator é a pistola escolhida pelos mercenários e forças militares da maioria dos mundos conhecidos, com um ótimo custo e precisão melhorada através do circuito de nanomira da empunhadura, que se conecta diretamente ao sistema nervoso do usuário pelo toque (bônus de +2 no ataque e no dano ao gastar um turno para mirar). Esta arma é a prova definitiva de que as pistolas de projéteis ainda mantêm seu lugar ao sol, acelerando magneticamente cápsulas de aço nuclear a velocidade de 340 m/s, garantindo que seu alvo será exterminado (redutor de -5 no CP do alvo)!\nA Ares Predator pode fazer com que você, sua família e todo o Universo se sintam seguros uma vez mais, contra qualquer ameaça deste ou de outros mundos. Por isso não perca tempo, compre hoje mesmo e leve de brinde um pente extra de munição (100 projéteis).",
+    "quantity": 1,
+    "cost": "45.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 900,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d10",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 15,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qOtaqG5peSjNMG0D"
+}

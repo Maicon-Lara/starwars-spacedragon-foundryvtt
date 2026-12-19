@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Pistola de Elite Lux M-2 Rodariana",
+  "type": "weapon",
+  "_id": "nvmva8axlsifGxd1",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "pistola-de-elite-lux-m-2-rodariana",
+    "description": "Arsenal Galáctico vol. I, p. 43, por Aquila Gomes. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6.\nAlcance: 3 / 6 / 9 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $100.000. Peso: 0,5 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nAs Pistolas de Elite Lux M-2 são feitas exclusivamente sob encomenda pela MW Co (Multi Weapon Corporation), e são entregues aos formandos da “Academia Militar Imperial de Rodara”. É uma arma de elite usada pelos oficiais espadachins do Império Rodariano e possui um cunho mais simbólico que efetivamente ofensivo, sendo assim marca registrada do oficialato militar.\nQuando utilizada em conjunto com a espada ela proporciona um ataque à distancia adicional mas usa o dado de dano da espada para resolução da ordem dos turnos.\nComo tradição ela é fabricada com um pequeno delay de 30 segundos antes do próximo disparo para lembrar os oficiais que não devem depender de suas armas de fogo exclusivamente.\nHá relatos de piratas espaciais usando e até mesmo vendendo essas armas exclusivas pela galáxia a preços exorbitantes. Só não pergunte como eles as conseguiram.",
+    "quantity": 1,
+    "cost": "100.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 500,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 3,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 330,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!nvmva8axlsifGxd1"
+}

@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Rifle Semi-automático W.S. 7.62",
+  "type": "weapon",
+  "_id": "nX03PSo4jsDPFexx",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "rifle-semi-automatico-w-s-7-62",
+    "description": "Arsenal Galáctico vol. I, p. 52, por Michel Engelberg. Recompensa comum.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 2d4.\nAlcance: 20 / 30 / 40 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $40.000. Peso: 2 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nO rifle “Wolf Squad 7.62” é a marca registrada de um grupo de mercenários que levam esse mesmo nome. São “ativistas de aluguel” contratados para gerar o caos. Seu manuseio requer um certo treinamento, pois seu design criado pelos engenheiros dessa organização foi pensado para as mais diversas situações. A coronha e a soleira se destacam, fazendo assim, uma arma de porte menor, mas ainda um rifle de assalto.\nPor ser de uso exclusivo, adquirir uma dessas só é possível pelo mercado negro de armas. Deve-se ter cuidado para não ser confundido com um desses mercenários.\nReputação pode ser algo perigoso.",
+    "quantity": 1,
+    "cost": "40.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 2000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "2d4",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 20,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 420,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!nX03PSo4jsDPFexx"
+}

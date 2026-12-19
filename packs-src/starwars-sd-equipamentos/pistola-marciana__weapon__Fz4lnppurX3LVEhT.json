@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Pistola Marciana",
+  "type": "weapon",
+  "_id": "Fz4lnppurX3LVEhT",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "pistola-marciana",
+    "description": "Arsenal Galáctico vol. I, p. 45, por Francisco Martellini. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6.\nAlcance: 15 / 30 / 45 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $200.000. Peso: 0,5 Kg.\nA Pistola Marciana é uma pistola laser padrão, desenhada por artistas marcianos no após o término da Guerra da Solar, que culminou na independência das colônias terrestres. Preocupados em construir e recuperar símbolos que trouxessem de volta o orgulho dos cidadãos de Marte, após as terríveis consequências do conflito, o governo se apoiou no design de antigos cartoons e histórias tradicionais da Terra, com as quais os colonos sempre se identificaram desde a fundação de sua primeira cidade.\nComo foram construídas poucas unidades após o primeiro ano de independência do planeta, hoje ela se tornou um item de colecionadores ou patriotas marcianos que desejam este símbolo que representa toda a glória do Planeta Vermelho.\nPelas estimativas dos historiadores da Universidade do Monte Olympo, restam menos de 25 unidades por todo o sistema, a maioria em coleções particulares ou perdidas em campos de batalha esquecidos.",
+    "quantity": 1,
+    "cost": "200.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 500,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 15,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 350,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!Fz4lnppurX3LVEhT"
+}

@@ -1,0 +1,38 @@
+{
+  "folder": "W3yBHYBMqgNBsq3E",
+  "name": "Nulificador Quântico",
+  "type": "weapon",
+  "_id": "0WrmoXscrDI3GV3e",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "nulificador-quantico",
+    "description": "Arsenal Galáctico vol. I, p. 37, por Francisco Martellini. Recompensa rara.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver descrição (a ficha não rola dano: ver o texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: (única). Peso: 0,3 Kg.\nEncontrada nas ruínas de uma civilização extinta em uma expedição de espaço profundo, foi determinado, após o processamento e tradução da língua perdida daquele povo, que esta pistola tem a capacidade de apagar o alvo da existência, baseando-se talvez no princípio da soma de histórias.\nEsta arma nunca foi testada (apesar do estranho brilho estelar na parte de cima da arma, pesquisadores da Universidade de Monte Olympo garantiram que ela não funciona, mas por sua periculosidade, a mantêm sobre força segurança nos subterrâneos do prédio), mas caso fosse, ninguém se lembraria do fato, pois a existência do alvo iria cessar no instante em que fosse atingido.\nSegundo os dados coletados nas ruínas, o atirador é o único que se lembrará da vítima (como uma punição, dizem) tornando-se o único vínculo do esquecido com o Universo.\nSupostamente, um mentálico que acesse a mente do atirador, ao disparar novamente a arma, pode reconstruir a existência da vítima, mas não há evidências que suportem esta hipótese.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 300,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 270,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!0WrmoXscrDI3GV3e"
+}

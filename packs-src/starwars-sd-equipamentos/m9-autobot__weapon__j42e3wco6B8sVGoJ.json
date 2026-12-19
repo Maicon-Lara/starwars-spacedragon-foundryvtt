@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "M9 AUTOBOT",
+  "type": "weapon",
+  "_id": "j42e3wco6B8sVGoJ",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "m9-autobot",
+    "description": "Arsenal Galáctico vol. I, p. 33, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 1d6.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $60.000. Peso: 1,2 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nEssa pesada e antiga arma é uma 9mm automática com upgrade, com capacidade de 60 disparos por minuto. Seu carregador tem 50 projéteis e foi modificada de uma Beretta, uma arma muito antiga. É utilizada por robôs policiais antigos em áreas de grande conflito. Possui uma assinatura que a conecta com o robô que a usa, por conta disso é preciso hackear a arma para poder fazer funcionar sem essa verificação do usuário.",
+    "quantity": 1,
+    "cost": "60.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 1200,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 230,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!j42e3wco6B8sVGoJ"
+}

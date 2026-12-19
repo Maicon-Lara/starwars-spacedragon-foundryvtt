@@ -1,0 +1,290 @@
+{
+  "_id": "bo0rON9V3Ago8cTM",
+  "name": "Arsenal — Mercado negro (√)",
+  "img": "icons/svg/chest.svg",
+  "description": "<p>Só as armas marcadas com √: o que um Contrabandista consegue arrumar.</p>",
+  "formula": "1d17",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "ybt9YfqM2DHyLn7D",
+  "sort": 5,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "kCwzza74EcbCCbcg",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.rijoulJGgK8KkfpQ",
+      "name": "Canhão de Controle de Distúrbios SRC-64",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.kCwzza74EcbCCbcg"
+    },
+    {
+      "_id": "fGoH9IZF1s1TuDEJ",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SGCvginkE7yYJrTP",
+      "name": "Canhão Supersônico BB16",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.fGoH9IZF1s1TuDEJ"
+    },
+    {
+      "_id": "GumWaK35tsACbHGF",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.puHIpLqR28NPGTCw",
+      "name": "Concussor Amálgamo de Íons Negativos",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.GumWaK35tsACbHGF"
+    },
+    {
+      "_id": "tN3xr9B07SzHI32k",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SMUm0pJqLJ8zXeOQ",
+      "name": "Detective Special Model CS",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.tN3xr9B07SzHI32k"
+    },
+    {
+      "_id": "4KjDtkphvnLTnEDc",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Q8QmVGM8vhWSIugZ",
+      "name": "Faizer",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.4KjDtkphvnLTnEDc"
+    },
+    {
+      "_id": "4oIpnMDReZ5ZdLGG",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.oONCDNl8zs2lA7yC",
+      "name": "M-1600",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.4oIpnMDReZ5ZdLGG"
+    },
+    {
+      "_id": "dANP1Gld0Bi3kuwz",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.j42e3wco6B8sVGoJ",
+      "name": "M9 AUTOBOT",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.dANP1Gld0Bi3kuwz"
+    },
+    {
+      "_id": "bFKo5HOJXWtUXaKs",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lYmOycQ3enJ5sjzj",
+      "name": "Nightmare HPL",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.bFKo5HOJXWtUXaKs"
+    },
+    {
+      "_id": "9prFM8YxG3CYhbyO",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.1wZQoFMnoIiNtbDr",
+      "name": "Peanut Repeater",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.9prFM8YxG3CYhbyO"
+    },
+    {
+      "_id": "A37Q1uJZYuIP1qFm",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Z3GK0AWp1PgSwfLB",
+      "name": "Pistola de BioPlasma Goraliano",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.A37Q1uJZYuIP1qFm"
+    },
+    {
+      "_id": "AHVLWFVS8Mm75LCJ",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nvmva8axlsifGxd1",
+      "name": "Pistola de Elite Lux M-2 Rodariana",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.AHVLWFVS8Mm75LCJ"
+    },
+    {
+      "_id": "yXc8KTDoB4NwB7lS",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lJarG4XNzxBivTl0",
+      "name": "PMG (Plasma Molecular Gun)",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.yXc8KTDoB4NwB7lS"
+    },
+    {
+      "_id": "APBQFYGBSepTT3jv",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.pd2DtT3eSbS3eh98",
+      "name": "Psi Gun",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.APBQFYGBSepTT3jv"
+    },
+    {
+      "_id": "OCChwTeBNVSTwwE1",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nX03PSo4jsDPFexx",
+      "name": "Rifle Semi-automático W.S. 7.62",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.OCChwTeBNVSTwwE1"
+    },
+    {
+      "_id": "OShGXdhdbpuA6RnO",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.auXjnQaEAYl2sHES",
+      "name": "Ring Blaster 2000",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.OShGXdhdbpuA6RnO"
+    },
+    {
+      "_id": "UPmkptN4ZUH8vcOL",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.KvUOdPLCgUrEswkQ",
+      "name": "Zar ‘Ha ‘tuk",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.UPmkptN4ZUH8vcOL"
+    },
+    {
+      "_id": "wC3Ic2z5yzU3LERY",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.TMbT8bOFwu9bUMiA",
+      "name": "ZF-1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!bo0rON9V3Ago8cTM.wC3Ic2z5yzU3LERY"
+    }
+  ],
+  "_key": "!tables!bo0rON9V3Ago8cTM"
+}

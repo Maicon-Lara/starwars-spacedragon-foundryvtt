@@ -1,0 +1,194 @@
+{
+  "_id": "A6qpJxb759tABHL8",
+  "name": "Arsenal — Recompensa rara",
+  "img": "icons/svg/chest.svg",
+  "description": "<p>Armas acima de $200.000, sem preço ou exemplar único.</p>",
+  "formula": "1d11",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "ybt9YfqM2DHyLn7D",
+  "sort": 4,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "6VohGr7LjGJeu8h5",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.RF0JSEHAyLGqS84s",
+      "name": "Bzzzper",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.6VohGr7LjGJeu8h5"
+    },
+    {
+      "_id": "9WaKemzaIIJBnisi",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.a7oAWAstZ4Sd1Be1",
+      "name": "Disruptor Psíquico ESP4",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.9WaKemzaIIJBnisi"
+    },
+    {
+      "_id": "8YjAcvhkUI2Teu0h",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.7OAqPYa4K3T1KMBh",
+      "name": "DS-S077 ou Pistola de Ondas Delta",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.8YjAcvhkUI2Teu0h"
+    },
+    {
+      "_id": "SCxXkAxBduiR2K4n",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.xeAsVV2lnDoIgfGu",
+      "name": "Ghosthunter X1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.SCxXkAxBduiR2K4n"
+    },
+    {
+      "_id": "FPMp2M3zkWGg8pPE",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.0WrmoXscrDI3GV3e",
+      "name": "Nulificador Quântico",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.FPMp2M3zkWGg8pPE"
+    },
+    {
+      "_id": "ZngOL4296B3WSe64",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Z3GK0AWp1PgSwfLB",
+      "name": "Pistola de BioPlasma Goraliano",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.ZngOL4296B3WSe64"
+    },
+    {
+      "_id": "tfa8huxudu6ln3Gn",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.raMJESeRKFpWnMk3",
+      "name": "Pistola Propulsora de Gosma Mutadora Degenerativa XH-8",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.tfa8huxudu6ln3Gn"
+    },
+    {
+      "_id": "BUpd0ScaLQG412ye",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.4VNU9Hc2k4NH1Nc9",
+      "name": "Primal Gun",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.BUpd0ScaLQG412ye"
+    },
+    {
+      "_id": "vecxTuf8e0TdZVoC",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.KFCdBBYRP9RcJ8Nz",
+      "name": "Thunder Disruptor V1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.vecxTuf8e0TdZVoC"
+    },
+    {
+      "_id": "M3mdoF9v67wWmsuq",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.tSqwpI2uEG7AA0BS",
+      "name": "Transmutador de Estados Físicos da Matéria",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.M3mdoF9v67wWmsuq"
+    },
+    {
+      "_id": "vJ15VKJ3ncj5TOTC",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.TMbT8bOFwu9bUMiA",
+      "name": "ZF-1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!A6qpJxb759tABHL8.vJ15VKJ3ncj5TOTC"
+    }
+  ],
+  "_key": "!tables!A6qpJxb759tABHL8"
+}

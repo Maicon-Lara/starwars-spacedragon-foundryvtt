@@ -1,0 +1,802 @@
+{
+  "_id": "ACjPR1OgdFEbOlSM",
+  "name": "Arsenal — Qualquer arma",
+  "img": "icons/svg/chest.svg",
+  "description": "<p>As 49 armas, com a mesma chance.</p>",
+  "formula": "1d49",
+  "replacement": true,
+  "displayRoll": true,
+  "folder": "ybt9YfqM2DHyLn7D",
+  "sort": 6,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "results": [
+    {
+      "_id": "iQF04evl3YFC7O2J",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.qOtaqG5peSjNMG0D",
+      "name": "Ares Predator SD-47",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        1,
+        1
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.iQF04evl3YFC7O2J"
+    },
+    {
+      "_id": "Sj2LnhakzJzUZWxU",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.jva6Fg75tVatm2Hf",
+      "name": "Arma a Laser Paralisadora VMAS-33",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        2,
+        2
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.Sj2LnhakzJzUZWxU"
+    },
+    {
+      "_id": "NYHpU3H6kwyh0Qg9",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.p4xQL9VR7m8C8GJJ",
+      "name": "Arma de Raios dos Fuzileiros Coloniais",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        3,
+        3
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.NYHpU3H6kwyh0Qg9"
+    },
+    {
+      "_id": "Bi3lhGFcNKRuyvvu",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.mYMecqvs9ULFKgKk",
+      "name": "Banshee Y5",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        4,
+        4
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.Bi3lhGFcNKRuyvvu"
+    },
+    {
+      "_id": "rTJfEFzlXhziHuXp",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.F2yo4xHFRgON4bNd",
+      "name": "Bio Intensificador de Cristais Mentais (B.I.C.M.)",
+      "img": "systems/olddragon2e/assets/icons/melee.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        5,
+        5
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.rTJfEFzlXhziHuXp"
+    },
+    {
+      "_id": "ErKhIEHUJGK47EOl",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.yrjoEEiB4O8a6ck9",
+      "name": "Buster Rigeliano",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        6,
+        6
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.ErKhIEHUJGK47EOl"
+    },
+    {
+      "_id": "oUjkC7MCqJBEamS4",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.RF0JSEHAyLGqS84s",
+      "name": "Bzzzper",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        7,
+        7
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.oUjkC7MCqJBEamS4"
+    },
+    {
+      "_id": "EIhHXgNrOmVWyPC3",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.rijoulJGgK8KkfpQ",
+      "name": "Canhão de Controle de Distúrbios SRC-64",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        8,
+        8
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.EIhHXgNrOmVWyPC3"
+    },
+    {
+      "_id": "Lk8k5vUgFhEB6LPH",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.iDamgFNMaxQFX3U5",
+      "name": "Canhão Plasmático de Médio Alcance MX-39",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        9,
+        9
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.Lk8k5vUgFhEB6LPH"
+    },
+    {
+      "_id": "FjLNC2A1EYUdH4LL",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lvf4a8i2rC9OvypP",
+      "name": "Canhão Portátil G-Lam",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        10,
+        10
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.FjLNC2A1EYUdH4LL"
+    },
+    {
+      "_id": "HVpaeE9vHrSaAVP6",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SGCvginkE7yYJrTP",
+      "name": "Canhão Supersônico BB16",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        11,
+        11
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.HVpaeE9vHrSaAVP6"
+    },
+    {
+      "_id": "A0xlzd5ZhlNs7BjE",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.puHIpLqR28NPGTCw",
+      "name": "Concussor Amálgamo de Íons Negativos",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        12,
+        12
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.A0xlzd5ZhlNs7BjE"
+    },
+    {
+      "_id": "8iVfcgJVKodDwC2e",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.UZRB8Y1DmZDnTeiK",
+      "name": "Contensor Nebrático Zulkavoriano",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        13,
+        13
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.8iVfcgJVKodDwC2e"
+    },
+    {
+      "_id": "FaRvPkrfV96XSUQh",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SMUm0pJqLJ8zXeOQ",
+      "name": "Detective Special Model CS",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        14,
+        14
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.FaRvPkrfV96XSUQh"
+    },
+    {
+      "_id": "CS2FUsCcF2AdF1UN",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.9s0I9qF0TRKyHExg",
+      "name": "Disparadora Amálgama de Íons Positivos",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        15,
+        15
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.CS2FUsCcF2AdF1UN"
+    },
+    {
+      "_id": "KLX2vt5F3VKaBMo8",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.5dUObbaM0bKQckGI",
+      "name": "Disruptor Emocional",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        16,
+        16
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.KLX2vt5F3VKaBMo8"
+    },
+    {
+      "_id": "atpoEfWanmX7ga8F",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.a7oAWAstZ4Sd1Be1",
+      "name": "Disruptor Psíquico ESP4",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        17,
+        17
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.atpoEfWanmX7ga8F"
+    },
+    {
+      "_id": "psJAUEv6arHGYM8B",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.7OAqPYa4K3T1KMBh",
+      "name": "DS-S077 ou Pistola de Ondas Delta",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        18,
+        18
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.psJAUEv6arHGYM8B"
+    },
+    {
+      "_id": "fHuUv2j9plAR86Qg",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Q8QmVGM8vhWSIugZ",
+      "name": "Faizer",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        19,
+        19
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.fHuUv2j9plAR86Qg"
+    },
+    {
+      "_id": "oVVlAp54l3Q5zn4M",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.xeAsVV2lnDoIgfGu",
+      "name": "Ghosthunter X1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        20,
+        20
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.oVVlAp54l3Q5zn4M"
+    },
+    {
+      "_id": "AZKaGkGDah8BFnjV",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.PvZ0enH0dp9TMeXv",
+      "name": "Grillo",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        21,
+        21
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.AZKaGkGDah8BFnjV"
+    },
+    {
+      "_id": "gtFcLgZfx8DnITDy",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.KM3eqeNur1JgkyGt",
+      "name": "Hunter K5",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        22,
+        22
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.gtFcLgZfx8DnITDy"
+    },
+    {
+      "_id": "RqIpftC7hpoQDDJc",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.oONCDNl8zs2lA7yC",
+      "name": "M-1600",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        23,
+        23
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.RqIpftC7hpoQDDJc"
+    },
+    {
+      "_id": "UCbOkAofWqPvYPmY",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.j42e3wco6B8sVGoJ",
+      "name": "M9 AUTOBOT",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        24,
+        24
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.UCbOkAofWqPvYPmY"
+    },
+    {
+      "_id": "HlEHCrbTenx6EH4K",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.EOeLwWTdBSq0yZl7",
+      "name": "Metralhadora “Speed Arrow” .50",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        25,
+        25
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.HlEHCrbTenx6EH4K"
+    },
+    {
+      "_id": "tGYSAXkCvSxz90r5",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.WzO3AkPYr9HvcAz2",
+      "name": "Multi Gun",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        26,
+        26
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.tGYSAXkCvSxz90r5"
+    },
+    {
+      "_id": "2FNSZSP6zoXRhhIa",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lYmOycQ3enJ5sjzj",
+      "name": "Nightmare HPL",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        27,
+        27
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.2FNSZSP6zoXRhhIa"
+    },
+    {
+      "_id": "5Bscro9cQGIu0OFq",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.0WrmoXscrDI3GV3e",
+      "name": "Nulificador Quântico",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        28,
+        28
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.5Bscro9cQGIu0OFq"
+    },
+    {
+      "_id": "1RMMdscYKNKsraHa",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.1wZQoFMnoIiNtbDr",
+      "name": "Peanut Repeater",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        29,
+        29
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.1RMMdscYKNKsraHa"
+    },
+    {
+      "_id": "ApgMxxVahAhCfFWT",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.GQfshaBKSVOy3b3s",
+      "name": "Pistola “Zyklon X-39”",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        30,
+        30
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.ApgMxxVahAhCfFWT"
+    },
+    {
+      "_id": "K46ymJGWRoohr541",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.BDdSjTxVCL7BPng6",
+      "name": "Pistola d’Água",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        31,
+        31
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.K46ymJGWRoohr541"
+    },
+    {
+      "_id": "8uqFwFF4xxNu46pF",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Z3GK0AWp1PgSwfLB",
+      "name": "Pistola de BioPlasma Goraliano",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        32,
+        32
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.8uqFwFF4xxNu46pF"
+    },
+    {
+      "_id": "RMNugqtW53TFvOKA",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.hfWbAphm1QiMnLGZ",
+      "name": "Pistola de Coronha Cristaloforjada, modelo A7",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        33,
+        33
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.RMNugqtW53TFvOKA"
+    },
+    {
+      "_id": "XEdNm78EfhwRHHzC",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nvmva8axlsifGxd1",
+      "name": "Pistola de Elite Lux M-2 Rodariana",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        34,
+        34
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.XEdNm78EfhwRHHzC"
+    },
+    {
+      "_id": "AAU9D8LeGrufvxeU",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.INbRqlDO6gCDCWuF",
+      "name": "Pistola Engendrada Nano-bot",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        35,
+        35
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.AAU9D8LeGrufvxeU"
+    },
+    {
+      "_id": "rxixVQBNvVqdDniK",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Fz4lnppurX3LVEhT",
+      "name": "Pistola Marciana",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        36,
+        36
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.rxixVQBNvVqdDniK"
+    },
+    {
+      "_id": "UMtoimeCYfWEQXu3",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.raMJESeRKFpWnMk3",
+      "name": "Pistola Propulsora de Gosma Mutadora Degenerativa XH-8",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        37,
+        37
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.UMtoimeCYfWEQXu3"
+    },
+    {
+      "_id": "89B8fF4mxk8X7FEY",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lJarG4XNzxBivTl0",
+      "name": "PMG (Plasma Molecular Gun)",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        38,
+        38
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.89B8fF4mxk8X7FEY"
+    },
+    {
+      "_id": "22iilwAgr1qDNqA1",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.4VNU9Hc2k4NH1Nc9",
+      "name": "Primal Gun",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        39,
+        39
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.22iilwAgr1qDNqA1"
+    },
+    {
+      "_id": "92rwxoWWLpzaJMAX",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.pd2DtT3eSbS3eh98",
+      "name": "Psi Gun",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        40,
+        40
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.92rwxoWWLpzaJMAX"
+    },
+    {
+      "_id": "ZZypYpZgC6QQcEWh",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.OCuGowVmebG9ZnoW",
+      "name": "PYK – A Pistola das Galáxias",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        41,
+        41
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.ZZypYpZgC6QQcEWh"
+    },
+    {
+      "_id": "WyCOqdnYsRQq2BqM",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.4r0xKHhGiCYfvF3F",
+      "name": "Rifle de Pulso Gravitacional MC5-mod2 Rodariano",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        42,
+        42
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.WyCOqdnYsRQq2BqM"
+    },
+    {
+      "_id": "CoKhZBMnXddCWzCH",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nX03PSo4jsDPFexx",
+      "name": "Rifle Semi-automático W.S. 7.62",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        43,
+        43
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.CoKhZBMnXddCWzCH"
+    },
+    {
+      "_id": "l4q9Avoug41dLWxz",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.auXjnQaEAYl2sHES",
+      "name": "Ring Blaster 2000",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        44,
+        44
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.l4q9Avoug41dLWxz"
+    },
+    {
+      "_id": "grO6hDaCL8Vd2NEI",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.t5rVdhddVWj1KGtZ",
+      "name": "Tezlan Gun",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        45,
+        45
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.grO6hDaCL8Vd2NEI"
+    },
+    {
+      "_id": "2hecPmxC6upYY0lx",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.KFCdBBYRP9RcJ8Nz",
+      "name": "Thunder Disruptor V1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        46,
+        46
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.2hecPmxC6upYY0lx"
+    },
+    {
+      "_id": "9qOUlEce6081wIV7",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.tSqwpI2uEG7AA0BS",
+      "name": "Transmutador de Estados Físicos da Matéria",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        47,
+        47
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.9qOUlEce6081wIV7"
+    },
+    {
+      "_id": "2u4ElGub8vNg5uEu",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.KvUOdPLCgUrEswkQ",
+      "name": "Zar ‘Ha ‘tuk",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        48,
+        48
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.2u4ElGub8vNg5uEu"
+    },
+    {
+      "_id": "JunzFLELLC3loKuQ",
+      "type": "document",
+      "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.TMbT8bOFwu9bUMiA",
+      "name": "ZF-1",
+      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "description": "",
+      "weight": 1,
+      "range": [
+        49,
+        49
+      ],
+      "drawn": false,
+      "flags": {},
+      "_key": "!tables.results!ACjPR1OgdFEbOlSM.JunzFLELLC3loKuQ"
+    }
+  ],
+  "_key": "!tables!ACjPR1OgdFEbOlSM"
+}

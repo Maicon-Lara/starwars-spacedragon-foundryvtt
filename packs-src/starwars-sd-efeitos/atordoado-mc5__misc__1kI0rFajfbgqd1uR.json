@@ -1,0 +1,82 @@
+{
+  "folder": "uax4aqgGveBGCwfn",
+  "name": "Atordoado · MC5",
+  "type": "misc",
+  "_id": "1kI0rFajfbgqd1uR",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "odo_id": "atordoado-mc5",
+    "description": "Atordoado por 30 segundos.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 0,
+    "magic_item": false,
+    "is_equipped": false
+  },
+  "effects": [],
+  "flags": {
+    "old-dragon-2-qualidade-de-vida": {
+      "effectTemplate": {
+        "id": "1kI0rFajfbgqd1uR",
+        "name": "Atordoado · MC5",
+        "icon": "icons/svg/aura.svg",
+        "enabled": true,
+        "origin": "Space Dragon — Arsenal Galáctico",
+        "sourceActorUuid": "",
+        "association": {
+          "type": "",
+          "id": "",
+          "name": "",
+          "effectId": ""
+        },
+        "description": "Atordoado por 30 segundos.",
+        "gmNotes": "",
+        "deleteOnExpire": true,
+        "duration": {
+          "type": "rounds",
+          "value": 3,
+          "remaining": 3,
+          "expiresAt": 0
+        },
+        "conditional": {
+          "enabled": false,
+          "flow": "if",
+          "trigger": "manual",
+          "conditions": [],
+          "actions": []
+        },
+        "eventAction": {
+          "type": "none",
+          "formula": "1d20",
+          "target": "self",
+          "resourceName": "",
+          "radius": 0,
+          "privateResult": false
+        },
+        "uses": {
+          "max": 0,
+          "remaining": 0,
+          "resetOnRest": true
+        },
+        "modifiers": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "sort": 200000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!1kI0rFajfbgqd1uR"
+}

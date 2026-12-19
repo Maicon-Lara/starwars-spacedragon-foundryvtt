@@ -1,0 +1,89 @@
+{
+  "folder": "uax4aqgGveBGCwfn",
+  "name": "Tezlan · imóvel",
+  "type": "misc",
+  "_id": "a9wkdZoFxdxckdoO",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "odo_id": "tezlan-imovel",
+    "description": "Crítico em construto.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 0,
+    "magic_item": false,
+    "is_equipped": false
+  },
+  "effects": [],
+  "flags": {
+    "old-dragon-2-qualidade-de-vida": {
+      "effectTemplate": {
+        "id": "a9wkdZoFxdxckdoO",
+        "name": "Tezlan · imóvel",
+        "icon": "icons/svg/aura.svg",
+        "enabled": true,
+        "origin": "Space Dragon — Arsenal Galáctico",
+        "sourceActorUuid": "",
+        "association": {
+          "type": "",
+          "id": "",
+          "name": "",
+          "effectId": ""
+        },
+        "description": "Crítico em construto.",
+        "gmNotes": "",
+        "deleteOnExpire": true,
+        "duration": {
+          "type": "rounds",
+          "value": 1,
+          "remaining": 1,
+          "expiresAt": 0
+        },
+        "conditional": {
+          "enabled": false,
+          "flow": "if",
+          "trigger": "manual",
+          "conditions": [],
+          "actions": []
+        },
+        "eventAction": {
+          "type": "none",
+          "formula": "1d20",
+          "target": "self",
+          "resourceName": "",
+          "radius": 0,
+          "privateResult": false
+        },
+        "uses": {
+          "max": 0,
+          "remaining": 0,
+          "resetOnRest": true
+        },
+        "modifiers": [
+          {
+            "key": "movement.normal",
+            "mode": "override",
+            "value": "0",
+            "resolvedValue": null
+          }
+        ]
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "sort": 300000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!a9wkdZoFxdxckdoO"
+}

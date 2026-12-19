@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "PMG (Plasma Molecular Gun)",
+  "type": "weapon",
+  "_id": "lJarG4XNzxBivTl0",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "pmg-plasma-molecular-gun",
+    "description": "Arsenal Galáctico vol. I, p. 47, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6 (apenas seres vivos) (a ficha rola 1d6; o resto está no texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $120.000. Peso: 0,6 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nA PMG libera plasma ou um gás altamente aquecido. Ela é capaz de derrubar e matar uma pessoa, causando graves queimaduras.\nFoi desenvolvida pelo Departament Aeronautic Terran Administration (D.A.T.A) para ser usada especialmente no espaço, protegendo as estações orbitais de invasores sem o risco de causar danos às estruturas, como o casco e escotilhas, graças à tecnologia que dá nome a arma e que atinge apenas seres vivos.",
+    "quantity": 1,
+    "cost": "120.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 600,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 370,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!lJarG4XNzxBivTl0"
+}

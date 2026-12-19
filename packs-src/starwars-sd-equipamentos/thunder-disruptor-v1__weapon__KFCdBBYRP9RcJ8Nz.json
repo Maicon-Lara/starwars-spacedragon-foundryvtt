@@ -1,0 +1,38 @@
+{
+  "folder": "W3yBHYBMqgNBsq3E",
+  "name": "Thunder Disruptor V1",
+  "type": "weapon",
+  "_id": "KFCdBBYRP9RcJ8Nz",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "thunder-disruptor-v1",
+    "description": "Arsenal Galáctico vol. I, p. 55, por Luis Marsoti. Recompensa rara.\nTipo: arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: 1d8 +4d6 elétrico (a ficha rola 1d8+4d6; o resto está no texto).\nAlcance: 30 / 50 / 80 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $10.000.000. Peso: 5 Kg.\nCapaz de acabar com praticamente qualquer forma de vida em todo o universo, esta arma de longo alcance é tudo que um mercenário ou assassino de aluguel precisa para realizar seu trabalho. De qualquer maneira esta arma é utilizada com muita cautela ao longo das galáxias, pois existem pouquíssimas e todas elas são rastreáveis pela Indústria que as criou. Pouquíssimas foram vendidas sem uma licitação de alguma força especial de algum exército.\nA beleza desta arma em funcionamento chega a ser indescritível por quem usa, e o momento do impacto é sublime, azul e…",
+    "quantity": 1,
+    "cost": "10.000.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 5000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d8+4d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 30,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": true,
+    "versatile": false
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 450,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!KFCdBBYRP9RcJ8Nz"
+}

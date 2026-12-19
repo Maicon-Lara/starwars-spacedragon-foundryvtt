@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Disruptor Emocional",
+  "type": "weapon",
+  "_id": "5dUObbaM0bKQckGI",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "disruptor-emocional",
+    "description": "Arsenal Galáctico vol. I, p. 25, por Francisco Martellini. Recompensa comum.\nTipo: à distância. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver descrição (a ficha não rola dano: ver o texto).\nAlcance: 5 / 10 / 15 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $25.000. Peso: 0,4 Kg.\nO disruptor emocional foi criado por serviços de inteligência como uma arma de infiltração e assassinato, causando um estado depressivo no alvo através da aplicação de um forte campo magnético concentrado, que diminui os níveis de serotonina.\nPara cada disparo, o alvo deve fazer uma JP de CON, com uma penalidade cumulativa de 2 para cada falha. Quanto o valor da JP de CON tiver sido reduzida a metade, o alvo deve rolar o teste novamente para não tentar se suicidar, mas em caso de sucesso, perde 1d4 pontos de vida, ficando cada vez mais apático e debilitado.\nA arma deve ser usada de perto, mas devido a seu pequeno tamanho (bônus de +1 para ocultação), pode ser escondida facilmente pelo usuário, mesmo quando a estiver usando. Para cada 1d12 dias que alguém carregar consigo esta arma, deve fazer uma JP similar a descrita acima, com o mesma penalidade, mas com um agravante cumulativo de 1 para cada uso, para não sofrer os mesmos efeitos.",
+    "quantity": 1,
+    "cost": "25.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 400,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 5,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 150,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!5dUObbaM0bKQckGI"
+}

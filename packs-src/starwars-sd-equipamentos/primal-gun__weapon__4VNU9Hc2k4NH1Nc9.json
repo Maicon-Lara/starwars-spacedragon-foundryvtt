@@ -1,0 +1,38 @@
+{
+  "folder": "W3yBHYBMqgNBsq3E",
+  "name": "Primal Gun",
+  "type": "weapon",
+  "_id": "4VNU9Hc2k4NH1Nc9",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "primal-gun",
+    "description": "Arsenal Galáctico vol. I, p. 48, por Atailton Miranda. Recompensa rara.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 3d6.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: sem preço. Peso: 5 Kg.\nEssa arma massiva de design estranho é muito rara; apenas um punhado existe em ruinas perdidas nos confins do universo.\nOriunda de uma Civilização Extinta, cada arma tem uma IA ( inteligência artificial) com personalidade própria que analisa a personalidade de seu portador e permite (ou não) ser usada por ele. Depois de aceitar um portador, a arma não funciona nas mãos de outra pessoa. Em suma, cada arma é um NPC com personalidade definida pelo mestre. As Primal Guns aprendem rápido; com 1 mes de convivencia podem aprender o idiooma do seu dono; mas elas se recusam a revelar detalhes de sua civilização de origem. Cada Primal Gun possui uma Habilidade especial: existem relatos de uma que pode emitir um pulso magnético capaz de desativar androides; e outra que pode emitir uma rajada concentrada ( dano duplo)... as habilidades adicionais de cada arma podem ser usadas apenas 1 vez por dia.\nNão se sabe qual a fonte de energia dessas armas. tentativas de desmonta-las força a arma a ativar sua auto destruição (uma grande explosão, dano muito alto, à escolha do mestre).",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 5000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "3d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 10,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 380,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!4VNU9Hc2k4NH1Nc9"
+}

@@ -1,0 +1,38 @@
+{
+  "folder": "EPkcIb6UASpCoDu8",
+  "name": "Contensor Nebrático Zulkavoriano",
+  "type": "weapon",
+  "_id": "UZRB8Y1DmZDnTeiK",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "contensor-nebratico-zulkavoriano",
+    "description": "Arsenal Galáctico vol. I, p. 22, por Anderson Orsi. Recompensa comum.\nTipo: à distância. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: - (a ficha não rola dano: ver o texto).\nAlcance: 5 / 10 / 20 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $20.000. Peso: 3 Kg carregada.\nArma criada pelo pacifico império Zulkavoriano, tem como principal função conter criaturas furiosas ou com grande capacidade destrutiva.\nO tanque da arma é carregado a vácuo e permite que a substância seja lançada em formato oval. Ao atingir o alvo, entrando em contato com microrganismos, ela se torna de líquida a pegajosa podendo conter, grudando no corpo da vítima, e em mais de uma vítima levando em conta a proximidade, alguém por 1d6 turnos.\nQuanto mais à vítima se mexe ou tenta se libertar mais suas moléculas se tornam resistentes adicionando +1 turno ao tempo de contensão e sua massa multiplicasse.\nAo final do período a substância torna-se liquida.\nEsta arma pode realizar até 5 disparos.\nLiberando cerca de 250 ml da substância por disparo. Ultrapassando o limite de 1d6+10 turnos a substância cobre todo o corpo da vítima e suas moléculas tão agitadas que irá endurecer ao invés de liquefazer podendo matar a vítima por asfixia.",
+    "quantity": 1,
+    "cost": "20.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 3000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 5,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": true
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 120,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!UZRB8Y1DmZDnTeiK"
+}

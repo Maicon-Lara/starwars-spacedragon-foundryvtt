@@ -44,6 +44,7 @@ import { mestreJournal } from "./data/mestre-journal.mjs";
 import { criacaoJournal } from "./data/criacao-journal.mjs";
 import { macros } from "./data/macros.mjs";
 import { CORES_DE_PASTA } from "./data/pastas.mjs";
+import { arsenal } from './arsenal.mjs';
 import { astroJournal, tabelasAstro } from './astro.mjs';
 import { tabelas } from "./data/tabelas.mjs";
 import { EFEITOS_CRITICOS, templateDoQdV, QDV_ID, QDV_FLAG } from "./data/efeitos-criticos.mjs";
@@ -542,7 +543,8 @@ const CAPITULOS = [
     "Motores, combustível e gente."],
   [bestiarioJournal, "bestiario", "O que vive lá fora, e o que ele quer de você."],
   [astroJournal, 'naves', 'Uma oficina sobre rodas.'],
-  [mestreJournal, "mestre", "A parte que os jogadores não leem."],
+  [mestreJournal, 'mestre', 'A parte que os jogadores não leem.'],
+  [arsenal.guia, 'equip', 'O que veio na caixa do contrabandista?'],
 ];
 
 function buildJournalDocs() {
@@ -579,6 +581,22 @@ function buildEfeitosDocs() {
   const docs = [];
   // "Críticos", e nenhum dos quatro nomes que o QdV usa para amarrar o efeito a
   // uma classe, raça, magia ou equipamento — ver data/efeitos-criticos.mjs.
+  const arsenalQdv = folderDoc("Arsenal Galáctico", "Item", "efeitos");
+  arsenalQdv.color = "#5a3d7c";
+  docs.push(arsenalQdv);
+  const modelos = [
+    ["Paralisia · VMAS-33", "Sem reação. Só pode fazer uma JP no próprio turno.", 3, []],
+    ["Atordoado · MC5", "Atordoado por 30 segundos.", 3, []],
+    ["Tezlan · imóvel", "Crítico em construto.", 1, [{key:"movement.normal",mode:"override",value:0}]],
+    ["Esporos · Bzzzper", "Perda de um ponto de Constituição após falhar na JPF.", 0, [{key:"constituicao",mode:"add",value:-1}]]
+  ];
+  modelos.forEach(([nome,descricao,n,modificadores],i)=>{
+    const modelo={nome,descricao,modificadores,de:"Arsenal Galáctico",icone:"icons/svg/aura.svg",
+      apagarAoExpirar:n>0,duracao:n?{type:"rounds",value:n}:undefined};
+    docs.push(efeitoQdVDoc(modelo,arsenalQdv._id,(i+1)*100000,{
+      modulo:QDV_ID,flag:QDV_FLAG,template:templateDoQdV
+    }));
+  });
   const pasta = folderDoc("Críticos", "Item", "efeitos");
   docs.push(pasta);
   EFEITOS_CRITICOS.forEach((e, i) => {
@@ -633,12 +651,12 @@ async function main() {
   console.log("Gerando compêndios de Star Wars (Space Dragon)…");
   await compile(ESPECIES_PACK, buildEspeciesDocs());
   await compile(CLASSES_PACK, buildClassesDocs());
-  await compile(EQUIPAMENTOS_PACK, buildEquipamentosDocs());
+  await compile(EQUIPAMENTOS_PACK, [...buildEquipamentosDocs(), ...arsenal.armas]);
   await compile(PODERES_PACK, buildPoderesDocs());
   await compile(BESTIARIO_PACK, buildBestiarioDocs());
   await compile(JOURNAL_PACK, buildJournalDocs());
   await compile(MACROS_PACK, buildMacrosDocs());
-  await compile(TABELAS_PACK, buildTabelasDocs());
+  await compile(TABELAS_PACK, [...buildTabelasDocs(), ...arsenal.tabelas]);
   await compile(EFEITOS_PACK, buildEfeitosDocs());
   console.log("Concluído.");
 }

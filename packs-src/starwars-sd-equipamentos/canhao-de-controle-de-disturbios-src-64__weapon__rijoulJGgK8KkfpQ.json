@@ -1,0 +1,38 @@
+{
+  "folder": "yGf0AkthCDi6boqU",
+  "name": "Canhão de Controle de Distúrbios SRC-64",
+  "type": "weapon",
+  "_id": "rijoulJGgK8KkfpQ",
+  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "system": {
+    "odo_id": "canhao-de-controle-de-disturbios-src-64",
+    "description": "Arsenal Galáctico vol. I, p. 17, por Matheus Gonzaga. Recompensa valiosa.\nTipo: arremesso e arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: 1d10 (ver texto) (a ficha rola 1d10; o resto está no texto).\nAlcance: Ver texto. Preço: $60.000. Peso: 10 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nMuito utilizada em prisões espaciais de grande porte e pela polícia civil das grandes megalópoles, O Canhão de Controle de Distúrbios SRCC-64 é a solução ideal quando o que se precisa é dispersar grandes multidões raivosas. O seu gatilho dianteiro lança pequenas granadas de energia que, no impacto, explodem em feixes de luz fortíssimos. Todos na área de 20m² ficam atordoados por um turno e recebem -4 em ações que dependam da visão por três turnos. Alvos que não sejam pegos de surpresa e saibam do efeito das granadas, tem direito a um teste de Destreza para se protegerem. Estar em contato com a granada no momento de sua explosão causa dano por calor de 1d10. Adicionalmente, o segundo gatilho dispara uma forte onda sonora que derruba o alvo caso este não seja bem sucedido em um teste de Força ou Destreza (o alvo escolhe). As granadas requerem um turno para recarregar. As ondas sonoras são de uso livre (um eficiente sistema propulsor ondulatório cuida da recarga delas).\nObs.: o dano se aplica apenas se em contato com a granada de luz no momento de sua explosão. O alcance é 20/40/60 (granadas) e 10/20/30 (ondas sonoras).",
+    "quantity": 1,
+    "cost": "60.000 créditos",
+    "weight_in_load": 0,
+    "weight_in_grams": 10000,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ranged",
+    "damage_type": "none",
+    "damage": "1d10",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 20,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": true,
+    "versatile": false
+  },
+  "effects": [],
+  "flags": {},
+  "sort": 70,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!rijoulJGgK8KkfpQ"
+}
