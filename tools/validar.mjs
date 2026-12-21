@@ -532,7 +532,12 @@ prosaSolta();
       erro("bestiario-reliquias", c, `relíquias "${c.system.treasure}", o livro diz "${esperado}"`);
     }
   }
-  const comReliquia = criaturas.filter((c) => c.system.treasure).length;
+  const doCenario = criaturas.filter(c=>c.flags?.["starwars-sd"]?.saqueDoCenario);
+  if (doCenario.length !== 31) erro("bestiario-saque", {name:"bestiário"}, "esperadas 31 sugestões do cenário");
+  for (const c of criaturas) {
+    if (!/^[ODU](, [ODU]){0,2}$/.test(c.system.treasure ?? "")) erro("bestiario-saque",c,"categoria de saque ausente ou inválida");
+  }
+  const comReliquia = criaturas.filter(c=>c.system.treasure && !c.flags?.["starwars-sd"]?.saqueDoCenario).length;
   if (comReliquia !== 15) {
     erro("bestiario-reliquias", { name: "bestiário" }, `${comReliquia} criaturas com relíquia, o livro dá 15`);
   }

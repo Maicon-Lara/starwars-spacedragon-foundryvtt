@@ -19,7 +19,8 @@
     "ca": "15",
     "jp": "11",
     "mo": "90%",
-    "xp": "2.615"
+    "xp": "2.615",
+    "treasure": "O, D, U"
   },
   "prototypeToken": {
     "name": "Tiranossauro",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

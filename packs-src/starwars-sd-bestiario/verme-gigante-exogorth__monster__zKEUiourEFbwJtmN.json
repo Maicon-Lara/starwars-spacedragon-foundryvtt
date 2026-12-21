@@ -18,7 +18,8 @@
     "ca": "11",
     "jp": "15",
     "mo": "70%",
-    "xp": "280"
+    "xp": "280",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Verme gigante (Exogorth)",
@@ -140,6 +141,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

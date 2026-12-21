@@ -20,7 +20,8 @@
     "ca": "17",
     "jp": "11",
     "mo": "80%",
-    "xp": "945"
+    "xp": "945",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Pteroave",
@@ -176,6 +177,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

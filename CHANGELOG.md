@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.56.0 — Saque e relíquias tecnológicas
+
+Na ficha de ameaça das 46 criaturas do bestiário, clique em Gerar e escolha Saque comum, Relíquia tecnológica ou Saque completo. O Mestre recebe o resultado em segredo e pode entregar os itens pelo chat. Shift + Gerar mantém a rolagem original.
+
+A T11-3 inclui naves e veículos como registros de posse. A instabilidade fica no diário privado e suas falhas são resolvidas pelo Mestre. A interface ainda precisa de validação em mesa.
+
 ## 1.55.0 — Arsenal Galáctico e QdV
 
 Arsenal Galáctico vol. I traz 49 armas, seis tabelas roláveis, guia com créditos e quatro modelos de efeitos para o QdV. Ative a automação de armas no Space Dragon, marque o alvo e use BAD ou BAC na ficha. O guia explica os modos de disparo e as ações que dependem do Mestre.

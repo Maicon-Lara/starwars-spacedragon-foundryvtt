@@ -19,7 +19,8 @@
     "ca": "13",
     "jp": "16",
     "mo": "90%",
-    "xp": "100"
+    "xp": "100",
+    "treasure": "O"
   },
   "prototypeToken": {
     "name": "Lobo sônico (Nexu/loth-wolf)",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

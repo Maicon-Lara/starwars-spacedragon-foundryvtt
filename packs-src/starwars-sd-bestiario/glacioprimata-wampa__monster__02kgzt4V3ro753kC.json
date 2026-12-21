@@ -19,7 +19,8 @@
     "ca": "14",
     "jp": "13",
     "mo": "80%",
-    "xp": "875"
+    "xp": "875",
+    "treasure": "D, U"
   },
   "prototypeToken": {
     "name": "Glacioprimata (Wampa)",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

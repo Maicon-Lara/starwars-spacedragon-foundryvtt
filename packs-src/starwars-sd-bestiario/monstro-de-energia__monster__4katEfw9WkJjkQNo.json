@@ -18,7 +18,8 @@
     "ca": "14",
     "jp": "1",
     "mo": "60%",
-    "xp": "450"
+    "xp": "450",
+    "treasure": "O"
   },
   "prototypeToken": {
     "name": "Monstro de energia",
@@ -140,6 +141,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

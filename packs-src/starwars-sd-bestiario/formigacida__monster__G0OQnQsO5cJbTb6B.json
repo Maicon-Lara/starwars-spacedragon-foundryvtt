@@ -18,7 +18,8 @@
     "ca": "13",
     "jp": "16",
     "mo": "90%",
-    "xp": "100"
+    "xp": "100",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Formigácida",
@@ -174,6 +175,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

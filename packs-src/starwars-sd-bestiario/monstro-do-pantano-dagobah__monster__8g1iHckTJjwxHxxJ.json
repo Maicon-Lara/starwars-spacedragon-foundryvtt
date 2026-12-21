@@ -19,7 +19,8 @@
     "ca": "14",
     "jp": "13",
     "mo": "80%",
-    "xp": "875"
+    "xp": "875",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Monstro do pântano (Dagobah)",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

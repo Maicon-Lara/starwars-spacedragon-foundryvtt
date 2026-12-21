@@ -15,7 +15,11 @@
     "is_equipped": false
   },
   "effects": [],
-  "flags": {},
+  "flags": {
+    "starwars-sd": {
+      "saque": "U"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,

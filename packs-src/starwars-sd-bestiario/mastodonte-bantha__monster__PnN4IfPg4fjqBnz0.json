@@ -19,7 +19,8 @@
     "ca": "15",
     "jp": "11",
     "mo": "80%",
-    "xp": "2.075"
+    "xp": "2.075",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Mastodonte (Bantha)",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

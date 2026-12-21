@@ -20,7 +20,8 @@
     "ca": "16",
     "jp": "14",
     "mo": "80%",
-    "xp": "555"
+    "xp": "555",
+    "treasure": "D"
   },
   "prototypeToken": {
     "name": "Crocossauro",
@@ -176,6 +177,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

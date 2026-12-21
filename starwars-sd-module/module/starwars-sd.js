@@ -122,3 +122,5 @@ Hooks.once("ready", () => {
 
 import { registrarAstro } from "./astro.js";
 registrarAstro();
+import { ligarSaque } from "./saque.js";
+ligarSaque();

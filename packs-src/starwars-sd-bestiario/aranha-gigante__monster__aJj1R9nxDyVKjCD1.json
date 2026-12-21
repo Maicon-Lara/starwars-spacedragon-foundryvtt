@@ -20,7 +20,8 @@
     "ca": "14",
     "jp": "15",
     "mo": "70%",
-    "xp": "205"
+    "xp": "205",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Aranha gigante",
@@ -176,6 +177,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

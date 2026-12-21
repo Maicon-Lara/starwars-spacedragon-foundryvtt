@@ -19,7 +19,8 @@
     "ca": "15",
     "jp": "12",
     "mo": "80%",
-    "xp": "2.075"
+    "xp": "2.075",
+    "treasure": "O, D, U"
   },
   "prototypeToken": {
     "name": "Tentaculoide (Dianoga colossal)",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

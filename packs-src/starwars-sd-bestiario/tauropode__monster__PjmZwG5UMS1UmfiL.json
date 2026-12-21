@@ -19,7 +19,8 @@
     "ca": "14",
     "jp": "15",
     "mo": "90%",
-    "xp": "360"
+    "xp": "360",
+    "treasure": "D"
   },
   "prototypeToken": {
     "name": "Taurópode",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

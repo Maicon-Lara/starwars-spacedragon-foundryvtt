@@ -20,7 +20,8 @@
     "ca": "14",
     "jp": "16",
     "mo": "60%",
-    "xp": "405"
+    "xp": "405",
+    "treasure": "D"
   },
   "prototypeToken": {
     "name": "Escaravelho radioativo",
@@ -142,6 +143,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

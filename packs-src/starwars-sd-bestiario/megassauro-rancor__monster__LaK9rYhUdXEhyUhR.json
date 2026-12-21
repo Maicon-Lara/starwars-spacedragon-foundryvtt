@@ -19,7 +19,8 @@
     "ca": "16",
     "jp": "12",
     "mo": "90%",
-    "xp": "1.975"
+    "xp": "1.975",
+    "treasure": "O, D, U"
   },
   "prototypeToken": {
     "name": "Megassauro (Rancor)",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

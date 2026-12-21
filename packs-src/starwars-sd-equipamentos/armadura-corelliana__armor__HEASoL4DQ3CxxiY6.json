@@ -16,7 +16,11 @@
     "bonus_ca": 7
   },
   "effects": [],
-  "flags": {},
+  "flags": {
+    "starwars-sd": {
+      "saque": "D"
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,

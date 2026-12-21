@@ -18,7 +18,8 @@
     "ca": "10",
     "jp": "19",
     "mo": "60%",
-    "xp": "37"
+    "xp": "37",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Bolha verde",
@@ -105,6 +106,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

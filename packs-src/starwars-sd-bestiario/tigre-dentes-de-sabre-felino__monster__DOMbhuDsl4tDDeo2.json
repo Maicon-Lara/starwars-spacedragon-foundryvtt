@@ -19,7 +19,8 @@
     "ca": "14",
     "jp": "14",
     "mo": "90%",
-    "xp": "735"
+    "xp": "735",
+    "treasure": "O"
   },
   "prototypeToken": {
     "name": "Tigre dentes-de-sabre (felino)",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

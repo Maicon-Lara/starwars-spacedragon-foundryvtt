@@ -141,6 +141,10 @@
         "rm": "15%",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": false
     }
   },
   "_stats": {

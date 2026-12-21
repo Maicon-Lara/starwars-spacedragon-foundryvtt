@@ -19,7 +19,8 @@
     "ca": "18",
     "jp": "12",
     "mo": "80%",
-    "xp": "1.480"
+    "xp": "1.480",
+    "treasure": "D, U"
   },
   "prototypeToken": {
     "name": "Gigante de pedra",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": "6/ácido"
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

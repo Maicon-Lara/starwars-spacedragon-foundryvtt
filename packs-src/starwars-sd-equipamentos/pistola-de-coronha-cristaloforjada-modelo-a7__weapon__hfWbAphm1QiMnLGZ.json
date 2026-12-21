@@ -29,7 +29,11 @@
     "versatile": true
   },
   "effects": [],
-  "flags": {},
+  "flags": {
+    "starwars-sd": {
+      "saque": "O"
+    }
+  },
   "sort": 320,
   "ownership": {
     "default": 0

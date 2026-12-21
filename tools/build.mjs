@@ -495,15 +495,62 @@ function buildPoderesDocs() {
 }
 
 // ── Pack de bestiário (Actors do tipo monster) ──
+// As categorias já indicadas pelo livro têm prioridade. Para as feras
+// sem indicação, sorteamos entre os bens das vítimas ou do covil.
+function saqueDaFera(nome) {
+  if (/Gigantossauro|Megassauro|Tiranossauro|Sarlacc|Tentaculoide/.test(nome)) return "O, D, U";
+  if (/Gigante de pedra|Glacioprimata|Monstro de lava|Monstro de gelo|Rinoceratops/.test(nome)) return "D, U";
+  if (/Cristaloide|Escaravelho|Encrustáceo|Taurópode|Crocossauro/.test(nome)) return "D";
+  if (/Raptossauro|Tigre dentes|Lobo sônico|Vampiro energético|Monstro de energia/.test(nome)) return "O";
+  return "U";
+}
+
+function equipamentosComSaque() {
+  const docs=[...buildEquipamentosDocs(),...arsenal.armas];
+  const registros=folderDoc("Registros de transporte","Item","equipamentos");
+  registros.color="#42679c";
+  docs.push(registros);
+  const modelos=[
+    ["Landspeeder X-34","Veículo"],["Moto speeder 74-Z","Veículo"],["Andador AT-ST","Veículo"],
+    ["Caça Y-wing","Nave","Caça"],["Caça X-wing","Nave","Caça"],
+    ["Cargueiro YT-1300","Nave","Cargueiro"],["Corveta CR90","Nave","Escolta"],
+    ["Cruzador Consular","Nave","Cruzador"]
+  ];
+  modelos.forEach(([nome,tipo,casco],i)=>{
+    const doc=miscDoc({nome,desc:"Registro de posse. "+tipo+(casco?" · perfil "+casco:"")+". Não altera os atributos do portador."},registros._id,"transporte",(i+1)*100000);
+    doc.flags["starwars-sd"]={transporte:tipo,casco:casco??null};
+    docs.push(doc);
+  });
+  const pastas=new Map(docs.filter(d=>d.type==="Item").map(d=>[d._id,d.name]));
+  for (const item of docs) {
+    const pasta=pastas.get(item.folder);
+    let categoria;
+    if (pasta==="Sabres de Luz") continue;
+    if (item.type==="weapon" || pasta==="Granadas e Explosivos") categoria="O";
+    if (item.type==="armor") categoria="D";
+    if (["Medicina","Aparelhos e Kits"].includes(pasta)) categoria="U";
+    if (categoria) item.flags["starwars-sd"]={...item.flags["starwars-sd"],saque:categoria};
+  }
+  return docs;
+}
+
 function buildBestiarioDocs() {
   const docs = [];
   for (const grupo of gruposBestiario) {
     const folder = folderDoc(grupo.folder, "Actor", "bestiario");
     docs.push(folder);
     grupo.monstros.forEach((m, i) => {
-      docs.push(monsterDoc(m, folder._id, grupo.folder, (i + 1) * 100000));
+      const doc=monsterDoc(m, folder._id, grupo.folder, (i + 1) * 100000);
+      doc.system.treasure ||= saqueDaFera(m.nome);
+      doc.flags["starwars-sd"]={...doc.flags["starwars-sd"],saque:true,saqueDoCenario:!m.tesouro};
+      docs.push(doc);
     });
   }
+  const fontes=docs.filter(d=>d.type==="monster").map(d=>({
+    id:d._id,slug:d.system.odo_id,nome:d.name,padrao:d.system.treasure
+  }));
+  fs.writeFileSync(path.join(ROOT,"starwars-sd-module/module/saque-fontes.js"),
+    "// Gerado pelo bestiário para fichas antigas.\nexport default "+JSON.stringify(fontes,null,2)+";\n");
   return docs;
 }
 
@@ -651,7 +698,7 @@ async function main() {
   console.log("Gerando compêndios de Star Wars (Space Dragon)…");
   await compile(ESPECIES_PACK, buildEspeciesDocs());
   await compile(CLASSES_PACK, buildClassesDocs());
-  await compile(EQUIPAMENTOS_PACK, [...buildEquipamentosDocs(), ...arsenal.armas]);
+  await compile(EQUIPAMENTOS_PACK, equipamentosComSaque());
   await compile(PODERES_PACK, buildPoderesDocs());
   await compile(BESTIARIO_PACK, buildBestiarioDocs());
   await compile(JOURNAL_PACK, buildJournalDocs());

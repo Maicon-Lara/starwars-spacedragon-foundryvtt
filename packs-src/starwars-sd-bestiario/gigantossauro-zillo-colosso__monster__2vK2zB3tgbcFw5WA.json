@@ -19,7 +19,8 @@
     "ca": "18",
     "jp": "6",
     "mo": "90%",
-    "xp": "7.250"
+    "xp": "7.250",
+    "treasure": "O, D, U"
   },
   "prototypeToken": {
     "name": "Gigantossauro (Zillo/colosso)",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

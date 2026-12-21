@@ -19,7 +19,8 @@
     "ca": "14",
     "jp": "15",
     "mo": "80%",
-    "xp": "635"
+    "xp": "635",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Lagarto do deserto (dewback bravo)",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

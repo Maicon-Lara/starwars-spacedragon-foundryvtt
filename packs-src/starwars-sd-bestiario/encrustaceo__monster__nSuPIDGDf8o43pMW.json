@@ -19,7 +19,8 @@
     "ca": "16",
     "jp": "14",
     "mo": "70%",
-    "xp": "405"
+    "xp": "405",
+    "treasure": "D"
   },
   "prototypeToken": {
     "name": "Encrustáceo",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": "4/ácido"
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

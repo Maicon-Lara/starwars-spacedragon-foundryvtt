@@ -19,7 +19,8 @@
     "ca": "12",
     "jp": "12",
     "mo": "70%",
-    "xp": "1.390"
+    "xp": "1.390",
+    "treasure": "O, D, U"
   },
   "prototypeToken": {
     "name": "Lula da areia (Sarlacc jovem)",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

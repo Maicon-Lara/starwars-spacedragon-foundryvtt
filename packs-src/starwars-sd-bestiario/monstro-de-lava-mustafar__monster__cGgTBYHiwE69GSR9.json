@@ -19,7 +19,8 @@
     "ca": "15",
     "jp": "14",
     "mo": "70%",
-    "xp": "735"
+    "xp": "735",
+    "treasure": "D, U"
   },
   "prototypeToken": {
     "name": "Monstro de lava (Mustafar)",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

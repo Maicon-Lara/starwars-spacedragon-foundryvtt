@@ -18,7 +18,8 @@
     "ca": "13",
     "jp": "16",
     "mo": "90%",
-    "xp": "37"
+    "xp": "37",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Zangão gigante",
@@ -140,6 +141,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

@@ -19,7 +19,8 @@
     "ca": "16",
     "jp": "14",
     "mo": "80%",
-    "xp": "945"
+    "xp": "945",
+    "treasure": "D"
   },
   "prototypeToken": {
     "name": "Cristaloide",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": "6/físico"
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

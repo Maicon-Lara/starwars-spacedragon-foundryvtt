@@ -19,7 +19,8 @@
     "ca": "17",
     "jp": "12",
     "mo": "90%",
-    "xp": "1.390"
+    "xp": "1.390",
+    "treasure": "D, U"
   },
   "prototypeToken": {
     "name": "Rinoceratops (Reek)",
@@ -175,6 +176,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

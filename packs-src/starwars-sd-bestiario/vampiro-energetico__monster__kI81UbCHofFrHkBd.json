@@ -19,7 +19,8 @@
     "ca": "13",
     "jp": "14",
     "mo": "70%",
-    "xp": "280"
+    "xp": "280",
+    "treasure": "O"
   },
   "prototypeToken": {
     "name": "Vampiro energético",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

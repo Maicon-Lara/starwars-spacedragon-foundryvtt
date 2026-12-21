@@ -17,7 +17,8 @@
     "ca": "11",
     "jp": "19",
     "mo": "100%",
-    "xp": "10"
+    "xp": "10",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Medusa elétrica",
@@ -139,6 +140,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

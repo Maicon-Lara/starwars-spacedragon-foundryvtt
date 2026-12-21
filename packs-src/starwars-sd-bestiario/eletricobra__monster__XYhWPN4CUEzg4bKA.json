@@ -19,7 +19,8 @@
     "ca": "14",
     "jp": "14",
     "mo": "60%",
-    "xp": "100"
+    "xp": "100",
+    "treasure": "U"
   },
   "prototypeToken": {
     "name": "Eletricobra",
@@ -141,6 +142,10 @@
         "rm": "",
         "rd": ""
       }
+    },
+    "starwars-sd": {
+      "saque": true,
+      "saqueDoCenario": true
     }
   },
   "_stats": {

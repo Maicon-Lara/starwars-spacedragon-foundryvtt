@@ -1,0 +1,40 @@
+{
+  "folder": "5poXyBZfdoKszgdB",
+  "name": "Cruzador Consular",
+  "type": "misc",
+  "_id": "zmjhB5PV9tiVpoWr",
+  "img": "systems/olddragon2e/assets/icons/misc.svg",
+  "system": {
+    "odo_id": "cruzador-consular",
+    "description": "Registro de posse. Nave · perfil Cruzador. Não altera os atributos do portador.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 0,
+    "magic_item": false,
+    "is_equipped": false
+  },
+  "effects": [],
+  "flags": {
+    "starwars-sd": {
+      "transporte": "Nave",
+      "casco": "Cruzador"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "sort": 800000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!zmjhB5PV9tiVpoWr"
+}
