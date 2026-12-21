@@ -32,7 +32,7 @@ function html(text) {
 }
 const [intro,...sections] = md.split("\n# Droides astromecânicos")[1].trim().split(/^## /m);
 export const astroJournal = {title:"Droides astromecânicos", pages:[
-  {title:"Companheiros da tripulação",content:html(intro)+"<p>O Mestre pode usar <strong>Gerar astromecânico</strong> na lista de Atores. Abra Astromecânico na ficha de ajudante para consultar os módulos e testar programas. As quatro tabelas também estão no compêndio de Tabelas.</p>"},
+  {title:"Companheiros da tripulação",content:html(intro)+"<p>O Mestre pode usar <strong>Gerar astromecânico</strong> na lista de Atores. Na aba Astromecânico, consulte os módulos e teste os programas. A proteção e a Moral ficam na lateral. Use Ataques para a descarga e a serra. Na primeira abertura pelo proprietário, a ficha antiga recebe os atributos e o chassi sem recuperar PV. As quatro tabelas também estão no compêndio de Tabelas.</p>"},
   ...sections.map(s=>({title:s.split("\n")[0],content:html(s.slice(s.indexOf("\n")).trim())}))
 ]};
 

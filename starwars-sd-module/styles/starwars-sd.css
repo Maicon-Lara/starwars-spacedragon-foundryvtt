@@ -574,3 +574,32 @@
   font-size: 10px;
   opacity: .7;
 }
+
+/* Somente a ficha de ajudante que contém a programação do astromecânico. */
+.sheet-container.sw-droide .sw-droid-body {
+  padding: 10px 12px;
+  line-height: 1.35;
+  overflow-y: auto;
+  max-height: 100%;
+  color: #27241f;
+  background: rgba(248,244,226,.94);
+  border: 1px solid #b6ab91;
+  border-radius: 5px;
+}
+.sheet-container.sw-droide .sw-droid-body p {margin: 3px 0 8px;}
+.sheet-container.sw-droide .sw-droid-title {display:block; color:#234954; letter-spacing:.03em;}
+.sheet-container.sw-droide .sw-droid-grid {
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));
+  gap:5px; margin:6px 0 10px;
+}
+.sheet-container.sw-droide .sw-droid-roll {
+  width:100%;min-width:0;min-height:29px;height:auto;white-space:normal;
+  font-weight:bold;line-height:1.15;padding:5px 2px;
+  background:#284b55;color:#fff9e5;border:1px solid #1a3439;border-radius:4px;
+}
+.sheet-container.sw-droide .sw-droid-roll:hover {background:#396572;}
+.sheet-container.sw-droide .sidebar .sw-droid-jp {display:grid;gap:4px;width:100%;}
+.sheet-container.sw-droide .become-adventurer {display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;}
+.sheet-container.sw-droide nav.tabs {flex-wrap:wrap; height:auto; gap:3px;}
+.sheet-container.sw-droide nav.tabs > a {white-space:nowrap; padding:3px;}
+.sheet-container.sw-droide .sw-droid-attacks {flex:0 0 auto;}

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.58.0 — Ficha de astromecânico
+
+- Integra atributos, proteção, movimento e origem à ficha de ajudante. A aba Astromecânico reúne programas, módulos e memória.
+- Ao abrir um droide antigo como proprietário, a ficha preenche campos padrão e preserva PV, anotações e itens.
+
 ## 1.57.0 — Efeitos do QdV e instabilidade
 
 Atualize o Space Dragon para 1.45.0 ou superior antes de instalar. O compêndio Efeitos (QdV) reúne 58 modelos. Os visores térmico e de varredura têm efeitos vinculados. No cartão privado da relíquia, o Mestre pode testar instabilidade e rolar a T11-4. Os efeitos condicionais ainda exigem decisões do Mestre. A interface não foi testada em mesa.
