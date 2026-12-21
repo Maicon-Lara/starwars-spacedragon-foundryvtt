@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.57.0 — Efeitos do QdV e instabilidade
+
+Atualize o Space Dragon para 1.45.0 ou superior antes de instalar. O compêndio Efeitos (QdV) reúne 58 modelos. Os visores térmico e de varredura têm efeitos vinculados. No cartão privado da relíquia, o Mestre pode testar instabilidade e rolar a T11-4. Os efeitos condicionais ainda exigem decisões do Mestre. A interface não foi testada em mesa.
+
 ## 1.56.0 — Saque e relíquias tecnológicas
 
 Na ficha de ameaça das 46 criaturas do bestiário, clique em Gerar e escolha Saque comum, Relíquia tecnológica ou Saque completo. O Mestre recebe o resultado em segredo e pode entregar os itens pelo chat. Shift + Gerar mantém a rolagem original.

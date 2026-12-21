@@ -9,6 +9,8 @@
 
 /** Item daqui → nome do item equivalente no Space Dragon. */
 export const EQUIVALENTES = {
+  "estimulante de combate (ilegal, vicia)": "pilula de aprimoramento",
+  "granada de fumaca / dispersao": "granada de fumaca",
   "choque da forca": "choque mental",
   "colapso mental": "dano cerebral",
   "drenar a mente": "drenar mente",

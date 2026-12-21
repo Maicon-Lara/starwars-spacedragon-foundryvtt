@@ -15,7 +15,41 @@
     "is_equipped": false
   },
   "effects": [],
-  "flags": {},
+  "flags": {
+    "old-dragon-2-qualidade-de-vida": {
+      "effects": [
+        {
+          "id": "OfxDYAQnnXEjOill",
+          "name": "Visor de varredura estrutural",
+          "description": "−2 nos ataques enquanto utiliza o visor.",
+          "origin": "Star Wars SD · Aparatos tecnológicos",
+          "icon": "icons/svg/aura.svg",
+          "enabled": true,
+          "deleteOnExpire": false,
+          "association": {
+            "type": "",
+            "id": "",
+            "name": "",
+            "effectId": ""
+          },
+          "duration": {
+            "type": "permanent",
+            "value": 0,
+            "remaining": 0,
+            "expiresAt": 0
+          },
+          "modifiers": [
+            {
+              "key": "attack",
+              "mode": "add",
+              "value": "-2",
+              "resolvedValue": null
+            }
+          ]
+        }
+      ]
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,

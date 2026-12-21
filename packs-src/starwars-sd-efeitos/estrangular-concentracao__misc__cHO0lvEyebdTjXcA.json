@@ -1,0 +1,60 @@
+{
+  "folder": "e1cVDrjCeWDkcEGw",
+  "name": "Estrangular · concentração",
+  "type": "misc",
+  "_id": "cHO0lvEyebdTjXcA",
+  "img": "icons/svg/aura.svg",
+  "system": {
+    "odo_id": "estrangular-concentracao",
+    "description": "Imobilização por uma rodada. Resolva o dano e a renovação da concentração na mesa.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 0,
+    "magic_item": false,
+    "is_equipped": false
+  },
+  "effects": [],
+  "flags": {
+    "old-dragon-2-qualidade-de-vida": {
+      "effectTemplate": {
+        "id": "cHO0lvEyebdTjXcA",
+        "name": "Estrangular · concentração",
+        "description": "Imobilização por uma rodada. Resolva o dano e a renovação da concentração na mesa.",
+        "origin": "Star Wars SD · Poderes da Força",
+        "icon": "icons/svg/aura.svg",
+        "enabled": true,
+        "deleteOnExpire": true,
+        "association": {
+          "type": "",
+          "id": "",
+          "name": "",
+          "effectId": ""
+        },
+        "duration": {
+          "type": "rounds",
+          "value": 1,
+          "remaining": 1,
+          "expiresAt": 0
+        },
+        "modifiers": []
+      }
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "spacedragonbld01",
+    "exportSource": null
+  },
+  "sort": 48000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!cHO0lvEyebdTjXcA"
+}

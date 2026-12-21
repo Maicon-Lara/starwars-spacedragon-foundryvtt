@@ -624,8 +624,9 @@ function buildTabelasDocs() {
 // Os críticos que mudam um número da ficha, como modelos de efeito do módulo
 // "Old Dragon 2: Qualidade de Vida". O Mestre arrasta para a ficha e o CP, o
 // ataque ou o movimento mudam sozinhos. Ver data/efeitos-criticos.mjs.
+import { biblioteca, vincularVisores } from "../../space-dragon-foundryvtt/tools/efeitos-qdv.mjs";
 function buildEfeitosDocs() {
-  const docs = [];
+  const docs = biblioteca(true);
   // "Críticos", e nenhum dos quatro nomes que o QdV usa para amarrar o efeito a
   // uma classe, raça, magia ou equipamento — ver data/efeitos-criticos.mjs.
   const arsenalQdv = folderDoc("Arsenal Galáctico", "Item", "efeitos");
@@ -698,7 +699,7 @@ async function main() {
   console.log("Gerando compêndios de Star Wars (Space Dragon)…");
   await compile(ESPECIES_PACK, buildEspeciesDocs());
   await compile(CLASSES_PACK, buildClassesDocs());
-  await compile(EQUIPAMENTOS_PACK, equipamentosComSaque());
+  await compile(EQUIPAMENTOS_PACK, vincularVisores(equipamentosComSaque(),true));
   await compile(PODERES_PACK, buildPoderesDocs());
   await compile(BESTIARIO_PACK, buildBestiarioDocs());
   await compile(JOURNAL_PACK, buildJournalDocs());

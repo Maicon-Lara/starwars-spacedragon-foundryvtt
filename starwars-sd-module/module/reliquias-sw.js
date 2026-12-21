@@ -127,6 +127,7 @@ export function controles(msg,el,repetir){
     const linha=linhas[i];
     if(!linha) return;
     controle(linha,"Abrir ficha",async()=>{const doc=await globalThis.fromUuid(item.uuid);await doc.sheet.render(true);});
+    if(item.dados?.instabilidade) controle(linha,"Testar instabilidade",()=>testarInstabilidade(msg,item,i));
     const destino=msg.getFlag(mod,"entregas")?.[i];
     if(destino) linha.append("Entregue a "+destino);
     else controle(linha,"Entregar",()=>destinatario(msg,i));
@@ -138,3 +139,30 @@ export function controles(msg,el,repetir){
   });
 }
 
+// Este botão fica no cartão privado, para nunca enviar a chance na ficha.
+export function resolverFalha(dados,valor,acrescimo=0){
+  const especial=dados.instabilidade.valor===10;
+  const base=Number.parseInt(dados.instabilidade.texto,10);
+  if(!especial && !Number.isFinite(base)) throw Error("Instabilidade inválida");
+  const chance=especial?100:Math.min(100,base+acrescimo);
+  return {chance,falhou:especial||valor<chance,especial};
+}
+async function testarInstabilidade(msg,item,i){
+  if(!game.user.isGM || !msg.author?.isGM) return;
+  const chave="instabilidade"+i;
+  const estado=msg.getFlag(mod,chave)??{};
+  if(estado.inutilizada) return ui.notifications.warn("Esta relíquia ficou inutilizável.");
+  const mestres=ChatMessage.getWhisperRecipients("GM").map(u=>u.id).filter(Boolean);
+  if(!mestres.length) return;
+  const valor=(await new Roll("1d100").evaluate()).total;
+  const {chance,falhou,especial}=resolverFalha(item.dados,valor,estado.aumento??0);
+  const categoria=item.dados.categoria??({Arma:"Ofensivo",Veste:"Defensivo"}[item.dados.tipo.texto]??"Utilitário");
+  const texto=especial?"Defeito no primeiro uso e perda da relíquia.":valor+" em 1d100 · "+chance+"% · "+(falhou?"Falha":"Sem falha");
+  await ChatMessage.create({whisper:mestres,speaker:{alias:"Mestre"},content:`<div class="sw-cartao"><h4>${esc(item.nome)}</h4><p>${texto}</p></div>`});
+  if(!falhou) return;
+  const sd=await import("../../spacedragon/module/reliquias.js");
+  const defeito=await sd.rolarDefeito(categoria.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""));
+  if(especial || defeito.valor===10) estado.inutilizada=true;
+  if(defeito.valor===8) estado.aumento=(estado.aumento??0)+10;
+  await msg.setFlag(mod,chave,{...estado});
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Poderes da Força",
+  "sorting": "m",
+  "folder": null,
+  "type": "Item",
+  "_id": "e1cVDrjCeWDkcEGw",
+  "description": "",
+  "sort": 6,
+  "color": "#42679c",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "spacedragonbld01"
+  },
+  "_key": "!folders!e1cVDrjCeWDkcEGw"
+}
