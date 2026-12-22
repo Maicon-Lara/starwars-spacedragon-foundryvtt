@@ -35,6 +35,7 @@ const blindagem="Blindagem reforçada";
 const info=nome=>dados[2].find(r=>r[2]===nome);
 const chave=item=>item.flags?.[id]?.modulo;
 function peca(nome){
+  if(nome===serra) return armaAstro(nome,true,true);
   const [,,,custo,efeito]=info(nome);
   return {name:nome,type:"misc",system:{quantity:1,description:"Módulo de astromecânico · "+custo+" espaço(s). "+efeito},
     flags:{[id]:{modulo:nome,instalado:true}}};
@@ -82,6 +83,12 @@ export async function sincronizarCP(actor){
   const base=(actor._source?.system??actor.system).ac_extra??0;
   await actor.update({"system.ac_extra":Number(base)+atual-anterior,...(actor.type==="retainer"?{["flags."+id+".baseConferida"]:true}:{}),["flags."+id+".bonusChassi"]:atual});
 }
+export function maximoDoChassi(actor){
+  if(actor.type!=="retainer" || !actor.isOwner || actor.pack) return null;
+  const hp=(actor._source?.system??actor.system).hp;
+  const pv=Number(actor.getFlag(id,"astro")?.pv);
+  return Number.isInteger(pv) && pv>0 && hp && hp.value>hp.max && hp.value<=pv ? pv : null;
+}
 function equipamentos(aba,actor,d){
   const painel=texto(aba,"div","","sw-droid-body");
   aba.prepend(painel);
@@ -112,7 +119,9 @@ function equipamentos(aba,actor,d){
     btn.onclick=async ev=>{
       ev.stopPropagation();
       btn.disabled=true;
-      await item.update({["flags."+id+".instalado"]:!marcado});
+      const dados={["flags."+id+".instalado"]:!marcado};
+      if(item.type==="weapon") dados["system.is_equipped"]=!marcado;
+      await item.update(dados,{oficinaAstro:true});
     };
   }
   texto(painel,"small","Arraste peças do compêndio Equipamentos › Módulos de astromecânico.");
@@ -134,7 +143,7 @@ export function chassi(d) {
     system:{movement:parseInt(d.mov,10),description:"Chassi astromecânico "+serie+". Comunicação em binário."}};
 }
 export function fichaNova(d) {
-  return {name:d.nome,type:"retainer",prototypeToken:{actorLink:true},items:[chassi(d),...d.modulos.map(peca)],
+  return {name:d.nome,type:"retainer",prototypeToken:{actorLink:true},items:[chassi(d),...d.modulos.map(peca),armaAstro(descarga,true,true)],
     system:{...atributos,profession:d.origem,ac_extra:d.cp-10,hp:{value:d.pv,max:d.pv}},
     flags:{[id]:{astro:d,fichaAstro:1,inventarioAstro:true,baseConferida:true,bonusChassi:d.modulos.includes(blindagem)?2:0}}};
 }
@@ -165,7 +174,7 @@ export async function migrar(actor,d) {
       await actor.createEmbeddedDocuments("Item",[chassi(d)]);
     }
     const faltam=d.modulos.filter(nome=>info(nome) && !actor.items.some(i=>chave(i)===nome));
-    if(faltam.length) await actor.createEmbeddedDocuments("Item",faltam.map(peca));
+    if(faltam.length) await actor.createEmbeddedDocuments("Item",faltam.map(peca),{oficinaAstro:true});
     const campos=actor.getFlag(id,"fichaAstro")?{}:preenchimento(actor,d);
     await actor.update({...campos,["flags."+id+".baseConferida"]:!revisarBlindagem(actor),["flags."+id+".inventarioAstro"]:true,
       ["flags."+id+".bonusChassi"]:d.modulos.includes(blindagem)?2:0});
@@ -179,8 +188,8 @@ function texto(pai,tag,valor,classe=""){
   pai.append(el);
   return el;
 }
-function acao(pai,ator,nome,formula,limite=null,rotulo=nome,danoIntegrado=false){
-  const b=texto(pai,"button",rotulo,"sw-droid-roll");
+function acao(pai,ator,nome,formula,limite=null){
+  const b=texto(pai,"button",nome,"sw-droid-roll");
   b.title=nome;
   b.type="button";
   b.disabled=!ator.isOwner;
@@ -190,7 +199,6 @@ function acao(pai,ator,nome,formula,limite=null,rotulo=nome,danoIntegrado=false)
     const ok=limite==null?null:formula==="1d20"?roll.total>=limite:roll.total<=limite;
     const flavor=nome+(ok===null?"":ok?" — Sucesso":" — Falha");
     const mensagem={speaker:ChatMessage.getSpeaker({actor:ator}),flavor};
-    if(danoIntegrado) mensagem.flags={spacedragon:{rolagem:"danoIntegrado"}};
     await roll.toMessage(mensagem);
   };
 }
@@ -211,27 +219,72 @@ function programas(painel,ator,d){
   if(d.modulos.includes("Decodificador imperial")) programa("Segurança imperial",d.programas[3]+10);
 }
 
-export function armasIntegradas(d){
-  const armas=[{nome:"Descarga elétrica",dano:"1d4",tipo:"Elétrico"}];
-  if(d.modulos.includes("Serra circular")) armas.push({nome:"Serra circular",dano:"1d6",tipo:"Corte"});
-  return armas;
+const serra="Serra circular";
+const descarga="Descarga elétrica";
+const integrada=i=>i.flags?.[id]?.descarga || chave(i)===serra;
+export function armaAstro(nome,equipada=false,ajudante=false){
+  // Na ficha padrão de ajudante o BAC e o modificador de FOR são -1.
+  // Compensar só o perfil de fábrica mantém os efeitos temporários do OD2.
+  return {name:nome,type:"weapon",img:"systems/olddragon2e/assets/icons/melee.svg",
+    system:{type:"melee",quantity:1,is_equipped:equipada,damage:nome===serra?"1d6":"1d4",
+      damage_type:nome===serra?"slashing":"none",bonus_ba:ajudante?2:0,bonus_damage:ajudante?1:0,
+      description:nome===serra?info(serra)[4]:"Descarga elétrica por contato. Integrada ao chassi."},
+    flags:{[id]:nome===serra?{modulo:serra,instalado:equipada}:{descarga:true}}};
 }
-export function listarArmas(aba,actor,d){
-  const lista=aba.querySelector(".attack ol.item-list");
-  for(const linha of aba.querySelectorAll(".sw-arma-integrada")) linha.remove();
-  for(const {nome,dano,tipo} of armasIntegradas(d)){
-    const linha=texto(lista??aba,lista?"li":"div","","sw-arma-integrada");
-    if(lista) texto(linha,"div","⚙","weapon-type");
-    texto(linha,"div",nome,"weapon-name");
-    texto(linha,"div","Contato","weapon-range");
-    const ataque=texto(linha,"div","","weapon-bac");
-    acao(ataque,actor,nome+" · ataque +1","1d20+1",null,"+1");
-    if(lista) texto(linha,"div","–","weapon-bad");
-    const poder=texto(linha,"div","","weapon-damage");
-    acao(poder,actor,nome+" · dano "+dano,dano,null,dano,true);
-    if(lista) texto(linha,"div","","damage-type");
-    texto(linha,"div",tipo,"weapon-description");
+const emCurso=new Set();
+export async function sincronizarArmas(actor){
+  if(!actor?.isOwner || actor.pack || !["retainer","character"].includes(actor.type) || emCurso.has(actor.uuid)) return;
+  const ajudante=actor.type==="retainer";
+  if(ajudante && !actor.getFlag(id,"inventarioAstro")) return;
+  const d=estado(actor);
+  emCurso.add(actor.uuid);
+  try{
+    if(d){
+      // O tipo de um Item do Foundry é imutável. Confirmar a cópia antes de retirar o registro antigo.
+      for(const antiga of actor.items.filter(i=>i.type==="misc" && chave(i)===serra)){
+        let nova=actor.items.find(i=>i.type==="weapon" && i.flags?.[id]?.origemSerra===antiga.id);
+        if(!nova){
+          const copia=antiga.toObject();
+          delete copia._id;
+          delete copia._stats;
+          const arma=armaAstro(serra,d.ativos.has(antiga),ajudante);
+          copia.type="weapon";
+          copia.system={...arma.system,...copia.system,type:"melee",is_equipped:d.ativos.has(antiga)};
+          copia.flags[id].origemSerra=antiga.id;
+          [nova]=await actor.createEmbeddedDocuments("Item",[copia],{oficinaAstro:true});
+        }
+        if(nova?.type!=="weapon" || chave(nova)!==serra || nova.flags?.[id]?.origemSerra!==antiga.id || nova.system.quantity!==antiga.system.quantity) throw Error("Falha ao converter a serra");
+        await actor.deleteEmbeddedDocuments("Item",[antiga.id]);
+      }
+      if(!actor.items.some(i=>i.type==="weapon" && i.flags?.[id]?.descarga))
+        await actor.createEmbeddedDocuments("Item",[armaAstro(descarga,true,ajudante)],{oficinaAstro:true});
+    }
+    const atual=estado(actor);
+    const mudancas=[];
+    let temDescarga=false;
+    for(const item of actor.items){
+      if(item.type!=="weapon" || !integrada(item)) continue;
+      const fixa=item.flags[id].descarga;
+      const ativa=fixa?Boolean(atual && !temDescarga && item.system.quantity!==0):!!atual?.ativos.has(item);
+      if(fixa && ativa) temDescarga=true;
+      if(item.system.is_equipped!==ativa) mudancas.push({_id:item.id,"system.is_equipped":ativa});
+    }
+    if(mudancas.length) await actor.updateEmbeddedDocuments("Item",mudancas,{oficinaAstro:true});
+  }finally{emCurso.delete(actor.uuid);}
+}
+export function validarEquipamento(item,mudanca,opcoes){
+  if(opcoes?.oficinaAstro || item.type!=="weapon" || !integrada(item) || !item.parent) return;
+  const equipar=mudanca.system?.is_equipped??mudanca["system.is_equipped"];
+  if(equipar===undefined || equipar===item.system.is_equipped) return;
+  if(!["character","retainer"].includes(item.parent.type)) return;
+  const d=estado(item.parent);
+  const qtd=mudanca.system?.quantity??mudanca["system.quantity"]??item.system.quantity;
+  if((item.flags[id].descarga && d) || (equipar && (!d || d.modulos.includes(serra) || d.usados>=Number(d.slots) || qtd===0))){
+    ui.notifications.warn("Confira o chassi e os espaços em Equipamentos. A descarga é fixa.");
+    return false;
   }
+  mudanca.flags??={};
+  (mudanca.flags[id]??={}).instalado=equipar;
 }
 
 const abertas=new globalThis.WeakSet();
@@ -290,17 +343,31 @@ export function ficha(app,html){
       resumo.replaceChildren();
       texto(resumo,"b","Astromecânico");
       texto(resumo,"span","DV "+d.dv+" · Binário");
+      const maximo=maximoDoChassi(actor);
+      if(maximo){
+        const corrigir=texto(resumo,"button","Restaurar máximo · "+maximo+" PV");
+        corrigir.type="button";
+        corrigir.title="Ajusta somente o total de PV para o valor original do chassi.";
+        corrigir.onclick=async ev=>{
+          ev.stopPropagation();
+          if(maximoDoChassi(actor)!==maximo) return;
+          corrigir.disabled=true;
+          try{await actor.update({"system.hp.max":maximo});}
+          finally{corrigir.disabled=false;}
+        };
+      }
     }
     const ba=corpo.querySelector(".overview .ba");
     if(ba){
       ba.replaceChildren();
       texto(ba,"label","Ataques integrados","font-bold");
-      texto(ba,"div","Descarga +1 · 1d4");
-      if(d.modulos.includes("Serra circular")) texto(ba,"div","Serra +1 · 1d6");
+      for(const arma of actor.items.filter(i=>integrada(i) && i.type==="weapon" && i.system.is_equipped)){
+        const bonus=Number(actor.system.bac??-1)+Number(arma.system.bonus_ba??0);
+        texto(ba,"div",(arma.flags[id].descarga?"Descarga":"Serra")+" "+(bonus>=0?"+":"")+bonus+" · "+arma.system.damage);
+      }
     }
   }
-  const ataques=corpo.querySelector(".tab[data-tab=attacks]");
-  if(ataques) listarArmas(ataques,actor,d);
+  sincronizarArmas(actor).catch(e=>{console.error(e);ui.notifications.error("Não foi possível atualizar as armas integradas. Reabra a ficha.");});
   if(actor.type==="retainer" && !abertas.has(app)){
     abertas.add(app);
     app._tabs?.[0]?.activate("heroic_action",{triggerCallback:false});
@@ -319,15 +386,25 @@ export function registrarAstro() {
     header.append(btn);
   });
   Hooks.on("renderOD2CharacterSheet",ficha);
-  Hooks.on("preCreateItem",item=>{
-    if(chave(item) && item.flags[id].instalado && item.parent && game.actors.has(item.parent.id) &&
+  Hooks.on("preUpdateItem",validarEquipamento);
+  Hooks.on("preCreateItem",(item,_,opcoes)=>{
+    if(opcoes?.oficinaAstro || !item.parent || (!game.actors.has(item.parent.id) && !item.parent.isToken)) return;
+    if(item.type==="weapon" && chave(item)===serra){
+      const ajudante=item.parent.type==="retainer";
+      item.updateSource({"system.is_equipped":false,"system.bonus_ba":ajudante?2:0,
+        "system.bonus_damage":ajudante?1:0,["flags."+id+".instalado"]:false});
+      return;
+    }
+    if(chave(item) && item.flags[id].instalado &&
        (item.parent.type==="character" || item.parent.getFlag?.(id,"inventarioAstro")) )
       item.updateSource({["flags."+id+".instalado"]:false});
   });
   for(const hook of ["updateItem","deleteItem","createItem"]){
     Hooks.on(hook,(item,...args)=>{
-      if(args.at(-1)!==game.user.id || !item.parent || (!chave(item) && item.type!=="race")) return;
+      if(args.at(-1)!==game.user.id || !item.parent || (!integrada(item) && !chave(item) && item.type!=="race")) return;
+      if(!["character","retainer"].includes(item.parent.type)) return;
       sincronizarCP(item.parent).catch(console.error);
+      sincronizarArmas(item.parent).catch(console.error);
     });
   }
   Hooks.on("renderOD2RetainerSheet",ficha);

@@ -55,6 +55,7 @@ export const CORES_DE_PASTA = {
 
   // ── Equipamento: por natureza do item ──
   "Armas Corpo a Corpo": "#a14e43",
+  "Munições": "#a14e43",
   "Blasters e Armas de Energia": "#a14e43",
   "Sabres de Luz": "#366f69", // a arma que não é como as outras
   "Cristais Kyber": "#366f69", // e o que a alimenta

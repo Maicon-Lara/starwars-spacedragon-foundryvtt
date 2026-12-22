@@ -1,0 +1,49 @@
+{
+  "folder": "nz3juAiRyrRGnrGq",
+  "name": "Carga de Energia · Blaster E-Web",
+  "type": "weapon",
+  "_id": "qQHrByJIbGm3uNBW",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "odo_id": "carga-de-energia-blaster-e-web",
+    "description": "Munição para Blaster E-Web (3d12). Em Equipamentos, ajuste a quantidade aos disparos disponíveis e equipe esta munição. O QDV desconta uma unidade por ataque. Use apenas com a arma indicada.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 0,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ammunition",
+    "damage_type": "none",
+    "damage": "3d12",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 0,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": false
+  },
+  "effects": [],
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "sort": 1500000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!qQHrByJIbGm3uNBW"
+}

@@ -251,6 +251,16 @@ for (const a of aparatos) {
   porNT.get(a.nt).push(a);
 }
 
+// O QDV 0.10.69 usa o dano da munição selecionada e consome uma unidade por ataque.
+// As unidades representam disparos, sem atribuir preço ou capacidade ao pente.
+const municoes=deFogo.filter(a=>/blaster|de íons/i.test(a.nome)).map(arma=>{
+  const nome="Carga de Energia · "+arma.nome;
+  arma.desc+=" No QDV, equipe "+nome+" em Equipamentos → Munições.";
+  return {nome,img:"icons/svg/lightning.svg",ammunition:true,damage:arma.damage,damage_type:arma.damage_type,quantity:1,
+    weight_in_load:0,weight_in_grams:0,
+    desc:"Munição para "+arma.nome+" ("+arma.damage+"). Em Equipamentos, ajuste a quantidade aos disparos disponíveis e equipe esta munição. O QDV desconta uma unidade por ataque. Use apenas com a arma indicada."};
+});
+
 export const categorias = [
   { folder: "Armas Corpo a Corpo", tipo: "weapon", itens: corpoACorpo.filter((a) => a.nome !== "Sabre de Luz") },
   { folder: "Sabres de Luz", tipo: "weapon", itens: [...sabres, sabreSombrio] },
@@ -261,6 +271,7 @@ export const categorias = [
   { folder: "Armaduras e Vestes", tipo: "armor", itens: vestes },
   { folder: "Aparelhos e Kits", tipo: "misc", itens: aparelhos },
   { folder: "Medicina", tipo: "misc", itens: medicina },
+  { folder: "Munições", tipo: "weapon", itens: municoes },
   ...[...porNT.keys()].sort((a, b) => a - b).map((nt) => ({
     folder: `Aparatos Tecnológicos — ${nt}º NT`, tipo: "misc", itens: porNT.get(nt),
   })),

@@ -6,7 +6,7 @@
   "img": "systems/olddragon2e/assets/icons/ranged.svg",
   "system": {
     "odo_id": "carabina-blaster",
-    "description": "Dano 2d8, tipo Energia. Cadência: semiautomática (permite Tiro Duplo). Alcance — Rifles: queima-roupa 0–30 m (+2), curto 31–60 (−2), médio 61–150 (−5), longo 151–300 (−10). Disponibilidade: Restrita.",
+    "description": "Dano 2d8, tipo Energia. Cadência: semiautomática (permite Tiro Duplo). Alcance — Rifles: queima-roupa 0–30 m (+2), curto 31–60 (−2), médio 61–150 (−5), longo 151–300 (−10). Disponibilidade: Restrita. No QDV, equipe Carga de Energia · Carabina Blaster em Equipamentos → Munições.",
     "quantity": 1,
     "cost": "35.000 CR",
     "weight_in_load": 2,

@@ -1,23 +1,29 @@
 {
   "folder": "OWCrbJJaGDfyzzYr",
   "name": "Serra circular",
-  "type": "misc",
+  "type": "weapon",
   "_id": "YD2zNTiu9CbcuICL",
-  "img": "systems/olddragon2e/assets/icons/misc.svg",
+  "img": "systems/olddragon2e/assets/icons/melee.svg",
   "system": {
-    "odo_id": "serra-circular",
-    "description": "Módulo de astromecânico · 1 espaço(s). Corta chapas leves ou ataca por contato a +1 (1d6), no lugar da descarga.",
+    "type": "melee",
     "quantity": 1,
+    "is_equipped": false,
+    "damage": "1d6",
+    "damage_type": "slashing",
+    "bonus_ba": 0,
+    "bonus_damage": 0,
+    "description": "Módulo de astromecânico · 1 espaço(s). Corta chapas leves ou ataca por contato a +1 (1d6), no lugar da descarga.",
+    "odo_id": "serra-circular",
     "cost": "",
     "weight_in_load": 0,
     "weight_in_grams": 0,
-    "magic_item": false,
-    "is_equipped": false
+    "magic_item": false
   },
   "effects": [],
   "flags": {
     "starwars-sd": {
-      "modulo": "Serra circular"
+      "modulo": "Serra circular",
+      "saque": "O"
     }
   },
   "_stats": {

@@ -6,7 +6,7 @@
   "img": "systems/olddragon2e/assets/icons/ranged.svg",
   "system": {
     "odo_id": "pistola-blaster-esportiva",
-    "description": "Dano 2d4, tipo Energia. Cadência: semiautomática (permite Tiro Duplo). Alcance — Pistolas: queima-roupa 0–20 m (+2), curto 21–40 (−2), médio 41–60 (−5), longo 61–80 (−10). Disponibilidade: Licenciada.",
+    "description": "Dano 2d4, tipo Energia. Cadência: semiautomática (permite Tiro Duplo). Alcance — Pistolas: queima-roupa 0–20 m (+2), curto 21–40 (−2), médio 41–60 (−5), longo 61–80 (−10). Disponibilidade: Licenciada. No QDV, equipe Carga de Energia · Pistola Blaster Esportiva em Equipamentos → Munições.",
     "quantity": 1,
     "cost": "10.000 CR",
     "weight_in_load": 2,

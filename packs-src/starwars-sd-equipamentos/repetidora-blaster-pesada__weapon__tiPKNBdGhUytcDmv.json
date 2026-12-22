@@ -6,7 +6,7 @@
   "img": "systems/olddragon2e/assets/icons/ranged.svg",
   "system": {
     "odo_id": "repetidora-blaster-pesada",
-    "description": "Dano 3d10, tipo Energia. Cadência: automática (permite Tiro Duplo e Rajada). Alcance — Artilharia: queima-roupa 0–50 m (+2), curto 51–100 (−2), médio 101–250 (−5), longo 251–500 (−10). Disponibilidade: Militar.",
+    "description": "Dano 3d10, tipo Energia. Cadência: automática (permite Tiro Duplo e Rajada). Alcance — Artilharia: queima-roupa 0–50 m (+2), curto 51–100 (−2), médio 101–250 (−5), longo 251–500 (−10). Disponibilidade: Militar. No QDV, equipe Carga de Energia · Repetidora Blaster Pesada em Equipamentos → Munições.",
     "quantity": 1,
     "cost": "240.000 CR",
     "weight_in_load": 3,

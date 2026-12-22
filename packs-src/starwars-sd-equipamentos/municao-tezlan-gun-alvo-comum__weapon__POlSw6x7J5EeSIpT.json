@@ -1,0 +1,53 @@
+{
+  "folder": "3KkSkZQjZa7QtJCi",
+  "name": "Munição · Tezlan Gun · Alvo comum",
+  "type": "weapon",
+  "_id": "POlSw6x7J5EeSIpT",
+  "img": "icons/svg/lightning.svg",
+  "system": {
+    "odo_id": "municao-tezlan-gun-alvo-comum",
+    "description": "Para Tezlan Gun. Modo de uso — Alvo comum. Dano 1d6. Ajuste a quantidade aos disparos disponíveis. Escolha o perfil usado. Ao mudar de modo, transfira o saldo se a fonte de munição for a mesma. Equipe para disparar pelo QDV. As condições, custos especiais e jogadas de proteção seguem a descrição da arma.",
+    "quantity": 1,
+    "cost": "",
+    "weight_in_load": 0,
+    "weight_in_grams": 0,
+    "magic_item": false,
+    "is_equipped": false,
+    "type": "ammunition",
+    "damage_type": "none",
+    "damage": "1d6",
+    "bonus_damage": 0,
+    "bonus_ba": 0,
+    "bonus_ca": 0,
+    "shoot_range": 0,
+    "throw_range": 0,
+    "arrow": false,
+    "bolt": false,
+    "bolt_small": false,
+    "polearm": false,
+    "two_handed": false,
+    "versatile": false
+  },
+  "effects": [],
+  "flags": {
+    "starwars-sd": {
+      "municaoArsenal": "t5rVdhddVWj1KGtZ"
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1",
+    "exportSource": null
+  },
+  "sort": 7200000,
+  "ownership": {
+    "default": 0
+  },
+  "_key": "!items!POlSw6x7J5EeSIpT"
+}

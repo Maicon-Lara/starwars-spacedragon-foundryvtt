@@ -6,7 +6,7 @@
   "img": "systems/olddragon2e/assets/icons/ranged.svg",
   "system": {
     "odo_id": "rifle-de-ions",
-    "description": "Dano 2d8, tipo Iônico. Cadência: automática (permite Tiro Duplo e Rajada). Alcance — Rifles: queima-roupa 0–30 m (+2), curto 31–60 (−2), médio 61–150 (−5), longo 151–300 (−10). Disponibilidade: Restrita. Contra Droides: dano dobrado; num crítico, o Droide fica desativado.",
+    "description": "Dano 2d8, tipo Iônico. Cadência: automática (permite Tiro Duplo e Rajada). Alcance — Rifles: queima-roupa 0–30 m (+2), curto 31–60 (−2), médio 61–150 (−5), longo 151–300 (−10). Disponibilidade: Restrita. Contra Droides: dano dobrado; num crítico, o Droide fica desativado. No QDV, equipe Carga de Energia · Rifle de Íons em Equipamentos → Munições.",
     "quantity": 1,
     "cost": "30.000 CR",
     "weight_in_load": 2,

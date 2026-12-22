@@ -1,0 +1,22 @@
+{
+  "name": "Arsenal Galáctico",
+  "sorting": "m",
+  "folder": "nz3juAiRyrRGnrGq",
+  "type": "Item",
+  "_id": "3KkSkZQjZa7QtJCi",
+  "description": "",
+  "sort": 2100000,
+  "color": "#a14e43",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "coreVersion": "13.342",
+    "systemId": "olddragon2e",
+    "systemVersion": "This is auto replaced",
+    "createdTime": 0,
+    "modifiedTime": 0,
+    "lastModifiedBy": "starwarssdbuild1"
+  },
+  "_key": "!folders!3KkSkZQjZa7QtJCi"
+}

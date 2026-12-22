@@ -53,3 +53,18 @@ await gerar(monstros[0],"O");
 assert.equal(carta,null);
 assert(!origem({type:"monster",system:{},flags:{}}));
 console.log("Saque · 46 fichas, sussurros, Shift e UUIDs verificados.",Object.fromEntries(["O","D","U"].map(k=>[k,equipamentos.filter(i=>i.flags["starwars-sd"].saque===k).length])));
+
+const catalogo=ler("equipamentos");
+const cargas=catalogo.filter(i=>i.type==="weapon" && i.system.type==="ammunition");
+const esportiva=cargas.find(i=>i.name==="Carga de Energia · Pistola Blaster Esportiva");
+assert.equal(esportiva.system.damage,"2d4");
+assert.equal(catalogo.find(i=>i._id===esportiva.folder).name,"Munições");
+for(const carga of cargas){
+  const arma=catalogo.find(i=>i.name===carga.name.split(" · ")[1]);
+  assert.equal(arma.system.type,"ranged");
+  if(carga.flags?.["starwars-sd"]?.municaoArsenal) assert.equal(carga.flags["starwars-sd"].municaoArsenal,arma._id);
+  else assert.equal(carga.system.damage,arma.system.damage);
+  assert.ok(carga.system.quantity>0 && !carga.system.is_equipped);
+  assert.ok(!carga.flags?.["starwars-sd"]?.saque);
+}
+console.log("Munições do QDV verificadas",cargas.length);

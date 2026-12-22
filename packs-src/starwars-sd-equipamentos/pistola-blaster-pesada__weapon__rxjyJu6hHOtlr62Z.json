@@ -6,7 +6,7 @@
   "img": "systems/olddragon2e/assets/icons/ranged.svg",
   "system": {
     "odo_id": "pistola-blaster-pesada",
-    "description": "Dano 2d8, tipo Energia. Cadência: semiautomática (permite Tiro Duplo). Alcance — Pistolas: queima-roupa 0–20 m (+2), curto 21–40 (−2), médio 41–60 (−5), longo 61–80 (−10). Disponibilidade: Militar.",
+    "description": "Dano 2d8, tipo Energia. Cadência: semiautomática (permite Tiro Duplo). Alcance — Pistolas: queima-roupa 0–20 m (+2), curto 21–40 (−2), médio 41–60 (−5), longo 61–80 (−10). Disponibilidade: Militar. No QDV, equipe Carga de Energia · Pistola Blaster Pesada em Equipamentos → Munições.",
     "quantity": 1,
     "cost": "30.000 CR",
     "weight_in_load": 2,

@@ -114,38 +114,54 @@ for(const race of racas){
 }
 console.log("Oficina validada em seis raças, dez módulos e ficha 1.58.0.");
 
-import { listarArmas } from "../starwars-sd-module/module/astro.js";
-const rolagens=[];
-globalThis.ChatMessage={getSpeaker:()=>({})};
-globalThis.Roll=class{
-  constructor(formula){this.formula=formula;}
-  async evaluate(){return this;}
-  async toMessage({flavor,flags}){assert.equal(flags?.spacedragon?.rolagem,this.formula==="1d6"?"danoIntegrado":undefined);rolagens.push([this.formula,flavor]);}
-};
-function elemento(){
-  return {children:[],ownerDocument:{createElement:elemento},append(el){this.children.push(el);el.remove=()=>this.children.splice(this.children.indexOf(el),1);}};
-}
-for(const ator of [simular(novo),simular({type:"character",flags:{},items:[racas.find(r=>r.flags["starwars-sd"].serie==="R2"),...structuredClone(novo.items.slice(1))]})]){
-  const lista=elemento();
-  const aba={querySelector:()=>lista,querySelectorAll:()=>[...lista.children]};
-  const render=()=>listarArmas(aba,ator,estado(ator));
-  render();render();
-  assert.equal(lista.children.length,2);
-  const linha=lista.children[1].children;
-  assert.equal(linha[1].textContent,"Serra circular");
-  for(const i of [3,5]) await linha[i].children[0].onclick({stopPropagation(){}});
-  assert.deepEqual(rolagens.slice(-2),[["1d20+1","Serra circular · ataque +1"],["1d6","Serra circular · dano 1d6"]]);
-  const serra=ator.items.find(i=>i.name==="Serra circular");
+import { sincronizarArmas, validarEquipamento } from "../starwars-sd-module/module/astro.js";
+const catalogo=pecas.find(p=>p.name==="Serra circular");
+assert.equal(catalogo.type,"weapon");
+assert.equal(catalogo.system.damage,"1d6");
+assert.equal(catalogo.system.is_equipped,false);
+const ataques=a=>a.items.filter(i=>i.type==="weapon" && i.system.is_equipped);
+assert.deepEqual(ataques(novo).map(i=>i.system.damage),["1d6","1d4"]);
+for(const tipo of ["retainer","character"]){
+  const ator=simular(tipo==="retainer"?fichaNova(k9):{type:tipo,flags:{},items:[racas.find(r=>r.flags["starwars-sd"].serie==="R2"),...structuredClone(novo.items.slice(1))]});
+  ator.uuid=tipo;
+  ator.items=ator.items.filter(i=>!i.flags?.["starwars-sd"]?.descarga && i.name!=="Serra circular");
+  for(const instalado of [true,false]){
+    const velha={id:"antiga"+instalado,name:"Serra circular",type:"misc",system:{quantity:1,description:"Nota preservada"},flags:{"starwars-sd":{modulo:"Serra circular",instalado}}};
+    velha.toObject=()=>JSON.parse(JSON.stringify(velha));
+    ator.items.push(velha);
+  }
+  let seq=0;
+  ator.createEmbeddedDocuments=async(_,lista)=>lista.map(item=>{item.id="nova"+seq++;ator.items.push(item);return item;});
+  ator.deleteEmbeddedDocuments=async(_,ids)=>{ator.items=ator.items.filter(i=>!ids.includes(i.id));};
+  ator.updateEmbeddedDocuments=async(_,lista)=>{for(const m of lista)ator.items.find(i=>i.id===m._id).system.is_equipped=m["system.is_equipped"];};
+  await Promise.all([sincronizarArmas(ator),sincronizarArmas(ator)]);
+  await sincronizarArmas(ator);
+  assert.equal(ataques(ator).length,2);
+  assert.equal(ator.items.filter(i=>i.name==="Serra circular").length,2);
+  const serra=ataques(ator).find(i=>i.name==="Serra circular");
+  assert.equal(serra.system.description,"Nota preservada");
+  assert.equal(estado(ator).usados,5);
+  if(tipo==="retainer") for(const i of ataques(ator)){
+    assert.equal(-1+i.system.bonus_ba,1);
+    assert.equal(-1+i.system.bonus_damage,0);
+  }
+  const reserva=ator.items.find(i=>i.name==="Serra circular" && !i.system.is_equipped);
+  globalThis.ui={notifications:{warn(){}}};
+  assert.equal(validarEquipamento({...reserva,parent:ator},{system:{is_equipped:true}},{}),false);
+  const fixa=ataques(ator).find(i=>i.flags["starwars-sd"].descarga);
+  assert.equal(validarEquipamento({...fixa,parent:ator},{system:{is_equipped:false}},{}),false);
+  const tirar={system:{is_equipped:false}};
+  validarEquipamento({...serra,parent:ator},tirar,{});
+  assert.equal(tirar.flags["starwars-sd"].instalado,false);
   serra.flags["starwars-sd"].instalado=false;
-  render();
-  assert.equal(lista.children.length,1);
-  assert.equal(lista.children[0].children[1].textContent,"Descarga elétrica");
+  await sincronizarArmas(ator);
+  assert.equal(ataques(ator).length,1);
+  assert.equal(estado(ator).usados,4);
   serra.flags["starwars-sd"].instalado=true;
-  render();
-  assert.equal(lista.children.length,2);
+  await sincronizarArmas(ator);
+  assert.equal(ataques(ator).length,2);
 }
-console.log("Serra circular · ataque, dano, retirada e reinstalação em ambas as fichas.");
-
+console.log("Armas OD2 · migração, reserva, instalação e retirada em ambas as fichas.");
 import { divergencias } from "../starwars-sd-module/module/opcoes-legadas.js";
 const salvas=["camadaEnergia","ordemDeAcao","camadaFuga"].map(k=>({key:"starwars-sd."+k}));
 assert.deepEqual(divergencias({storage:new Map([["world",salvas]]),
@@ -182,3 +198,15 @@ await conferirLegadas();
 await conferirLegadas();
 assert.equal(avisos,2);
 assert.equal(confirmado,true);
+
+import { maximoDoChassi } from "../starwars-sd-module/module/astro.js";
+const r2=simular(fichaNova(k9));
+r2.system.hp={value:10,max:5};
+assert.equal(maximoDoChassi(r2),10);
+r2.system.hp={value:3,max:10};
+assert.equal(maximoDoChassi(r2),null);
+r2.system.hp={value:10,max:12};
+assert.equal(maximoDoChassi(r2),null);
+r2.isOwner=false;
+r2.system.hp={value:10,max:5};
+assert.equal(maximoDoChassi(r2),null);

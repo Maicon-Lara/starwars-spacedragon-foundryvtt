@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.60.1 — Armas nativas dos astromecânicos e munições
+
+- Munições → Arsenal Galáctico reúne 80 perfis para as 48 armas de disparo. Em armas com modos diferentes, confira o dano do perfil e mantenha o saldo compartilhado ao trocar de modo.
+- Equipamentos → Munições inclui 15 cargas para blasters e armas de íons. Equipe a carga com o nome da arma e ajuste a quantidade em disparos. A Pistola Blaster Esportiva usa 2d4.
+
+- A descarga elétrica e a serra circular usam a lista nativa do OD2. Instalar ou retirar a serra sincroniza o estado da arma. O chassi reserva um espaço para cada serra ativa e impede duplicatas.
+- Ao abrir a ficha como proprietário, a serra antiga é substituída por uma arma após conferir a cópia. A descarga de contato permanece equipada.
+- Se os PV atuais de um ajudante ultrapassarem o máximo e estiverem dentro do limite original do chassi, o proprietário pode restaurar somente o máximo.
+
 ## 1.60.0 — Painel do Mestre e integração de dano
 
 - Requer Space Dragon 1.46.0. O painel ganha atalhos para gerar astromecânicos e saque de ameaças compatíveis.

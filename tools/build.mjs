@@ -44,7 +44,8 @@ import { mestreJournal } from "./data/mestre-journal.mjs";
 import { criacaoJournal } from "./data/criacao-journal.mjs";
 import { macros } from "./data/macros.mjs";
 import { CORES_DE_PASTA } from "./data/pastas.mjs";
-import { arsenal } from './arsenal.mjs';
+import { arsenal, municoesArsenal } from './arsenal.mjs';
+import { armaAstro } from "../starwars-sd-module/module/astro.js";
 import { astroJournal, tabelasAstro } from './astro.mjs';
 import { tabelas } from "./data/tabelas.mjs";
 import { EFEITOS_CRITICOS, templateDoQdV, QDV_ID, QDV_FLAG } from "./data/efeitos-criticos.mjs";
@@ -456,6 +457,10 @@ function buildEquipamentosDocs() {
     const item=miscDoc({nome,descricao:efeito},oficina._id,oficina.name,docs.length*100000);
     item.system.description="Módulo de astromecânico · "+custo+" espaço(s). "+efeito;
     item.flags["starwars-sd"]={modulo:nome};
+    if(nome==="Serra circular"){
+      const arma=armaAstro(nome);
+      Object.assign(item,{type:arma.type,img:arma.img,system:{...arma.system,...item.system}});
+    }
     docs.push(item);
   }
   for (const cat of categorias) {
@@ -465,6 +470,13 @@ function buildEquipamentosDocs() {
       docs.push(build(it, folder._id, cat.folder, (i + 1) * 100000));
     });
   }
+  const muni=pasta("Munições — Arsenal Galáctico");
+  muni.color="#5a3d7c";
+  municoesArsenal.forEach((it,i)=>{
+    const doc=weaponDoc(it,muni._id,"municoes-arsenal",(i+1)*100000);
+    doc.flags["starwars-sd"]={municaoArsenal:it.origem};
+    docs.push(doc);
+  });
 
   return docs;
 }
@@ -542,7 +554,7 @@ function equipamentosComSaque() {
   for (const item of docs) {
     const pasta=pastas.get(item.folder);
     let categoria;
-    if (pasta==="Sabres de Luz") continue;
+    if (pasta==="Sabres de Luz" || item.system?.type==="ammunition") continue;
     if (item.type==="weapon" || pasta==="Granadas e Explosivos") categoria="O";
     if (item.type==="armor") categoria="D";
     if (["Medicina","Aparelhos e Kits"].includes(pasta)) categoria="U";
