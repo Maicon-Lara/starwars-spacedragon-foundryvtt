@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.59.1 — Armas integradas de astromecânicos
+
+- A descarga elétrica e a serra circular instalada aparecem na lista de Ataques de ajudantes e personagens. Ao retirar a serra, o ataque dela sai da lista.
+- As rolagens de ataque e dano identificam a arma no chat.
+
 ## 1.59.0 — Oficina e astromecânicos jogáveis
 
 - Dez módulos em Equipamentos, com instalação, retirada e controle dos espaços do chassi. Ao abrir o ajudante como proprietário, suas peças antigas passam para o inventário.

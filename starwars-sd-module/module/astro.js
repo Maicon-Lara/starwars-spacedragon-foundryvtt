@@ -153,8 +153,9 @@ function texto(pai,tag,valor,classe=""){
   pai.append(el);
   return el;
 }
-function acao(pai,ator,nome,formula,limite=null){
-  const b=texto(pai,"button",nome,"sw-droid-roll");
+function acao(pai,ator,nome,formula,limite=null,rotulo=nome){
+  const b=texto(pai,"button",rotulo,"sw-droid-roll");
+  b.title=nome;
   b.type="button";
   b.disabled=!ator.isOwner;
   b.onclick=async ev=>{
@@ -180,6 +181,29 @@ function programas(painel,ator,d){
   }
   nomes.forEach((nome,i)=>programa(nome,d.programas[i]+(i===5 && d.modulos.includes("Sensores aprimorados")?10:0)));
   if(d.modulos.includes("Decodificador imperial")) programa("Segurança imperial",d.programas[3]+10);
+}
+
+export function armasIntegradas(d){
+  const armas=[{nome:"Descarga elétrica",dano:"1d4",tipo:"Elétrico"}];
+  if(d.modulos.includes("Serra circular")) armas.push({nome:"Serra circular",dano:"1d6",tipo:"Corte"});
+  return armas;
+}
+export function listarArmas(aba,actor,d){
+  const lista=aba.querySelector(".attack ol.item-list");
+  for(const linha of aba.querySelectorAll(".sw-arma-integrada")) linha.remove();
+  for(const {nome,dano,tipo} of armasIntegradas(d)){
+    const linha=texto(lista??aba,lista?"li":"div","","sw-arma-integrada");
+    if(lista) texto(linha,"div","⚙","weapon-type");
+    texto(linha,"div",nome,"weapon-name");
+    texto(linha,"div","Contato","weapon-range");
+    const ataque=texto(linha,"div","","weapon-bac");
+    acao(ataque,actor,nome+" · ataque +1","1d20+1",null,"+1");
+    if(lista) texto(linha,"div","–","weapon-bad");
+    const poder=texto(linha,"div","","weapon-damage");
+    acao(poder,actor,nome+" · dano "+dano,dano,null,dano);
+    if(lista) texto(linha,"div","","damage-type");
+    texto(linha,"div",tipo,"weapon-description");
+  }
 }
 
 const abertas=new globalThis.WeakSet();
@@ -248,16 +272,7 @@ export function ficha(app,html){
     }
   }
   const ataques=corpo.querySelector(".tab[data-tab=attacks]");
-  if(ataques){
-    const nativos=texto(ataques,"div","","sw-droid-grid sw-droid-attacks");
-    ataques.prepend(nativos);
-    acao(nativos,actor,"Descarga · ataque +1","1d20+1");
-    acao(nativos,actor,"Dano · 1d4","1d4");
-    if(d.modulos.includes("Serra circular")){
-      acao(nativos,actor,"Serra · ataque +1","1d20+1");
-      acao(nativos,actor,"Dano · 1d6","1d6");
-    }
-  }
+  if(ataques) listarArmas(ataques,actor,d);
   if(actor.type==="retainer" && !abertas.has(app)){
     abertas.add(app);
     app._tabs?.[0]?.activate("heroic_action",{triggerCallback:false});

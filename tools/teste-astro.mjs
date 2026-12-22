@@ -113,3 +113,35 @@ for(const race of racas){
   assert.equal(ator.system.ac_extra,3);
 }
 console.log("Oficina validada em seis raças, dez módulos e ficha 1.58.0.");
+
+import { listarArmas } from "../starwars-sd-module/module/astro.js";
+const rolagens=[];
+globalThis.ChatMessage={getSpeaker:()=>({})};
+globalThis.Roll=class{
+  constructor(formula){this.formula=formula;}
+  async evaluate(){return this;}
+  async toMessage({flavor}){rolagens.push([this.formula,flavor]);}
+};
+function elemento(){
+  return {children:[],ownerDocument:{createElement:elemento},append(el){this.children.push(el);el.remove=()=>this.children.splice(this.children.indexOf(el),1);}};
+}
+for(const ator of [simular(novo),simular({type:"character",flags:{},items:[racas.find(r=>r.flags["starwars-sd"].serie==="R2"),...structuredClone(novo.items.slice(1))]})]){
+  const lista=elemento();
+  const aba={querySelector:()=>lista,querySelectorAll:()=>[...lista.children]};
+  const render=()=>listarArmas(aba,ator,estado(ator));
+  render();render();
+  assert.equal(lista.children.length,2);
+  const linha=lista.children[1].children;
+  assert.equal(linha[1].textContent,"Serra circular");
+  for(const i of [3,5]) await linha[i].children[0].onclick({stopPropagation(){}});
+  assert.deepEqual(rolagens.slice(-2),[["1d20+1","Serra circular · ataque +1"],["1d6","Serra circular · dano 1d6"]]);
+  const serra=ator.items.find(i=>i.name==="Serra circular");
+  serra.flags["starwars-sd"].instalado=false;
+  render();
+  assert.equal(lista.children.length,1);
+  assert.equal(lista.children[0].children[1].textContent,"Descarga elétrica");
+  serra.flags["starwars-sd"].instalado=true;
+  render();
+  assert.equal(lista.children.length,2);
+}
+console.log("Serra circular · ataque, dano, retirada e reinstalação em ambas as fichas.");
