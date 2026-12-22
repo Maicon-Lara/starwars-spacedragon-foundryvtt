@@ -15,7 +15,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><div class=\"abertura\"><div class=\"n\">11</div><h1>Droides astromecânicos</h1><p class=\"epigrafe\">Uma oficina sobre rodas.</p></div><p>Regra opcional de cenário<br>O astromecânico é um <strong>companheiro da tripulação</strong>. Tem ficha própria, cumpre ordens e melhora quando a equipe encontra peças ou programas. Não recebe classe, nível ou XP.</p><p>Para colocar um droide em cena agora, use o R2 K7 ou role nas quatro tabelas abaixo. Para montar um modelo sob encomenda, escolha os resultados.</p><p>O Mestre pode usar <strong>Gerar astromecânico</strong> na lista de Atores. Na aba Astromecânico, consulte os módulos e teste os programas. A proteção e a Moral ficam na lateral. Use Ataques para a descarga e a serra. Na primeira abertura pelo proprietário, a ficha antiga recebe os atributos e o chassi sem recuperar PV. As quatro tabelas também estão no compêndio de Tabelas.</p></div>"
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><div class=\"abertura\"><div class=\"n\">11</div><h1>Droides astromecânicos</h1><p class=\"epigrafe\">Uma oficina sobre rodas.</p></div><p>Regra opcional de cenário<br>O astromecânico é um <strong>companheiro da tripulação</strong>. Tem ficha própria, cumpre ordens e melhora quando a equipe encontra peças ou programas. Não recebe classe, nível ou XP.</p><p>Para colocar um droide em cena agora, use o R2 K7 ou role nas quatro tabelas abaixo. Para montar um modelo sob encomenda, escolha os resultados.</p><p>O Mestre pode usar <strong>Gerar astromecânico</strong> na lista de Atores. Na aba Astromecânico, teste os programas. Em Equipamentos, instale ou retire peças. Arraste novas peças da pasta Módulos de astromecânico. Peças guardadas não ocupam espaços. A proteção e a Moral ficam na lateral. Use Ataques para a descarga e a serra. Na primeira abertura pelo proprietário, a ficha antiga recebe os atributos e o chassi sem recuperar PV. As quatro tabelas também estão no compêndio de Tabelas.</p></div>"
       },
       "video": {
         "controls": true,
@@ -42,9 +42,46 @@
     },
     {
       "sort": 200000,
+      "name": "Astromecânico jogável",
+      "type": "text",
+      "_id": "GjTZXGAeGTssRupV",
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<div class=\"odo-markdown starwars-sd-doc c-naves\"><p>Crie um personagem e arraste uma das seis raças da pasta Astromecânicos em Espécies. Use as habilidades de Droide e escolha uma classe permitida. Atributos, PV, proteção inicial e progressão seguem a criação normal de personagem. Os valores fixos de ajudante se aplicam apenas aos companheiros.</p><p>Em Equipamentos, escolha a oficina de origem para definir os seis programas. Combine com o Mestre as peças iniciais. Arraste os módulos de Equipamentos e clique em Instalar. Retirar guarda a peça para troca. Reabastecimento e duração dos consumíveis ficam a cargo da mesa.</p></div>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "system": {},
+      "ownership": {
+        "default": -1
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "coreVersion": "13.342",
+        "systemId": "olddragon2e",
+        "systemVersion": "This is auto replaced",
+        "createdTime": 0,
+        "modifiedTime": 0,
+        "lastModifiedBy": "starwarssdbuild1",
+        "exportSource": null
+      },
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.GjTZXGAeGTssRupV"
+    },
+    {
+      "sort": 300000,
       "name": "Gerador de astromecânicos",
       "type": "text",
-      "_id": "ABcTDGpUoEx25r3e",
+      "_id": "LFa1SnMfRUWRcBRZ",
       "title": {
         "show": true,
         "level": 1
@@ -75,13 +112,13 @@
         "lastModifiedBy": "starwarssdbuild1",
         "exportSource": null
       },
-      "_key": "!journal.pages!3u80fsQQrDw3r5P0.ABcTDGpUoEx25r3e"
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.LFa1SnMfRUWRcBRZ"
     },
     {
-      "sort": 300000,
+      "sort": 400000,
       "name": "O droide em jogo",
       "type": "text",
-      "_id": "iqB7zwukprYsIvir",
+      "_id": "Fpd4nMKfNtedYajk",
       "title": {
         "show": true,
         "level": 1
@@ -112,13 +149,13 @@
         "lastModifiedBy": "starwarssdbuild1",
         "exportSource": null
       },
-      "_key": "!journal.pages!3u80fsQQrDw3r5P0.iqB7zwukprYsIvir"
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.Fpd4nMKfNtedYajk"
     },
     {
-      "sort": 400000,
+      "sort": 500000,
       "name": "Oficina",
       "type": "text",
-      "_id": "ZW6YUILHHcRLREsP",
+      "_id": "2an94hMUJ2eBeNFS",
       "title": {
         "show": true,
         "level": 1
@@ -149,13 +186,13 @@
         "lastModifiedBy": "starwarssdbuild1",
         "exportSource": null
       },
-      "_key": "!journal.pages!3u80fsQQrDw3r5P0.ZW6YUILHHcRLREsP"
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.2an94hMUJ2eBeNFS"
     },
     {
-      "sort": 500000,
+      "sort": 600000,
       "name": "R2-K7 pronto para jogar",
       "type": "text",
-      "_id": "brV8MRpOyTdJC0hG",
+      "_id": "ZISF1xg3CLQmGeI3",
       "title": {
         "show": true,
         "level": 1
@@ -186,7 +223,7 @@
         "lastModifiedBy": "starwarssdbuild1",
         "exportSource": null
       },
-      "_key": "!journal.pages!3u80fsQQrDw3r5P0.brV8MRpOyTdJC0hG"
+      "_key": "!journal.pages!3u80fsQQrDw3r5P0.ZISF1xg3CLQmGeI3"
     }
   ],
   "flags": {},

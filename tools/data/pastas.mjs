@@ -46,6 +46,8 @@ export const CORES_DE_PASTA = {
   "Rodiano": "#4f6e4e",
   "Trandoshano": "#4f6e4e",
   "Twi'lek": "#4f6e4e",
+  "Astromecânicos": "#286875",
+  "Módulos de astromecânico": "#286875",
   "Wookiee": "#4f6e4e",
   "Zabrak": "#4f6e4e",
   "Origens": "#7b5989", // escolha por cima da espécie, não uma espécie

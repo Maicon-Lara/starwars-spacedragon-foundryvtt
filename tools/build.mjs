@@ -417,6 +417,16 @@ function buildEspeciesDocs() {
       abilityUuids.push(itemUuid(ESPECIES_PACK, doc._id));
     });
     docs.push(raceDoc(esp, folder._id, abilityUuids));
+    if(esp.nome==="Droide"){
+      const pasta=folderDoc("Astromecânicos","Item","especies");
+      docs.push(pasta);
+      for(const {values:[serie,,,,mov,slots]} of tabelasAstro[0].resultados){
+        const race=raceDoc({...esp,nome:"Astromecânico "+serie,movement:parseInt(mov,10),
+          descricao:"<p>Chassi "+serie+" com "+slots+" espaços. Escolha a oficina e instale módulos em Equipamentos. Use os atributos, PV e a progressão de personagem. Comunica-se em binário.</p>"+esp.descricao.replace("10 m",mov)},pasta._id,abilityUuids);
+        race.flags["starwars-sd"]={serie};
+        docs.push(race);
+      }
+    }
   }
   // Habilidades de espécie avulsas e a Origem Filho de Mandalore.
   agrupaAvulsas(docs, [...especieAbilitiesAvulsas, ...origensAvulsas], "especies", raceAbilityDoc);
@@ -441,6 +451,13 @@ function buildEquipamentosDocs() {
     }
     return pastas.get(nome);
   };
+  const oficina=pasta("Módulos de astromecânico");
+  for(const {values:[nome,custo,efeito]} of tabelasAstro[2].resultados){
+    const item=miscDoc({nome,descricao:efeito},oficina._id,oficina.name,docs.length*100000);
+    item.system.description="Módulo de astromecânico · "+custo+" espaço(s). "+efeito;
+    item.flags["starwars-sd"]={modulo:nome};
+    docs.push(item);
+  }
   for (const cat of categorias) {
     const folder = pasta(cat.folder);
     const build = builders[cat.tipo];

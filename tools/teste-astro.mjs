@@ -28,7 +28,7 @@ const antigo={uuid:"Actor.k9",isOwner:true,items:[{type:"misc",name:"Holocron"}]
   getFlag(){return this.feito;},
   async update(data){
     for(const [k,v] of Object.entries(data)) if(k.startsWith("system.")) this.system[k.slice(7)]=v;
-    this.feito=data["flags.starwars-sd.fichaAstro"];
+    this.feito=data["flags.starwars-sd.inventarioAstro"];
   },
   async createEmbeddedDocuments(_,lista){this.items.push(...lista);}
 };
@@ -41,7 +41,7 @@ assert.equal(antigo.system.ac_extra,4);
 assert.equal(antigo.system.hp.value,3);
 assert.equal(antigo.system.details.notes,"Memória");
 assert.equal(antigo.system.profession,k9.origem);
-assert.equal(antigo.items.length,2);
+assert.equal(antigo.items.length,6);
 antigo.system.forca=0;
 await migrar(antigo,k9);
 assert.equal(antigo.system.forca,0);
@@ -53,6 +53,63 @@ await migrar(antigo,k9);
 assert.equal(antigo.system.destreza,16);
 assert.equal(antigo.system.ac_extra,9);
 assert.equal(antigo.system.profession,"Piloto");
-assert.equal(antigo.items.length,2);
+assert.equal(antigo.items.length,6);
 console.log("R2-K9 · migração, campos personalizados, dano, notas e itens preservados.");
 
+
+import { estado, sincronizarCP } from "../starwars-sd-module/module/astro.js";
+import { readFileSync, readdirSync } from "node:fs";
+function pack(nome){
+  const dir=new URL("../packs-src/starwars-sd-"+nome+"/",import.meta.url);
+  return readdirSync(dir).filter(f=>f.endsWith(".json")).map(f=>JSON.parse(readFileSync(new URL(f,dir))));
+}
+const racas=pack("especies").filter(i=>i.flags?.["starwars-sd"]?.serie);
+const pecas=pack("equipamentos").filter(i=>i.flags?.["starwars-sd"]?.modulo);
+assert.equal(racas.length,6);
+assert.equal(pecas.length,10);
+function simular(a){
+  a.isOwner=true;
+  a.getFlag=(id,k)=>a.flags[id]?.[k];
+  a.update=async data=>{
+    for(const [path,val] of Object.entries(data)){
+      const keys=path.split("."),key=keys.pop();
+      keys.reduce((o,x)=>o[x],a)[key]=val;
+    }
+  };
+  a.createEmbeddedDocuments=async (_,items)=>a.items.push(...items);
+  return a;
+}
+const legado=simular(fichaNova(k9));
+legado.items.splice(1);
+delete legado.flags["starwars-sd"].inventarioAstro;
+legado.system.forca=0;
+await migrar(legado,k9);
+assert.equal(legado.system.forca,0);
+assert.equal(estado(legado).usados,5);
+legado.items.splice(1,1);
+await migrar(legado,k9);
+assert.equal(estado(legado).usados,3);
+for(const race of racas){
+  const ator=simular({type:"character",flags:{"starwars-sd":{oficina:k9.origem}},items:[race],system:{ac_extra:3}});
+  const d=estado(ator);
+  assert.deepEqual(d.programas,k9.programas);
+  assert.equal(Number(d.slots),Number(dados[0].find(r=>r[2]===race.flags["starwars-sd"].serie)[7]));
+  assert.ok(race.system.race_abilities.length);
+  const instalar=nome=>{
+    const item=structuredClone(pecas.find(i=>i.name===nome));
+    item.flags["starwars-sd"].instalado=true;
+    ator.items.push(item);
+  };
+  instalar("Blindagem reforçada");
+  instalar("Blindagem reforçada");
+  assert.equal(estado(ator).usados,2);
+  await sincronizarCP(ator);
+  await sincronizarCP(ator);
+  assert.equal(ator.system.ac_extra,5);
+  for(const p of pecas) instalar(p.name);
+  assert.equal(estado(ator).usados,Number(d.slots));
+  ator.items=ator.items.filter(i=>i.name!=="Blindagem reforçada");
+  await sincronizarCP(ator);
+  assert.equal(ator.system.ac_extra,3);
+}
+console.log("Oficina validada em seis raças, dez módulos e ficha 1.58.0.");

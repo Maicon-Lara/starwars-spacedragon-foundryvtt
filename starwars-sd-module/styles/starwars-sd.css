@@ -603,3 +603,7 @@
 .sheet-container.sw-droide nav.tabs {flex-wrap:wrap; height:auto; gap:3px;}
 .sheet-container.sw-droide nav.tabs > a {white-space:nowrap; padding:3px;}
 .sheet-container.sw-droide .sw-droid-attacks {flex:0 0 auto;}
+
+.sheet-container.sw-droide .sw-oficina {display:flex; align-items:center; justify-content:space-between; gap:5px;}
+.sheet-container.sw-droide .sw-oficina button {width:auto; min-width:85px; height:25px; line-height:1;}
+.sheet-container.sw-droide .tab[data-tab="equipment"] .sw-droid-body {flex:0 0 auto;max-height:220px;overflow:auto;}

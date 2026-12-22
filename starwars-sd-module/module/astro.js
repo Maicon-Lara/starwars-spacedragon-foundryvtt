@@ -31,15 +31,86 @@ function sortearComResultado(r) {
 }
 const atributos={forca:8,destreza:12,constituicao:14,sabedoria:12,inteligencia:16,carisma:6};
 
+const blindagem="Blindagem reforçada";
+const info=nome=>dados[2].find(r=>r[2]===nome);
+const chave=item=>item.flags?.[id]?.modulo;
+function peca(nome){
+  const [,,,custo,efeito]=info(nome);
+  return {name:nome,type:"misc",system:{quantity:1,description:"Módulo de astromecânico · "+custo+" espaço(s). "+efeito},
+    flags:{[id]:{modulo:nome,instalado:true}}};
+}
+export function estado(actor){
+  const parceiro=actor.type==="retainer" && actor.getFlag(id,"astro");
+  const serie=actor.type==="character" && actor.items.find(i=>i.type==="race")?.flags?.[id]?.serie;
+  const modelo=dados[0].find(r=>r[2]===serie);
+  if(!parceiro && !modelo) return;
+  const origem=dados[1].find(r=>r[2]===actor.getFlag(id,"oficina"))??dados[1][0];
+  const base=parceiro||{slots:modelo[7],origem:origem[2],programas:origem.slice(3).map(n=>parseInt(n,10))};
+  const modulos=[],ativos=new Set();
+  let usados=0;
+  for(const item of actor.items){
+    const nome=chave(item),custo=Number(info(nome)?.[3]);
+    if(!custo || !item.flags[id].instalado || item.system?.quantity===0 || modulos.includes(nome) || usados+custo>Number(base.slots)) continue;
+    usados+=custo;
+    modulos.push(nome);
+    ativos.add(item);
+  }
+  return {...base,usados,modulos,ativos};
+}
+export async function sincronizarCP(actor){
+  const d=estado(actor);
+  if(!actor.isOwner || actor.pack || (actor.type==="retainer" && !actor.getFlag(id,"inventarioAstro"))) return;
+  const anterior=actor.getFlag(id,"bonusChassi")||0;
+  const atual=d?.modulos.includes(blindagem)?2:0;
+  if(atual===anterior) return;
+  const base=(actor._source?.system??actor.system).ac_extra??0;
+  await actor.update({"system.ac_extra":Number(base)+atual-anterior,["flags."+id+".bonusChassi"]:atual});
+}
+function equipamentos(aba,actor,d){
+  const painel=texto(aba,"div","","sw-droid-body");
+  aba.prepend(painel);
+  texto(painel,"strong","Módulos instalados · "+d.usados+"/"+d.slots+" espaços","sw-droid-title");
+  for(const item of actor.items){
+    const nome=chave(item),row=info(nome);
+    if(!row) continue;
+    const linha=texto(painel,"div","","sw-oficina");
+    const ativo=d.ativos.has(item);
+    const custo=Number(row[3]);
+    const marcado=item.flags[id].instalado;
+    const aviso=d.modulos.includes(nome)?"Peça repetida":d.usados+custo>Number(d.slots)?"Sem espaço":item.system.quantity===0?"Sem estoque":"";
+    texto(linha,"span",item.name+" · "+custo+(ativo?" · Instalado":aviso?" · "+aviso:" · Reserva"));
+    linha.title=row[4];
+    const btn=texto(linha,"button",marcado?"Retirar":"Instalar");
+    btn.type="button";
+    btn.disabled=!actor.isOwner || (!marcado && !!aviso);
+    btn.onclick=async ev=>{
+      ev.stopPropagation();
+      btn.disabled=true;
+      await item.update({["flags."+id+".instalado"]:!marcado});
+    };
+  }
+  texto(painel,"small","Arraste peças do compêndio Equipamentos › Módulos de astromecânico.");
+  if(actor.type==="character"){
+    const bloco=texto(painel,"details","");
+    texto(bloco,"summary","Programas · "+d.origem);
+    const sel=texto(bloco,"select","");
+    sel.setAttribute("aria-label","Oficina de origem");
+    for(const [,,nome] of dados[1]) texto(sel,"option",nome).selected=nome===d.origem;
+    sel.disabled=!actor.isOwner;
+    sel.onchange=()=>actor.setFlag(id,"oficina",sel.value);
+    programas(bloco,actor,d);
+  }
+}
+
 export function chassi(d) {
   const serie=d.nome.split("-")[0];
   return {type:"race",name:"Droide "+serie,flags:{[id]:{chassi:true}},
     system:{movement:parseInt(d.mov,10),description:"Chassi astromecânico "+serie+". Comunicação em binário."}};
 }
 export function fichaNova(d) {
-  return {name:d.nome,type:"retainer",prototypeToken:{actorLink:true},items:[chassi(d)],
+  return {name:d.nome,type:"retainer",prototypeToken:{actorLink:true},items:[chassi(d),...d.modulos.map(peca)],
     system:{...atributos,profession:d.origem,ac_extra:d.cp-10,hp:{value:d.pv,max:d.pv}},
-    flags:{[id]:{astro:d,fichaAstro:1}}};
+    flags:{[id]:{astro:d,fichaAstro:1,inventarioAstro:true,bonusChassi:d.modulos.includes(blindagem)?2:0}}};
 }
 async function criar() {
   if (!game.user.isGM) return;
@@ -61,13 +132,17 @@ export function preenchimento(actor,d) {
 }
 const pendentes=new Set();
 export async function migrar(actor,d) {
-  if(!actor.isOwner || actor.pack || actor.getFlag(id,"fichaAstro") || pendentes.has(actor.uuid)) return;
+  if(!actor.isOwner || actor.pack || actor.getFlag(id,"inventarioAstro") || pendentes.has(actor.uuid)) return;
   pendentes.add(actor.uuid);
   try {
     if(!actor.items.some(item=>item.type==="race")) {
       await actor.createEmbeddedDocuments("Item",[chassi(d)]);
     }
-    await actor.update(preenchimento(actor,d));
+    const faltam=d.modulos.filter(nome=>info(nome) && !actor.items.some(i=>chave(i)===nome));
+    if(faltam.length) await actor.createEmbeddedDocuments("Item",faltam.map(peca));
+    const campos=actor.getFlag(id,"fichaAstro")?{}:preenchimento(actor,d);
+    await actor.update({...campos,["flags."+id+".inventarioAstro"]:true,
+      ["flags."+id+".bonusChassi"]:d.modulos.includes(blindagem)?2:0});
   } finally { pendentes.delete(actor.uuid); }
 }
 
@@ -95,6 +170,9 @@ function montarAba(aba,ator,d){
   const painel=texto(aba,"div","","sw-droid-body");
   texto(painel,"strong",d.traco,"sw-droid-title");
   texto(painel,"p",d.memoria);
+  programas(painel,ator,d);
+}
+function programas(painel,ator,d){
   const grade=texto(painel,"div","","sw-droid-grid");
   function programa(nome,n){
     const chance=Math.min(95,n);
@@ -102,81 +180,74 @@ function montarAba(aba,ator,d){
   }
   nomes.forEach((nome,i)=>programa(nome,d.programas[i]+(i===5 && d.modulos.includes("Sensores aprimorados")?10:0)));
   if(d.modulos.includes("Decodificador imperial")) programa("Segurança imperial",d.programas[3]+10);
-  let usados=0;
-  const titulo=texto(painel,"strong","","sw-droid-title");
-  for (const nome of d.modulos){
-    const row=dados[2].find(r=>r[2]===nome);
-    usados+=Number(row?.[3]??0);
-    const linha=texto(painel,"p","");
-    texto(linha,"b",nome+" · "+(row?.[3]??"?")+" ");
-    linha.append(row?.[4]??"");
-  }
-  titulo.textContent="Módulos · "+usados+"/"+d.slots+" espaços";
 }
 
 const abertas=new globalThis.WeakSet();
 export function ficha(app,html){
   const actor=app.actor??app.document;
-  if(actor?.type!=="retainer") return;
-  const d=actor.getFlag(id,"astro");
+  if(!["retainer","character"].includes(actor?.type)) return;
+  const d=estado(actor);
   if(!d) return;
   const raiz=html?.querySelector?html:html?.[0];
   const corpo=raiz?.querySelector(".sheet-container");
   if(!corpo || corpo.classList.contains("sw-droide")) return;
+  const inventario=corpo.querySelector('.tab[data-tab="equipment"]');
+  if(inventario) equipamentos(inventario,actor,d);
+  corpo.classList.add("sw-droide");
   const link=corpo.querySelector('nav.tabs [data-tab="heroic_action"]');
   const aba=corpo.querySelector('section.section .tab[data-tab="heroic_action"]');
-  if(!link || !aba) return;
-  corpo.classList.add("sw-droide");
-  if(!actor.getFlag(id,"fichaAstro") && actor.isOwner && !actor.pack){
-    migrar(actor,d).catch(e=>{
-      console.error("Star Wars SD | ficha de astromecânico",e);
-      ui.notifications.error("Não foi possível completar os campos do droide. Reabra a ficha para tentar novamente.");
-    });
+  if(actor.type==="retainer" && link && aba){
+    if(!actor.getFlag(id,"inventarioAstro") && actor.isOwner && !actor.pack){
+      migrar(actor,actor.getFlag(id,"astro")).catch(e=>{
+        console.error("Star Wars SD | ficha de astromecânico",e);
+        ui.notifications.error("Não foi possível completar os campos do droide. Reabra a ficha para tentar novamente.");
+      });
+    }
+    link.textContent="Astromecânico";
+    link.title="Programação, personalidade e módulos";
+    montarAba(aba,actor,d);
+    const trocar=(sel,valor)=>{
+      const e=corpo.querySelector(sel);
+      if(e) e.textContent=valor;
+    };
+    trocar(".profession label","Oficina de origem");
+    trocar(".race label","Chassi");
+    trocar(".ca > label","CP | Proteção");
+    trocar(".ca-total label","CP");
+    trocar(".ca-values .ca-value:last-child label","Carcaça");
+    for(const [campo,sigla,nome] of [["inteligencia","CIE","Ciência"],["sabedoria","INT","Intelecto"],["carisma","COM","Comunicação"]]){
+      const a=corpo.querySelector('[data-stat="'+campo+'"]');
+      if(!a) continue;
+      a.title=nome;
+      a.dataset.statLabel=nome;
+      const icone=a.querySelector("i");
+      a.replaceChildren();
+      if(icone) a.append(icone);
+      a.append(sigla);
+      trocar(".stat:has([data-stat="+campo+"]) .stat-mod label","M. "+sigla);
+    }
+    const jp=corpo.querySelector(".sidebar .jp");
+    if(jp){
+      jp.replaceChildren();
+      jp.classList.add("sw-droid-jp");
+      acao(jp,actor,"JP 15","1d20",15);
+      acao(jp,actor,"Moral 90%","1d100",90);
+    }
+    const resumo=corpo.querySelector(".become-adventurer");
+    if(resumo){
+      resumo.replaceChildren();
+      texto(resumo,"b","Astromecânico");
+      texto(resumo,"span","DV "+d.dv+" · Binário");
+    }
+    const ba=corpo.querySelector(".overview .ba");
+    if(ba){
+      ba.replaceChildren();
+      texto(ba,"label","Ataques integrados","font-bold");
+      texto(ba,"div","Descarga +1 · 1d4");
+      if(d.modulos.includes("Serra circular")) texto(ba,"div","Serra +1 · 1d6");
+    }
   }
-  link.textContent="Astromecânico";
-  link.title="Programação, personalidade e módulos";
-  montarAba(aba,actor,d);
-  const trocar=(sel,valor)=>{
-    const e=corpo.querySelector(sel);
-    if(e) e.textContent=valor;
-  };
-  trocar(".profession label","Oficina de origem");
-  trocar(".race label","Chassi");
-  trocar(".ca > label","CP | Proteção");
-  trocar(".ca-total label","CP");
-  trocar(".ca-values .ca-value:last-child label","Carcaça");
-  for(const [campo,sigla,nome] of [["inteligencia","CIE","Ciência"],["sabedoria","INT","Intelecto"],["carisma","COM","Comunicação"]]){
-    const a=corpo.querySelector('[data-stat="'+campo+'"]');
-    if(!a) continue;
-    a.title=nome;
-    a.dataset.statLabel=nome;
-    const icone=a.querySelector("i");
-    a.replaceChildren();
-    if(icone) a.append(icone);
-    a.append(sigla);
-    trocar(".stat:has([data-stat="+campo+"]) .stat-mod label","M. "+sigla);
-  }
-  const jp=corpo.querySelector(".sidebar .jp");
-  if(jp){
-    jp.replaceChildren();
-    jp.classList.add("sw-droid-jp");
-    acao(jp,actor,"JP 15","1d20",15);
-    acao(jp,actor,"Moral 90%","1d100",90);
-  }
-  const resumo=corpo.querySelector(".become-adventurer");
-  if(resumo){
-    resumo.replaceChildren();
-    texto(resumo,"b","Astromecânico");
-    texto(resumo,"span","DV "+d.dv+" · Binário");
-  }
-  const ba=corpo.querySelector(".overview .ba");
-  if(ba){
-    ba.replaceChildren();
-    texto(ba,"label","Ataques integrados","font-bold");
-    texto(ba,"div","Descarga +1 · 1d4");
-    if(d.modulos.includes("Serra circular")) texto(ba,"div","Serra +1 · 1d6");
-  }
-  const ataques=corpo.querySelector("section.section .tab[data-tab=attacks]");
+  const ataques=corpo.querySelector(".tab[data-tab=attacks]");
   if(ataques){
     const nativos=texto(ataques,"div","","sw-droid-grid sw-droid-attacks");
     ataques.prepend(nativos);
@@ -187,7 +258,7 @@ export function ficha(app,html){
       acao(nativos,actor,"Dano · 1d6","1d6");
     }
   }
-  if(!abertas.has(app)){
+  if(actor.type==="retainer" && !abertas.has(app)){
     abertas.add(app);
     app._tabs?.[0]?.activate("heroic_action",{triggerCallback:false});
   }
@@ -204,6 +275,18 @@ export function registrarAstro() {
     btn.onclick=criar;
     header.append(btn);
   });
+  Hooks.on("renderOD2CharacterSheet",ficha);
+  Hooks.on("preCreateItem",item=>{
+    if(chave(item) && item.flags[id].instalado && item.parent && game.actors.has(item.parent.id) &&
+       (item.parent.type==="character" || item.parent.getFlag?.(id,"inventarioAstro")) )
+      item.updateSource({["flags."+id+".instalado"]:false});
+  });
+  for(const hook of ["updateItem","deleteItem","createItem"]){
+    Hooks.on(hook,(item,...args)=>{
+      if(args.at(-1)!==game.user.id || !item.parent || (!chave(item) && item.type!=="race")) return;
+      sincronizarCP(item.parent).catch(console.error);
+    });
+  }
   Hooks.on("renderOD2RetainerSheet",ficha);
   Hooks.on("renderActorSheet",ficha);
   Hooks.on("renderActorSheetV2",ficha);

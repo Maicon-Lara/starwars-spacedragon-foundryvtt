@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.59.0 — Oficina e astromecânicos jogáveis
+
+- Dez módulos em Equipamentos, com instalação, retirada e controle dos espaços do chassi. Ao abrir o ajudante como proprietário, suas peças antigas passam para o inventário.
+- Seis chassis em Espécies para personagens com habilidades de Droide, programas por oficina e progressão de classe.
+
 ## 1.58.0 — Ficha de astromecânico
 
 - Integra atributos, proteção, movimento e origem à ficha de ajudante. A aba Astromecânico reúne programas, módulos e memória.
