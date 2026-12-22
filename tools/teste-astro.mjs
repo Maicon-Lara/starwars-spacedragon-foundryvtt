@@ -120,7 +120,7 @@ globalThis.ChatMessage={getSpeaker:()=>({})};
 globalThis.Roll=class{
   constructor(formula){this.formula=formula;}
   async evaluate(){return this;}
-  async toMessage({flavor}){rolagens.push([this.formula,flavor]);}
+  async toMessage({flavor,flags}){assert.equal(flags?.spacedragon?.rolagem,this.formula==="1d6"?"danoIntegrado":undefined);rolagens.push([this.formula,flavor]);}
 };
 function elemento(){
   return {children:[],ownerDocument:{createElement:elemento},append(el){this.children.push(el);el.remove=()=>this.children.splice(this.children.indexOf(el),1);}};
@@ -145,3 +145,40 @@ for(const ator of [simular(novo),simular({type:"character",flags:{},items:[racas
   assert.equal(lista.children.length,2);
 }
 console.log("Serra circular · ataque, dano, retirada e reinstalação em ambas as fichas.");
+
+import { divergencias } from "../starwars-sd-module/module/opcoes-legadas.js";
+const salvas=["camadaEnergia","ordemDeAcao","camadaFuga"].map(k=>({key:"starwars-sd."+k}));
+assert.deepEqual(divergencias({storage:new Map([["world",salvas]]),
+  get:(id,k)=>k==="camadaFuga" || id==="starwars-sd"}),["ordemDeAcao","camadaEnergia"]);
+
+import { revisarBlindagem, definirBase } from "../starwars-sd-module/module/astro.js";
+for(const base of [7,9]){
+  const antigo=simular(fichaNova({...k9,cp:16,modulos:["Blindagem reforçada"]}));
+  delete antigo.flags["starwars-sd"].baseConferida;
+  antigo.system.ac_extra=9;
+  assert.ok(revisarBlindagem(antigo));
+  await definirBase(antigo,base);
+  assert.equal(antigo.system.ac_extra,base+2);
+  const p=antigo.items[1].flags["starwars-sd"];
+  p.instalado=false;
+  await sincronizarCP(antigo);
+  assert.equal(antigo.system.ac_extra,base);
+  p.instalado=true;
+  await sincronizarCP(antigo);
+  assert.equal(antigo.system.ac_extra,base+2);
+}
+console.log("Blindagem personalizada verificada");
+
+import { conferirLegadas } from "../starwars-sd-module/module/opcoes-legadas.js";
+let confirmado=false, avisos=0;
+globalThis.game={user:{isGM:true},modules:{get:()=>({active:true})},i18n:{localize:k=>k},settings:{
+  storage:new Map([["world",salvas]]),get:(id,k)=>k==="opcoesConferidas"?confirmado:id==="starwars-sd",
+  set:(id,k,v)=>{assert.equal(k,"opcoesConferidas");confirmado=v;}
+}};
+globalThis.foundry={applications:{api:{DialogV2:{confirm:async()=>++avisos===2}}}};
+await conferirLegadas();
+assert.equal(confirmado,false);
+await conferirLegadas();
+await conferirLegadas();
+assert.equal(avisos,2);
+assert.equal(confirmado,true);

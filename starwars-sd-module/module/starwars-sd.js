@@ -27,65 +27,18 @@ import { ligarPontosDeForca } from "./pontos-de-forca.js";
 import { registrarAutomacao } from "./automacao.js";
 import { registrarRacas } from "./racas.js";
 
+import { registrarLegadas, conferirLegadas } from "./opcoes-legadas.js";
 const ID = "starwars-sd";
 
 Hooks.once("init", () => {
   console.log(`${ID} | Star Wars — Suplemento para Space Dragon`);
 
 
-  // ── A Ordem de Ação do Space Dragon ──
-  //
-  // Numa iniciativa comum rola-se uma vez e a ordem vale o combate. A Ordem de
-  // Ação é outra coisa: o valor vem da AÇÃO escolhida, muda a cada rodada, e o
-  // MENOR age primeiro. A sequência do livro (§7.2) é declarar → ordenar →
-  // resolver, repetindo toda rodada — é o que a torna cara à mão, e o motivo de
-  // este módulo automatizá-la.
-  //
-  // É opção de MUNDO porque inverte a ordenação do Combat Tracker, e isso vale
-  // para todos os combates: num mundo com Ekhoria e Star Wars juntos, a troca
-  // tem de ser escolha consciente. Desligada, o módulo não registra classe de
-  // Combat nenhuma e o Foundry segue o padrão.
-  game.settings.register(ID, "ordemDeAcao", {
-    name: "starwars-sd.settings.ordemDeAcao.nome",
-    hint: "starwars-sd.settings.ordemDeAcao.dica",
-    scope: "world",
-    config: true,
-    type: Boolean,
-    default: false,
-    requiresReload: true,
-  });
-
-  // A subclasse de Combat entra sempre; quem decide inverter é a opção, lida a
-  // cada ordenação. Registrar condicionalmente exigiria reload para voltar.
-
-
-  // ── As camadas da tripulação ──
-  //
-  // No cofre (SW-SUP-Naves, "A tripulação") Energia, Controle de Avarias e a
-  // fuga como relógio são CAMADAS OPCIONAIS: cada uma acrescenta uma decisão
-  // por rodada, e as três somadas pesam numa mesa casual. Por isso são três
-  // opções e não uma: o livro diz que se liga uma a uma.
-  //
-  // Começam DESLIGADAS. A ficha já é cheia, e três painéis que a mesa não usa
-  // custam mais atenção do que valem. Os POSTOS não estão aqui: eles são a
-  // regra da tripulação, não uma camada, e a ficha já guardava quem ocupa cada
-  // um — o que entra é a ação escolhida, que aparece sempre.
-  for (const [chave, padrao] of [["camadaEnergia", false], ["camadaAvarias", false], ["camadaFuga", false]]) {
-    game.settings.register(ID, chave, {
-      name: `starwars-sd.settings.${chave}.nome`,
-      hint: `starwars-sd.settings.${chave}.dica`,
-      scope: "world",
-      config: true,
-      type: Boolean,
-      default: padrao,
-      onChange: () => {
-      },
-    });
-  }
-
+  registrarLegadas();
 
 });
 
+Hooks.once("ready", conferirLegadas);
 Hooks.once("ready", () => {
 
 
@@ -117,10 +70,10 @@ Hooks.once("ready", () => {
   // `init`, e no `init` o registro de fichas do sistema ainda está vazio — a
   // classe-base não seria encontrada e a ficha não entraria.
 
-  game.starwarsSD = {};
+  game.starwarsSD = {painel:{criar,origem,saque:saqueDoPainel}};
 });
 
-import { registrarAstro } from "./astro.js";
+import { registrarAstro, criar } from "./astro.js";
 registrarAstro();
-import { ligarSaque } from "./saque.js";
+import { ligarSaque, origem, saqueDoPainel } from "./saque.js";
 ligarSaque();

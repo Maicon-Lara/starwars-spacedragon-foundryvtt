@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.60.0 — Painel do Mestre e integração de dano
+
+- Requer Space Dragon 1.46.0. O painel ganha atalhos para gerar astromecânicos e saque de ameaças compatíveis.
+- A descarga e a serra identificam o dano no chat. Fichas antigas com proteção ambígua permitem escolher a base em Equipamentos.
+- As opções compartilhadas ficam no Space Dragon. O mestre pode conferir divergências sem mudar a configuração ativa.
+
 ## 1.59.1 — Armas integradas de astromecânicos
 
 - A descarga elétrica e a serra circular instalada aparecem na lista de Ataques de ajudantes e personagens. Ao retirar a serra, o ataque dela sai da lista.

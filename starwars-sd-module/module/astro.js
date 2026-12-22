@@ -57,18 +57,44 @@ export function estado(actor){
   }
   return {...base,usados,modulos,ativos};
 }
+export function revisarBlindagem(actor){
+  if(actor.type!=="retainer" || actor.getFlag(id,"baseConferida")) return false;
+  const legado=actor.getFlag(id,"astro");
+  if(!legado?.modulos.includes(blindagem)) return false;
+  const valor=Number((actor._source?.system??actor.system).ac_extra);
+  const bonus=actor.getFlag(id,"inventarioAstro")?Number(actor.getFlag(id,"bonusChassi")??0):2;
+  if(!actor.getFlag(id,"fichaAstro") && valor===0) return false;
+  return valor!==Number(legado.cp)-12+bonus;
+}
+export async function definirBase(actor,base){
+  if(!actor.isOwner || !revisarBlindagem(actor) || !Number.isFinite(base)) return;
+  const bonus=estado(actor).modulos.includes(blindagem)?2:0;
+  await actor.update({"system.ac_extra":base+bonus,["flags."+id+".bonusChassi"]:bonus,
+    ["flags."+id+".baseConferida"]:true});
+}
 export async function sincronizarCP(actor){
   const d=estado(actor);
   if(!actor.isOwner || actor.pack || (actor.type==="retainer" && !actor.getFlag(id,"inventarioAstro"))) return;
+  if(revisarBlindagem(actor)) return;
   const anterior=actor.getFlag(id,"bonusChassi")||0;
   const atual=d?.modulos.includes(blindagem)?2:0;
   if(atual===anterior) return;
   const base=(actor._source?.system??actor.system).ac_extra??0;
-  await actor.update({"system.ac_extra":Number(base)+atual-anterior,["flags."+id+".bonusChassi"]:atual});
+  await actor.update({"system.ac_extra":Number(base)+atual-anterior,...(actor.type==="retainer"?{["flags."+id+".baseConferida"]:true}:{}),["flags."+id+".bonusChassi"]:atual});
 }
 function equipamentos(aba,actor,d){
   const painel=texto(aba,"div","","sw-droid-body");
   aba.prepend(painel);
+  const pendente=revisarBlindagem(actor);
+  if(pendente && actor.isOwner && actor.getFlag(id,"inventarioAstro")){
+    const extra=Number((actor._source?.system??actor.system).ac_extra);
+    texto(painel,"p","Proteção extra antiga "+extra+". Escolha o valor sem blindagem. A peça instalada soma 2 à base escolhida.");
+    for(const base of [extra,extra-2]){
+      const botao=texto(painel,"button","Base "+base+" · com blindagem "+(base+2));
+      botao.type="button";
+      botao.onclick=()=>definirBase(actor,base);
+    }
+  }
   texto(painel,"strong","Módulos instalados · "+d.usados+"/"+d.slots+" espaços","sw-droid-title");
   for(const item of actor.items){
     const nome=chave(item),row=info(nome);
@@ -82,7 +108,7 @@ function equipamentos(aba,actor,d){
     linha.title=row[4];
     const btn=texto(linha,"button",marcado?"Retirar":"Instalar");
     btn.type="button";
-    btn.disabled=!actor.isOwner || (!marcado && !!aviso);
+    btn.disabled=!actor.isOwner || (pendente && nome===blindagem) || (!marcado && !!aviso);
     btn.onclick=async ev=>{
       ev.stopPropagation();
       btn.disabled=true;
@@ -110,9 +136,9 @@ export function chassi(d) {
 export function fichaNova(d) {
   return {name:d.nome,type:"retainer",prototypeToken:{actorLink:true},items:[chassi(d),...d.modulos.map(peca)],
     system:{...atributos,profession:d.origem,ac_extra:d.cp-10,hp:{value:d.pv,max:d.pv}},
-    flags:{[id]:{astro:d,fichaAstro:1,inventarioAstro:true,bonusChassi:d.modulos.includes(blindagem)?2:0}}};
+    flags:{[id]:{astro:d,fichaAstro:1,inventarioAstro:true,baseConferida:true,bonusChassi:d.modulos.includes(blindagem)?2:0}}};
 }
-async function criar() {
+export async function criar() {
   if (!game.user.isGM) return;
   const actor = await Actor.create(fichaNova(gerar()));
   if (actor) actor.sheet.render(true);
@@ -141,7 +167,7 @@ export async function migrar(actor,d) {
     const faltam=d.modulos.filter(nome=>info(nome) && !actor.items.some(i=>chave(i)===nome));
     if(faltam.length) await actor.createEmbeddedDocuments("Item",faltam.map(peca));
     const campos=actor.getFlag(id,"fichaAstro")?{}:preenchimento(actor,d);
-    await actor.update({...campos,["flags."+id+".inventarioAstro"]:true,
+    await actor.update({...campos,["flags."+id+".baseConferida"]:!revisarBlindagem(actor),["flags."+id+".inventarioAstro"]:true,
       ["flags."+id+".bonusChassi"]:d.modulos.includes(blindagem)?2:0});
   } finally { pendentes.delete(actor.uuid); }
 }
@@ -153,7 +179,7 @@ function texto(pai,tag,valor,classe=""){
   pai.append(el);
   return el;
 }
-function acao(pai,ator,nome,formula,limite=null,rotulo=nome){
+function acao(pai,ator,nome,formula,limite=null,rotulo=nome,danoIntegrado=false){
   const b=texto(pai,"button",rotulo,"sw-droid-roll");
   b.title=nome;
   b.type="button";
@@ -163,7 +189,9 @@ function acao(pai,ator,nome,formula,limite=null,rotulo=nome){
     const roll=await new Roll(formula).evaluate();
     const ok=limite==null?null:formula==="1d20"?roll.total>=limite:roll.total<=limite;
     const flavor=nome+(ok===null?"":ok?" — Sucesso":" — Falha");
-    await roll.toMessage({speaker:ChatMessage.getSpeaker({actor:ator}),flavor});
+    const mensagem={speaker:ChatMessage.getSpeaker({actor:ator}),flavor};
+    if(danoIntegrado) mensagem.flags={spacedragon:{rolagem:"danoIntegrado"}};
+    await roll.toMessage(mensagem);
   };
 }
 function montarAba(aba,ator,d){
@@ -200,7 +228,7 @@ export function listarArmas(aba,actor,d){
     acao(ataque,actor,nome+" · ataque +1","1d20+1",null,"+1");
     if(lista) texto(linha,"div","–","weapon-bad");
     const poder=texto(linha,"div","","weapon-damage");
-    acao(poder,actor,nome+" · dano "+dano,dano,null,dano);
+    acao(poder,actor,nome+" · dano "+dano,dano,null,dano,true);
     if(lista) texto(linha,"div","","damage-type");
     texto(linha,"div",tipo,"weapon-description");
   }

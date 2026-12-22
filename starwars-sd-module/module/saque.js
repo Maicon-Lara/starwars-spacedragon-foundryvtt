@@ -81,6 +81,14 @@ export async function gerar(ator,texto,modo="comum",motor=null) {
   } finally { ocupados.delete(ator); }
 }
 
+export async function saqueDoPainel(ator){
+  if(!game.user.isGM) return;
+  const fonte=origem(ator);
+  if(!fonte) return;
+  const modo=await escolherModo();
+  if(modo) return gerar(ator,ator.system.treasure || (fonte.novo?"":fonte.padrao) || "",modo);
+}
+
 export function prepararSaque(app,el) {
   const ator=app.actor;
   const fonte=origem(ator);
