@@ -73,7 +73,7 @@ Hooks.once("ready", () => {
   game.starwarsSD = {painel:{criar,origem,saque:saqueDoPainel}};
 });
 
-import { registrarAstro, criar } from "./astro.js";
+import { registrarAstro, criar } from "./astro.js?v=1.60.2";
 registrarAstro();
 import { ligarSaque, origem, saqueDoPainel } from "./saque.js";
 ligarSaque();

@@ -210,3 +210,93 @@ assert.equal(maximoDoChassi(r2),null);
 r2.isOwner=false;
 r2.system.hp={value:10,max:5};
 assert.equal(maximoDoChassi(r2),null);
+
+const misto=simular(fichaNova(k9));
+misto.uuid="Actor.misto";
+misto.items=misto.items.filter(i=>i.name!=="Serra circular");
+const nativa=structuredClone(catalogo);
+nativa.id="serraAntiga";
+nativa.system.is_equipped=true;
+misto.items.push(nativa);
+let gravacoes=0;
+misto.updateEmbeddedDocuments=async(_,lista)=>{
+  gravacoes++;
+  for(const {_id,...patch} of lista){
+    const item=misto.items.find(i=>i.id===_id);
+    for(const [path,v] of Object.entries(patch)){
+      const keys=path.split("."),k=keys.pop();
+      keys.reduce((o,x)=>o[x],item)[k]=v;
+    }
+  }
+};
+await sincronizarArmas(misto);
+await sincronizarArmas(misto);
+assert.equal(gravacoes,1);
+assert.equal(ataques(misto).filter(i=>i.name==="Serra circular").length,1);
+assert.equal(nativa.system.bonus_ba,2);
+assert.equal(nativa.system.bonus_damage,1);
+assert.equal(estado(misto).usados,5);
+const outra=structuredClone(nativa);
+outra.id="reserva";
+outra.system.bonus_ba=5;
+misto.items.push(outra);
+await sincronizarArmas(misto);
+assert.equal(ataques(misto).length,2);
+assert.equal(outra.system.bonus_ba,5);
+assert.equal(outra.flags["starwars-sd"].instalado,false);
+console.log("Serra nativa e reserva sem duplicar atalhos.");
+
+// Casos de mesa da 1.60.2: reserva vinda do compêndio, bônus personalizado,
+// segunda abertura sem regravar e personagem jogável sem perfil de ajudante.
+function aplicar(ator,contador){
+  ator.updateEmbeddedDocuments=async(_,lista)=>{
+    contador.n++;
+    for(const {_id,...patch} of lista){
+      const item=ator.items.find(i=>i.id===_id);
+      for(const [path,v] of Object.entries(patch)){
+        const keys=path.split("."),k=keys.pop();
+        keys.reduce((o,x)=>o[x]??={},item)[k]=v;
+      }
+    }
+  };
+}
+const nova=structuredClone(catalogo);
+nova.id="compendioReserva";
+const propria=structuredClone(catalogo);
+propria.id="bonusProprio";
+propria.system.bonus_ba=3;
+propria.system.bonus_damage=2;
+misto.items.push(nova,propria);
+const contaMisto={n:0};
+aplicar(misto,contaMisto);
+await sincronizarArmas(misto);
+assert.equal(nova.system.is_equipped,false);
+assert.equal(nova.flags["starwars-sd"].instalado,false);
+assert.equal(nova.system.bonus_ba,2);
+assert.equal(nova.system.bonus_damage,1);
+assert.equal(propria.system.bonus_ba,3);
+assert.equal(propria.system.bonus_damage,2);
+assert.equal(propria.flags["starwars-sd"].instalado,false);
+assert.equal(estado(misto).usados,5);
+assert.equal(ataques(misto).filter(i=>i.name==="Serra circular").length,1);
+const antes=contaMisto.n;
+await sincronizarArmas(misto);
+assert.equal(contaMisto.n,antes);
+
+const jogavel=simular({type:"character",flags:{},uuid:"Actor.jogavel",
+  items:[racas.find(r=>r.flags["starwars-sd"].serie==="R2")]});
+const serraPJ=structuredClone(catalogo);
+serraPJ.id="serraPJ";
+serraPJ.system.is_equipped=true;
+jogavel.items.push(serraPJ);
+const contaPJ={n:0};
+aplicar(jogavel,contaPJ);
+await sincronizarArmas(jogavel);
+await sincronizarArmas(jogavel);
+assert.equal(serraPJ.system.bonus_ba,0);
+assert.equal(serraPJ.system.bonus_damage,0);
+assert.equal(serraPJ.flags["starwars-sd"].perfilAjudante,undefined);
+assert.equal(serraPJ.flags["starwars-sd"].instalado,true);
+assert.ok(ataques(jogavel).includes(serraPJ));
+assert.equal(ataques(jogavel).filter(i=>i.flags["starwars-sd"]?.descarga).length,1);
+console.log("Serra do compêndio · reserva, bônus próprio, reabertura e personagem jogável.");

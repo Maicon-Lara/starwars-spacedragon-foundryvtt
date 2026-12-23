@@ -51,7 +51,8 @@ export function estado(actor){
   let usados=0;
   for(const item of actor.items){
     const nome=chave(item),custo=Number(info(nome)?.[3]);
-    if(!custo || !item.flags[id].instalado || item.system?.quantity===0 || modulos.includes(nome) || usados+custo>Number(base.slots)) continue;
+    const instalada=item.flags?.[id]?.instalado ?? (item.type==="weapon" && item.system.is_equipped);
+    if(!custo || !instalada || item.system?.quantity===0 || modulos.includes(nome) || usados+custo>Number(base.slots)) continue;
     usados+=custo;
     modulos.push(nome);
     ativos.add(item);
@@ -229,7 +230,7 @@ export function armaAstro(nome,equipada=false,ajudante=false){
     system:{type:"melee",quantity:1,is_equipped:equipada,damage:nome===serra?"1d6":"1d4",
       damage_type:nome===serra?"slashing":"none",bonus_ba:ajudante?2:0,bonus_damage:ajudante?1:0,
       description:nome===serra?info(serra)[4]:"Descarga elétrica por contato. Integrada ao chassi."},
-    flags:{[id]:nome===serra?{modulo:serra,instalado:equipada}:{descarga:true}}};
+    flags:{[id]:nome===serra?{modulo:serra,instalado:equipada,perfilAjudante:ajudante}:{descarga:true}}};
 }
 const emCurso=new Set();
 export async function sincronizarArmas(actor){
@@ -267,7 +268,19 @@ export async function sincronizarArmas(actor){
       const fixa=item.flags[id].descarga;
       const ativa=fixa?Boolean(atual && !temDescarga && item.system.quantity!==0):!!atual?.ativos.has(item);
       if(fixa && ativa) temDescarga=true;
-      if(item.system.is_equipped!==ativa) mudancas.push({_id:item.id,"system.is_equipped":ativa});
+      const ajuste={};
+      if(item.system.is_equipped!==ativa) ajuste["system.is_equipped"]=ativa;
+      if(!fixa && item.flags[id].instalado!==ativa) ajuste["flags."+id+".instalado"]=ativa;
+      // Uma serra arrastada pelo cliente antigo vem com os bônus do compêndio.
+      const fonte=item._source?.system??item.system;
+      if(ajudante && !fixa && !item.flags[id].perfilAjudante &&
+          fonte.odo_id==="serra-circular" && fonte.damage==="1d6" &&
+          fonte.bonus_ba===0 && fonte.bonus_damage===0){
+        ajuste["system.bonus_ba"]=2;
+        ajuste["system.bonus_damage"]=1;
+        ajuste["flags."+id+".perfilAjudante"]=true;
+      }
+      if(Object.keys(ajuste).length) mudancas.push({_id:item.id,...ajuste});
     }
     if(mudancas.length) await actor.updateEmbeddedDocuments("Item",mudancas,{oficinaAstro:true});
   }finally{emCurso.delete(actor.uuid);}
@@ -295,7 +308,10 @@ export function ficha(app,html){
   if(!d) return;
   const raiz=html?.querySelector?html:html?.[0];
   const corpo=raiz?.querySelector(".sheet-container");
-  if(!corpo || corpo.classList.contains("sw-droide")) return;
+  if(!corpo) return;
+  // Remover somente atalhos antigos. As linhas de armas pertencem ao OD2.
+  for(const el of corpo.querySelectorAll('.tab[data-tab="attacks"] .sw-arma-integrada')) el.remove();
+  if(corpo.classList.contains("sw-droide")) return;
   const inventario=corpo.querySelector('.tab[data-tab="equipment"]');
   if(inventario) equipamentos(inventario,actor,d);
   corpo.classList.add("sw-droide");
@@ -392,7 +408,7 @@ export function registrarAstro() {
     if(item.type==="weapon" && chave(item)===serra){
       const ajudante=item.parent.type==="retainer";
       item.updateSource({"system.is_equipped":false,"system.bonus_ba":ajudante?2:0,
-        "system.bonus_damage":ajudante?1:0,["flags."+id+".instalado"]:false});
+        "system.bonus_damage":ajudante?1:0,["flags."+id+".perfilAjudante"]:ajudante,["flags."+id+".instalado"]:false});
       return;
     }
     if(chave(item) && item.flags[id].instalado &&

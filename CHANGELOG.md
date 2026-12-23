@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.60.2 — Serra circular do compêndio em ajudantes
+
+- Uma serra circular arrastada do compêndio e equipada por um cliente anterior à 1.60.1 passa a ocupar o espaço do chassi. Ajudantes recebem +2 de ataque e +1 de dano. Com isso, ataque e dano igualam os da descarga, e a serra ataca com 1d6.
+- Serras de reserva permanecem desequipadas. Bônus alterados na ficha são preservados, e personagens jogáveis não recebem o ajuste de ajudante.
+- Atalhos antigos de armas integradas são removidos da aba Ataques. A lista nativa do OD2 permanece como única linha de cada arma.
+
 ## 1.60.1 — Armas nativas dos astromecânicos e munições
 
 - Munições → Arsenal Galáctico reúne 80 perfis para as 48 armas de disparo. Em armas com modos diferentes, confira o dano do perfil e mantenha o saldo compartilhado ao trocar de modo.
