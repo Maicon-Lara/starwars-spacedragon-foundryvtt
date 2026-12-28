@@ -8,3 +8,7 @@ __pycache__/
 
 # Vai como anexo da release do GitHub, não no repositório.
 starwars-sd.zip
+
+# Log de trabalho do LevelDB: reescrito a cada build, não faz parte do pack.
+starwars-sd-module/packs/*/LOG
+starwars-sd-module/packs/*/LOG.old

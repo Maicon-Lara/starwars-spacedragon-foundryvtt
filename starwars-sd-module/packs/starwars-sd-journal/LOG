@@ -1,5 +1,0 @@
-2026/11/05-16:32:12.804 cdbc Delete type=3 #1
-2026/11/05-16:32:12.839 1046c Level-0 table #5: started
-2026/11/05-16:32:12.843 1046c Level-0 table #5: 149510 bytes OK
-2026/11/05-16:32:12.843 1046c Delete type=0 #3
-2026/11/05-16:32:12.847 1046c Manual compaction at level-0 from '!journal!1JlIv8a86qnKAzzz' @ 72057594037927935 : 1 .. '!journal.pages!wyJNdIOXfdC9F02f.yGA3pRa2mCB8SRrg' @ 0 : 0; will stop at (end)
