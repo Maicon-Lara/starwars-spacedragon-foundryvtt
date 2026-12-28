@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.60.4 — Perfis de munição com saldo compartilhado
+
+- Requer Space Dragon 1.49.0. Os perfis de munição do Arsenal Galáctico equipados para a mesma arma dividem o mesmo saldo. O QDV pergunta o modo no disparo, e não é preciso transferir disparos ao trocar de modo.
+- Cargas reservas desequipadas aparecem no botão Recarregar da aba de ataques. A carga usada fica no inventário para ser reabastecida.
+
 ## 1.60.3 — Pacote sem arquivos de trabalho dos compêndios
 
 - O pacote deixa de levar os arquivos LOG e LOCK dos compêndios. O Foundry recria esses arquivos ao abrir o pack, e um LOCK distribuído pode travar o compêndio na primeira abertura.

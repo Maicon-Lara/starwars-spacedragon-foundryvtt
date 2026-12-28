@@ -6,7 +6,7 @@
   "img": "icons/svg/lightning.svg",
   "system": {
     "odo_id": "municao-multi-gun-projetil-explosivo-um-por-carga",
-    "description": "Para Multi Gun. Modo de uso — Projétil explosivo · um por carga. Dano 4d6. Ajuste a quantidade aos disparos disponíveis. Escolha o perfil usado. Ao mudar de modo, transfira o saldo se a fonte de munição for a mesma. Equipe para disparar pelo QDV. As condições, custos especiais e jogadas de proteção seguem a descrição da arma.",
+    "description": "Para Multi Gun. Modo de uso — Projétil explosivo · um por carga. Dano 4d6. Ajuste a quantidade aos disparos disponíveis. Equipe os perfis que for usar: eles dividem o mesmo saldo e o QDV pergunta o modo no disparo. Equipe para disparar pelo QDV. As condições, custos especiais e jogadas de proteção seguem a descrição da arma.",
     "quantity": 1,
     "cost": "",
     "weight_in_load": 0,

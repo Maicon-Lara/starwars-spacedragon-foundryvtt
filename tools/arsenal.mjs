@@ -41,7 +41,7 @@ for(const arma of armas.items){
       modos.length?"Modo de uso — "+modos.join(" / ")+".":"",
       damage?"Dano "+damage+".":"Sem dano direto. Resolva os efeitos pela regra da arma.",
       capacidade?"Capacidade indicada de "+capacidade+" disparos.":"Ajuste a quantidade aos disparos disponíveis.",
-      especial?"Escolha o perfil usado. Ao mudar de modo, transfira o saldo se a fonte de munição for a mesma.":"",
+      especial?"Equipe os perfis que for usar: eles dividem o mesmo saldo e o QDV pergunta o modo no disparo.":"",
       "Equipe para disparar pelo QDV. As condições, custos especiais e jogadas de proteção seguem a descrição da arma."
     ].filter(Boolean).join(" ");
     municoesArsenal.push({nome,desc,damage,ammunition:true,quantity:capacidade??1,
