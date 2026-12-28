@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.3 — Pacote sem arquivos de trabalho dos compêndios
+
+- O pacote deixa de levar os arquivos LOG e LOCK dos compêndios. O Foundry recria esses arquivos ao abrir o pack, e um LOCK distribuído pode travar o compêndio na primeira abertura.
+
 ## 1.60.2 — Serra circular do compêndio em ajudantes
 
 - Uma serra circular arrastada do compêndio e equipada por um cliente anterior à 1.60.1 passa a ocupar o espaço do chassi. Ajudantes recebem +2 de ataque e +1 de dano. Com isso, ataque e dano igualam os da descarga, e a serra ataca com 1d6.

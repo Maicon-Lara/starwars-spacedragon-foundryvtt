@@ -2,3 +2,5 @@
 # conversão de fim de linha (LF<->CRLF), sob pena de corromper os packs.
 starwars-sd-module/packs/** -text -diff
 *.zip -text -diff
+# packs-src é gerado pelo build em LF. Sem isto o autocrlf do Windows marca todos como modificados.
+packs-src/** text eol=lf

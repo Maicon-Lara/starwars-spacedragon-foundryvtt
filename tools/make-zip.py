@@ -27,7 +27,10 @@ OUT = os.path.join(ROOT, "starwars-sd.zip")
 
 # O que NÃO vai para o zip. Tudo o mais vai.
 DIRS_FORA = {".git", "__pycache__", "node_modules", ".vscode"}
-ARQS_FORA = {".DS_Store", "Thumbs.db", ".gitkeep"}
+ARQS_FORA = {".DS_Store", "Thumbs.db", ".gitkeep",
+             # Arquivos de trabalho do LevelDB: o Foundry recria ao abrir o pack.
+             # O LOCK é a trava do processo que gerou o pack e não deve viajar.
+             "LOG", "LOG.old", "LOCK"}
 SUFIXOS_FORA = (".map", ".less", ".bak", "~")
 
 
