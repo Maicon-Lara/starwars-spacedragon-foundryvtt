@@ -33,6 +33,37 @@ ARQS_FORA = {".DS_Store", "Thumbs.db", ".gitkeep",
              "LOG", "LOG.old", "LOCK"}
 SUFIXOS_FORA = (".map", ".less", ".bak", "~")
 
+# ── CACHE DO NAVEGADOR ───────────────────────────────────────────────────────
+# O servidor da mesa (atrás do Cloudflare) manda guardar os .js por 4 horas, e
+# quem atualizava continuava com o código antigo (o "?v=1.60.2" à mão no import
+# do astro.js era o remendo para um arquivo só). Agora, só no zip:
+#   - todo import relativo de module/*.js ganha "?v=<versão>";
+#   - a entrada vira module/sw-<versão>.js, que importa starwars-sd.js com a
+#     versão. A página /game não fica em cache e lista o esmodules como está no
+#     manifesto, então o nome novo obriga o navegador a buscar tudo de novo.
+# O manifesto do zip também vai para dist/module.json: é ESSE o arquivo a
+# anexar à release, para o manifesto publicado bater com o do zip.
+import re
+
+ENTRADA = "module/starwars-sd.js"
+IMPORT_RELATIVO = re.compile(r"""((?:\bfrom|\bimport)\s*\(?\s*)(["'])(\.{1,2}/[^"'?]+\.js)\2""")
+DIST = os.path.join(ROOT, "dist")
+
+
+def entrada_versionada(versao):
+    return f"module/sw-{versao}.js"
+
+
+def versionar_imports(texto, versao):
+    return IMPORT_RELATIVO.sub(lambda m: f"{m.group(1)}{m.group(2)}{m.group(3)}?v={versao}{m.group(2)}", texto)
+
+
+def manifesto_do_zip(manifesto):
+    m = dict(manifesto)
+    nova = entrada_versionada(m["version"])
+    m["esmodules"] = [nova if e == ENTRADA else e for e in m.get("esmodules", [])]
+    return m
+
 
 def main():
     # ── O MANIFESTO ANTES DE QUALQUER COISA ──
@@ -62,6 +93,11 @@ def main():
         raise SystemExit("module.json sem version — o Foundry recusa a instalação")
     print(f"  manifesto {manifesto['id']} {manifesto['version']} ({len(cru)} bytes)")
 
+    versao = manifesto["version"]
+    do_zip = manifesto_do_zip(manifesto)
+    do_zip_txt = json.dumps(do_zip, ensure_ascii=False, indent=2) + "\n"
+    versionados = 0
+
     entradas = []
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
         for dirpath, dirnames, files in os.walk(SRC):
@@ -71,8 +107,19 @@ def main():
                     continue
                 full = os.path.join(dirpath, f)
                 arc = os.path.relpath(full, SRC).replace(os.sep, "/")
-                z.write(full, arc)
+                if arc == "module.json":
+                    z.writestr(arc, do_zip_txt)
+                elif arc.startswith("module/") and arc.endswith(".js"):
+                    texto = open(full, encoding="utf-8").read()
+                    novo = versionar_imports(texto, versao)
+                    versionados += novo != texto
+                    z.writestr(arc, novo)
+                else:
+                    z.write(full, arc)
                 entradas.append(arc)
+
+        z.writestr(entrada_versionada(versao), f'// Entrada da {versao}: o nome muda a cada versão para furar o cache do navegador.\nimport "./starwars-sd.js?v={versao}";\n')
+        entradas.append(entrada_versionada(versao))
 
         # As licenças ficam na RAIZ do repositório, e o zip é montado de dentro
         # do módulo — sem isto elas não seriam distribuídas. A cláusula 10 da
@@ -103,8 +150,10 @@ def main():
     # Todo caminho que o module.json declara precisa ter entrado. É a
     # verificação que teria pego o templates/ faltando na v1.7.0.
     faltando = []
+    if not versionados:
+        faltando.append("nenhum import ganhou ?v= — o cache do navegador voltaria a servir o código antigo")
     for campo in ("esmodules", "scripts", "styles"):
-        for caminho in manifesto.get(campo) or []:
+        for caminho in (do_zip if campo == "esmodules" else manifesto).get(campo) or []:
             if caminho not in dentro:
                 faltando.append(f"{campo}: {caminho}")
     for pack in manifesto.get("packs") or []:
@@ -153,8 +202,14 @@ def main():
             + "\n     ".join(sorted(set(faltando)))
         )
 
+    os.makedirs(DIST, exist_ok=True)
+    with open(os.path.join(DIST, "module.json"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(do_zip_txt)
+
     pastas = sorted({n.split("/")[0] for n in dentro if "/" in n})
     print(f"  OK starwars-sd.zip: {len(entradas)} entradas · {', '.join(pastas)}")
+    print(f"  cache: {versionados} arquivos .js com ?v={versao}, entrada {entrada_versionada(versao)}")
+    print("  manifesto da release: dist/module.json (anexe este, não o de starwars-sd-module/)")
 
 
 if __name__ == "__main__":

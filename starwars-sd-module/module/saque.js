@@ -37,6 +37,7 @@ export async function sortear(texto,indice,dado) {
 const esc = s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll("@","&#64;").replaceAll("[","&#91;");
 
 import { controles, linhaSaque, reliquias } from "./reliquias-sw.js";
+import { sdUrl } from "./sd-url.js";
 async function escolherModo(){
   const D=globalThis.foundry?.applications?.api?.DialogV2;
   if(!D) return "comum";
@@ -67,7 +68,7 @@ export async function gerar(ator,texto,modo="comum",motor=null) {
       });
     }
     if(modo!=="comum"){
-      const sd=motor??await import("../../spacedragon/module/reliquias.js");
+      const sd=motor??await import(sdUrl("reliquias.js"));
       for(const letra of letras(texto)){
         const partes=await reliquias(categorias[letra],indice,sd);
         partes.forEach((r,i)=>itens.push({...r,rotulo:(i?"Parte adicional":"Relíquia tecnológica")+" · "+letra}));

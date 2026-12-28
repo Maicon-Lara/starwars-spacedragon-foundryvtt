@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.60.5 — Atualização sem código velho no cache
+
+- O servidor da mesa manda o navegador guardar os scripts por 4 horas, e quem atualizava continuava rodando a versão anterior. O zip agora traz uma entrada com a versão no nome (`module/sw-<versão>.js`) e todos os imports com `?v=<versão>`, então a página nova obriga o navegador a buscar os arquivos novos. O repositório não muda; o manifesto da release sai de `dist/module.json`.
+- As importações do Space Dragon (`jp.js` e `reliquias.js`) usam o mesmo `?v=` dele, para não criar uma segunda cópia do módulo. Requer Space Dragon 1.50.1.
+
 ## 1.60.4 — Perfis de munição com saldo compartilhado
 
 - Requer Space Dragon 1.49.0. Os perfis de munição do Arsenal Galáctico equipados para a mesma arma dividem o mesmo saldo. O QDV pergunta o modo no disparo, e não é preciso transferir disparos ao trocar de modo.

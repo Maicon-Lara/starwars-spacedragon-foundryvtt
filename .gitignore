@@ -12,3 +12,4 @@ starwars-sd.zip
 # Log de trabalho do LevelDB: reescrito a cada build, não faz parte do pack.
 starwars-sd-module/packs/*/LOG
 starwars-sd-module/packs/*/LOG.old
+dist/

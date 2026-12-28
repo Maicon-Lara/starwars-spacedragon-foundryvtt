@@ -1,3 +1,4 @@
+import { sdUrl } from "./sd-url.js";
 ﻿const mod="starwars-sd";
 const transporte="spacedragon.spacedragon-naves";
 const equipamentos="starwars-sd.starwars-sd-equipamentos";
@@ -160,7 +161,7 @@ async function testarInstabilidade(msg,item,i){
   const texto=especial?"Defeito no primeiro uso e perda da relíquia.":valor+" em 1d100 · "+chance+"% · "+(falhou?"Falha":"Sem falha");
   await ChatMessage.create({whisper:mestres,speaker:{alias:"Mestre"},content:`<div class="sw-cartao"><h4>${esc(item.nome)}</h4><p>${texto}</p></div>`});
   if(!falhou) return;
-  const sd=await import("../../spacedragon/module/reliquias.js");
+  const sd=await import(sdUrl("reliquias.js"));
   const defeito=await sd.rolarDefeito(categoria.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,""));
   if(especial || defeito.valor===10) estado.inutilizada=true;
   if(defeito.valor===8) estado.aumento=(estado.aumento??0)+10;

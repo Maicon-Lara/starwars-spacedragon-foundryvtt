@@ -1,5 +1,6 @@
 ﻿import catalogo from "./arsenal-catalogo.js";
 import { chave, regras } from "./arsenal-regras.js";
+import { sdUrl } from "./sd-url.js";
 
 const modulo = "starwars-sd";
 const porNome = new Map(catalogo.map(([id,nome])=>[chave(nome),id]));
@@ -160,7 +161,7 @@ async function resistir(ator,api,qual) {
       if (!alvo) return ui.notifications.warn("Confira a JP da criatura.");
       passou=await rolar("1d20","Resistir à paralisia · JP "+alvo,ChatMessage.getSpeaker({actor:ator}))>=alvo;
     } else {
-      const jp=await import("../../spacedragon/module/jp.js");
+      const jp=await import(sdUrl("jp.js"));
       passou=(await jp.rolarJP(ator,qual,0))?.passou;
     }
     if (passou==null) return;
