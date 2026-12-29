@@ -3,7 +3,7 @@
   "name": "Blaster de repetição",
   "type": "misc",
   "_id": "WSn6sWYIkPMIWVp2",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "blaster-de-repeticao",
     "description": "Na galáxia: Blaster de repetição. Aparato (SD): Pistola de Repetição, 4º NT. Aparato ofensivo de 4º nível tecnológico. Operam: Técnico. Custo 320.000 CR. Tempo de construção 1d10 horas. Esta pistola é quase idêntica a uma pistola laser comum, mas em uma rolagem de ataque bem-sucedida ela efetuará um novo disparo, efetivamente causando 2d6 de dano.",

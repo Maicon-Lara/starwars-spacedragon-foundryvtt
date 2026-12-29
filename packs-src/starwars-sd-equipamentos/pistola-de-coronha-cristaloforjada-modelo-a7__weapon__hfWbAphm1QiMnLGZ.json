@@ -3,7 +3,7 @@
   "name": "Pistola de Coronha Cristaloforjada, modelo A7",
   "type": "weapon",
   "_id": "hfWbAphm1QiMnLGZ",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pistola-de-coronha-cristaloforjada-modelo-a7",
     "description": "Arsenal Galáctico vol. I, p. 42, por Antonio Carlos Jardim. Recompensa comum.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d10.\nAlcance: 7 / 14 / 28 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $15.000. Peso: 1,1 Kg.\nUma vez que o material ainda incógnito denominado cristaloforjado foi descoberto no pequeno planetóide Chryss, uma minoria de raças e corporações passaram a forjar algumas armas com este material que possui composição cristalina. Uma vez que uma arma é forjada com o pó deste material, aplicado como uma espécie de tempero ao aço da arma, ela se torna virtualmente indestrutível, sendo completamente invulnerável a qualquer tipo de temperatura até então e a alteração no peso é mínima se comparada com algumas blindagens básicas. Além da resistência aplicada as armas e armaduras, o material Cristaloforjado é altamente defletor, até então contra qualquer tipo de energia que não seja cinética, o que pode tornálo apropriado para escudos e similares. O modelo em si foi forjado em cima de uma pistola simples de fácil ocultação modelo A7, sem muito poder de fogo, utilizada mais para espionagem e assassinato, mas que como o novo “ingrediente” que é o tempero de Cristaloforjado, tornou-se mais sofisticada, durável e uma bela arma, tendo o seu preço de mercado apreciado e elevado.",

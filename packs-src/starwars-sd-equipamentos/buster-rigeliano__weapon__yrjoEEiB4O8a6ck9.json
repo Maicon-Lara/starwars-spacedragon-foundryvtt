@@ -3,7 +3,7 @@
   "name": "Buster Rigeliano",
   "type": "weapon",
   "_id": "yrjoEEiB4O8a6ck9",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "buster-rigeliano",
     "description": "Arsenal Galáctico vol. I, p. 15, por Francisco Martellini. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6+bônus (a ficha rola 1d6; o resto está no texto).\nAlcance: 15 / 30 / 45 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $80.000. Peso: 0,6 Kg.\nEsta pistola laser foi extensamente usada pelos invasores Rigelianos durante a diáspora do Braço de Órion. Como se sabe, os Rigelianos possuem a capacidade de sugar a força vital de qualquer ser vivo, capacidade que utilizam em suas terríveis armas, como neste modelo de ataque pessoal.\nA Buster é uma pistola laser comum, mas que através de um link telepático (construído de maneira desconhecida) permite ao usuário amplificar o dano através do uso de sua força vital (bônus de 1d8+3 por turno, retirado diretamente dos PVs), momento no qual o atirador brilha de maneira sobrenatural, causando extenso dano. Contudo, o uso prolongado desta arma pode levar alguém a morte, já que a maioria das espécies conhecidas não possui a capacidade Rigeliana de sugar a vida.\nVárias delas foram abandonadas durante a parida dos Invasores, mas até hoje, nenhum cientista foi capaz de consertá-las ou de reproduzir sua tecnologia. Elas não podem ser usadas por robôs e androides.",

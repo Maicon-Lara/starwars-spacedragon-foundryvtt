@@ -3,7 +3,7 @@
   "name": "Detective Special Model CS",
   "type": "weapon",
   "_id": "SMUm0pJqLJ8zXeOQ",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "detective-special-model-cs",
     "description": "Arsenal Galáctico vol. I, p. 23, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: Ver texto (a ficha rola 1d6; o resto está no texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $80.000. Peso: 0,5 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nA Detective Special Model CS foi criada para a Divisão de Crimes de Origem Andróide (DCOM), que tem como prioridade caçar máquinas que saíram de controle ou cometeram algum crime. A munição dessa arma tem como diferencial uma substância que perfura o corpo metálico das máquinas, causando um dano maior contra esses alvos específicos. Seu uso é restrito e qualquer outro detetive que não tenha o porte dessa arma será imediatamente preso pela lei galáctica #16.831.\nDano: 1d8 contra robôs ou pessoas com trajes metálicos, e 1d6 para todo o resto.",

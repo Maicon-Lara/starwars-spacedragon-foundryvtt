@@ -3,7 +3,7 @@
   "name": "M-1600",
   "type": "weapon",
   "_id": "oONCDNl8zs2lA7yC",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "m-1600",
     "description": "Arsenal Galáctico vol. I, p. 32, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: 1d10.\nAlcance: 90 / 120 / 150 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $100.000. Peso: 6 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nA arma padrão dos Fuzileiros Coloniais é uma arma pesada, consiste em um rifle de pulso e lança-granadas. Sua munição de 10 mm tem ponta explosiva, destinada a furar armaduras e explodir por dentro do alvo, com um contador de LED para observar a quantidade de disparos. Seu carregador padrão vem com 100 balas e possui 3 modos de disparo: tiro único, semi automático e automático.",

@@ -3,7 +3,7 @@
   "name": "Granada de Fragmentação",
   "type": "weapon",
   "_id": "4jYjU4LWNOhSE11U",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "systems/olddragon2e/assets/icons/throw.svg",
   "system": {
     "odo_id": "granada-de-fragmentacao",
     "description": "Dano 3d6, tipo Corte. Disponibilidade: Militar. Alcance — Arremesso: queima-roupa 0–6 m (+2), curto 7–8 (−2), médio 9–10 (−5), longo 11–12 (−10).",

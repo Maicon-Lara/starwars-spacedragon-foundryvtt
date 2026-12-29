@@ -3,7 +3,7 @@
   "name": "Ghosthunter X1",
   "type": "weapon",
   "_id": "xeAsVV2lnDoIgfGu",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "ghosthunter-x1",
     "description": "Arsenal Galáctico vol. I, p. 29, por Atailton Miranda. Recompensa rara.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver descrição (a ficha não rola dano: ver o texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: sem preço. Peso: 0,2 Kg.\nCriadas pelo cientista louco Procopios Bane antes de seu misterioso desaparecimento alguns anos atras para servirem como defesa contra a invasão de habitantes incorpoóreos de outra dimensão ( chamados de Ghosts pelo excentrico idoso.)\nA maior parte da comunidade científica o tratou como louco na época, mas recentes avistamento de estranhas entidades começam a dar crédito ao homem...\nA maioria dos seres atingidos pelo raio azulado da arma não sofrem dano; sentem apenas um leve arrepio causado pela frequencia estranha do feixe energético.\nMas segundo as anotações de Procopios, essa arma é uma das poucas coisas que pode destruir os Ghosts ( causa 6d6 pontos de dano nessas criaturas)\nExistem apenas um punhado de armas (a maior parte no laboratório isolado de Procopios).",

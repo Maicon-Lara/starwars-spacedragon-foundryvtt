@@ -3,7 +3,7 @@
   "name": "Pistola “Zyklon X-39”",
   "type": "weapon",
   "_id": "GQfshaBKSVOy3b3s",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pistola-zyklon-x-39",
     "description": "Arsenal Galáctico vol. I, p. 39, por Michel Engelberg. Recompensa comum.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d8+1d6.\nAlcance: 10+10 / 20+5 / 30+5. Preço: $25.000. Peso: 0,8 Kg.\nEssa potente pistola é usada por soldados de elite e principalmente por esquadrões particulares. Seu design sofisticado foi projetado para causar grandes estragos.\nSeu alcance tende a ser menor que outras pistolas convencionais, mas foi adaptada para receber um potencializador de distância. É uma arma que faz um diferencial em combates de infantaria em locais apertados e de difícil locomoção.\nObs.: os bônus em dano e alcance referemse ao uso do potencializador. Ele custa $100.000.",

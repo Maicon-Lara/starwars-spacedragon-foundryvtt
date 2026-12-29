@@ -3,7 +3,7 @@
   "name": "Pistola Engendrada Nano-bot",
   "type": "weapon",
   "_id": "INbRqlDO6gCDCWuF",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pistola-engendrada-nano-bot",
     "description": "Arsenal Galáctico vol. I, p. 44, por Rafael Beltrame. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6.\nAlcance: 5 / 10 / 15 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $70.000. Peso: 0,1 Kg.\nEsta arma é composta por nano-bots, minúsculos robôs levíssimos transportados em um saco ou recipiente similar, capazes de se organizarem na forma de uma pistola laser.\nFavorita por aqueles que precisam de discrição ou estão proibidos de carregar armas, a PEN-bot é encontrada apenas no mercado negro, de forma que portá-la pode ser considerado um crime.\nO modelo pode ser guardado em duas partes separadas (o equivalente a dois punhados de areia no que diz respeito ao volume), mas não devem se afastar mais de 2 metros um do outro, correndo risco de comprometer a sincronia dos nano-bots.",

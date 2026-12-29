@@ -3,7 +3,7 @@
   "name": "Tezlan Gun",
   "type": "weapon",
   "_id": "t5rVdhddVWj1KGtZ",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "tezlan-gun",
     "description": "Arsenal Galáctico vol. I, p. 54, por Atailton Miranda. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $150.000. Peso: 0,1 Kg.\nEssa arma dispara raios eletricos perigosos para seres humanos... e mortais para androides e robôs! Nesses seres artificiais, a arma causa dano dobrado, e com um critico (20 na jogada de ataque), o construto fica imóvel por 1 round.\nPortar uma Tezlan Gun é arriscado: se ela for destruida (por um disparo de um androide furioso, por exemplo) a bobina voltaica T40 estoura, liberando uma descarga fortissima em seu portador (8d6 pontos de dano; se alguem estiver tocando o portador sofrerá metade desse dano).",

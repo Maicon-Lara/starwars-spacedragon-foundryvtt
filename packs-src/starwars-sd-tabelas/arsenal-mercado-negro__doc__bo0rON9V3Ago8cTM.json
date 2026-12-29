@@ -18,7 +18,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.rijoulJGgK8KkfpQ",
       "name": "Canhão de Controle de Distúrbios SRC-64",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -34,7 +34,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SGCvginkE7yYJrTP",
       "name": "Canhão Supersônico BB16",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -50,7 +50,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.puHIpLqR28NPGTCw",
       "name": "Concussor Amálgamo de Íons Negativos",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -66,7 +66,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SMUm0pJqLJ8zXeOQ",
       "name": "Detective Special Model CS",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -82,7 +82,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Q8QmVGM8vhWSIugZ",
       "name": "Faizer",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -98,7 +98,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.oONCDNl8zs2lA7yC",
       "name": "M-1600",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -114,7 +114,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.j42e3wco6B8sVGoJ",
       "name": "M9 AUTOBOT",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -130,7 +130,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lYmOycQ3enJ5sjzj",
       "name": "Nightmare HPL",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -146,7 +146,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.1wZQoFMnoIiNtbDr",
       "name": "Peanut Repeater",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -162,7 +162,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.Z3GK0AWp1PgSwfLB",
       "name": "Pistola de BioPlasma Goraliano",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -178,7 +178,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nvmva8axlsifGxd1",
       "name": "Pistola de Elite Lux M-2 Rodariana",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -194,7 +194,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lJarG4XNzxBivTl0",
       "name": "PMG (Plasma Molecular Gun)",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -210,7 +210,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.pd2DtT3eSbS3eh98",
       "name": "Psi Gun",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -226,7 +226,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nX03PSo4jsDPFexx",
       "name": "Rifle Semi-automático W.S. 7.62",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -242,7 +242,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.auXjnQaEAYl2sHES",
       "name": "Ring Blaster 2000",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -258,7 +258,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.KvUOdPLCgUrEswkQ",
       "name": "Zar ‘Ha ‘tuk",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -274,7 +274,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.TMbT8bOFwu9bUMiA",
       "name": "ZF-1",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [

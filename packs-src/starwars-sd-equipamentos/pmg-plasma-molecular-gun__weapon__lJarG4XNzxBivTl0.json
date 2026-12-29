@@ -3,7 +3,7 @@
   "name": "PMG (Plasma Molecular Gun)",
   "type": "weapon",
   "_id": "lJarG4XNzxBivTl0",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pmg-plasma-molecular-gun",
     "description": "Arsenal Galáctico vol. I, p. 47, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6 (apenas seres vivos) (a ficha rola 1d6; o resto está no texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $120.000. Peso: 0,6 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nA PMG libera plasma ou um gás altamente aquecido. Ela é capaz de derrubar e matar uma pessoa, causando graves queimaduras.\nFoi desenvolvida pelo Departament Aeronautic Terran Administration (D.A.T.A) para ser usada especialmente no espaço, protegendo as estações orbitais de invasores sem o risco de causar danos às estruturas, como o casco e escotilhas, graças à tecnologia que dá nome a arma e que atinge apenas seres vivos.",

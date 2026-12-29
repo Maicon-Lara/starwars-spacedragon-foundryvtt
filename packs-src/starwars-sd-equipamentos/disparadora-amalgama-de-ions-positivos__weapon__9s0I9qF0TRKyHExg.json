@@ -3,7 +3,7 @@
   "name": "Disparadora Amálgama de Íons Positivos",
   "type": "weapon",
   "_id": "9s0I9qF0TRKyHExg",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "disparadora-amalgama-de-ions-positivos",
     "description": "Arsenal Galáctico vol. I, p. 24, por Alexandre Zuin Alegria. Recompensa valiosa.\nTipo: arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: 1d12.\nAlcance: 15 / 20 / 25 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $80.000. Peso: 7 Kg.\nEsta arma é muito utilizada para defesa de veículos ou bases edificadas. Utilizandose de seu Rotator Iônico, esta arma pode causar danos irreparáveis a seus alvos.\nSacrificando a mobilidade e o alcance por um poder maior de tiro, esse artefato está entre os mais utilizados por exércitos e, infelizmente, piratas espaciais em suas embarcações. Apesar da má-fama proporcionada por seu uso, ela ainda detém o reconhecimento da comunidade intergaláctica como confiável e extremamente eficaz.",

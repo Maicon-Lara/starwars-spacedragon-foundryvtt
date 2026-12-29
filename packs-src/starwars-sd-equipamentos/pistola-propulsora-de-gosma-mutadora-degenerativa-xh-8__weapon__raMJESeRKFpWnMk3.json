@@ -3,7 +3,7 @@
   "name": "Pistola Propulsora de Gosma Mutadora Degenerativa XH-8",
   "type": "weapon",
   "_id": "raMJESeRKFpWnMk3",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pistola-propulsora-de-gosma-mutadora-degenerativa-xh-8",
     "description": "Arsenal Galáctico vol. I, p. 46, por Thiago Righetti. Recompensa rara.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d2.\nAlcance: 1 / 2 / 4 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $800.000. Peso: 1 Kg.\nEsta pistola se assemelha a qualquer arma de raios encontrada pelas galáxias. Porém ela foi desenvolvida por um cientista mutante, desgostoso com sua mutação, que lhe trouxe muitos infortúnios durante a vida. Ele desenvolveu uma gosma verde (XH-8), feita a partir do cérebro de mutantes, de cheiro forte, que faz arder os olhos e é capaz de causar mutações em humanos ou até em outros mutantes.\nÉ altamente corrosiva para metais normalmente utilizados em pistolas comuns. Esta arma em questão, é capaz de armazenar 3 pequenas doses desta gosma, que são disparadas a velocidades altíssimas antes de precisar ser recarregada.\nA gosma, expelida a grande pressão, ao atingir uma pessoa ignora o RD de qualquer armadura e entra pela pele. Com 3 acertos sucessivos, a gosma, dentro do corpo, se funde e tem o efeito de provocar uma mutação degenerativa em seu alvo e pode ser decidida pelo mestre, ou então com uma rolagem de dados, como durante o processo de criação de um personagem mutante. Caso o alvo seja um mutante e a degeneração sorteada já seja a existente, rolar novamente.",

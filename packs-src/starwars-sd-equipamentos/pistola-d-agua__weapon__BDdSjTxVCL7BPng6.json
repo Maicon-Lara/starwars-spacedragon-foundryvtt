@@ -3,7 +3,7 @@
   "name": "Pistola d’Água",
   "type": "weapon",
   "_id": "BDdSjTxVCL7BPng6",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pistola-d-agua",
     "description": "Arsenal Galáctico vol. I, p. 40, por Francisco Martellini. Recompensa comum.\nTipo: à distância. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver seção 7.9 do SP (a ficha não rola dano: ver o texto).\nAlcance: 10 / 20 / 25 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $100. Peso: 0,2 Kg.\nApesar de ter sido um brinquedo no passado da Terra, pistolas de água estão sendo largamente utilizadas por assassinos em toda a Galáxia, por seu princípio de funcionamento puramente mecânicos, de difícil detecção nos portos estelares. Um tanque resistente de metalocristal permite que a maior parte dos ácidos e venenos conhecidos possam ser carregadas, com carga suficiente para 3 disparos, que se espalham por uma grande área.\nPor ser uma arma desajeitada, o atacante recebe um redutor de -1 nas jogadas de ataque e na tentativa de ocultação em seu corpo, como em um casaco. Em caso de falha crítica ou da arma ser atingida, o usuário recebe o dano triplicado da substância.",

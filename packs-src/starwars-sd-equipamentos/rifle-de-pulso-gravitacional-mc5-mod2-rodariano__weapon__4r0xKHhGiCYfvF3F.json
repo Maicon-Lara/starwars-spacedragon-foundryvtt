@@ -3,7 +3,7 @@
   "name": "Rifle de Pulso Gravitacional MC5-mod2 Rodariano",
   "type": "weapon",
   "_id": "4r0xKHhGiCYfvF3F",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "rifle-de-pulso-gravitacional-mc5-mod2-rodariano",
     "description": "Arsenal Galáctico vol. I, p. 51, por Aquila Gomes. Recompensa comum.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: Ver abaixo (a ficha não rola dano: ver o texto).\nAlcance: 5 / 10 / 15 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $20.000. Peso: 3 Kg.\nO Rifle MC5-mod2 utiliza um pulso de energia gravitacional que provoca um efeito não letal no alvo jogando-o à 3 metros de distância. O dano é aplicado apenas quando o alvo é jogado contra uma parede ou outro obstáculo, nesse caso é aplicado o dano para quedas de 1d6.\nAo ser atingido o alvo deve fazer um teste de JPF para não ficar atordoado por 30seg.\nA ordem de ação dessa arma é obtida com 10 – mod Destreza do atacante.\nO MC5-mod2 é fabricado pela MW Co (Multi Weapon Corporation) e é utilizado pelas forças Imperiais de “Rodara”, planeta situado no setor P-6. Devido à sua natureza, é empregado em controle de tumultos e quando há necessidade de se usar força não letal.\nApesar de seu uso preventivo há rumores de que nas luas comerciais de “Rodara” bandidos estão utilizando o MC5-mod2 como arma letal apontando diretamente para os capacetes dos homens do espaço.",

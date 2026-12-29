@@ -3,7 +3,7 @@
   "name": "Bzzzper",
   "type": "weapon",
   "_id": "RF0JSEHAyLGqS84s",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "bzzzper",
     "description": "Arsenal Galáctico vol. I, p. 16, por Luis Marsoti. Recompensa rara.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 1d6+esporos (a ficha rola 1d6; o resto está no texto).\nAlcance: 5 / 15 / 25 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $3.000.000. Peso: 3 Kg.\nAlgumas espécies dizem que existe (ou existiu) uma raça de grandes marimbondos em um longínquo planeta de um sistema solar lá de Ursa Menor. O planeta (denominado apenas pela cor de sua superfície) Marrom possui uma atmosfera muito rarefeita e é totalmente plano, com apenas algumas ondulações em sua superfície. Mas o que ninguém sabe que o tal planeta marrom é na verdade a colmeia desses humanoides marimbondos e essas lindas armas na verdade são os equipamentos padrões das equipes de coleta de recursos para a colmeia. Mas não se engane e ache que os habitantes da Colmeia sejam todos hostis, pois sempre estão dispostos a fazer negócios com habitantes da galáxia. Sua arma padrão o “Bzzzper” é uma arma química montada a partir da queratina e algumas camadas de membrana da asa dos marimbondos. Ela dispara pequenos esporos que ao entrar em contato com o usuário irritam a pele e injetam um veneno onde a saúde de quem foi atingido pode ser comprometida.\nEspecial: A cada disparo que acerte, o personagem alvejado deve fazer uma jogada de proteção ou perde automaticamente 1 ponto de Constituição.",

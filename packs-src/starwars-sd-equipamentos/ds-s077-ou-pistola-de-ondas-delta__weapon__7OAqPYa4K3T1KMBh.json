@@ -3,7 +3,7 @@
   "name": "DS-S077 ou Pistola de Ondas Delta",
   "type": "weapon",
   "_id": "7OAqPYa4K3T1KMBh",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "ds-s077-ou-pistola-de-ondas-delta",
     "description": "Arsenal Galáctico vol. I, p. 27, por Leandro Pugliesi. Recompensa rara.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: - (a ficha não rola dano: ver o texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $10.000.000. Peso: 2 Kg.\nConhecida como Pistola de ondas Delta, essa arma foi criada após estudos das mentes das raças e mutantes com poderes mentais espalhados pelo universo.\nSua tecnologia se passeia numa emissão concentrada de ondas deltas, configuradas para afetarem diretamente o cérebro podendo causar sono, alterar sentidos e até mesmo criar pesadelos.\nDeve-se gastar uma ação para usar os módulos variados. A grandeza do poder também altera a velocidade da arma. Os modos que existem são: Alterar Sentido, Aterrorizar e Provocar Sono, igual aos poderes mentais…",

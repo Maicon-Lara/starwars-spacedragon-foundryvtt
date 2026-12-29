@@ -3,7 +3,7 @@
   "name": "Zar ‘Ha ‘tuk",
   "type": "weapon",
   "_id": "KvUOdPLCgUrEswkQ",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "zar-ha-tuk",
     "description": "Arsenal Galáctico vol. I, p. 57, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $70.000. Peso: 0,7 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nUma arma bastante perigosa de tecnologia Zathuriana, sua fonte de energia é o Nitril, mineral desconhecido na Terra. Bastante usada por tropas e para defesa pessoal, seu primeiro modo de disparo imobiliza e desmaia, mas um segundo modo de tiro é mortal.",

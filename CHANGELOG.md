@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.60.9 — Ícone de arma de fogo
+
+- Blasters, pistolas, rifles e as armas do Arsenal Galáctico trazem o ícone de arma de fogo do Space Dragon no lugar do arco do sistema; granadas e detonadores, o ícone de arremesso. Arco e funda ficam com o arco. Os resultados das tabelas do Arsenal mostram o ícone da arma sorteada.
+- Exige o Space Dragon **1.54.0** ou mais novo, que tem o ícone.
+
 ## 1.60.8 — Saque para o Baú da Tripulação
 
 - No cartão de saque, o **Entregar** lista primeiro o Baú da Tripulação do Space Dragon 1.51, quando o mundo tem um. O saque comum vai para lá, e cada jogador pega o que quiser.

@@ -3,7 +3,7 @@
   "name": "Canhão Portátil G-Lam",
   "type": "weapon",
   "_id": "lvf4a8i2rC9OvypP",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "canhao-portatil-g-lam",
     "description": "Arsenal Galáctico vol. I, p. 19, por Rafael Beltrame. Recompensa comum.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 2d6.\nAlcance: 20 / 50 / 65 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $50.000. Peso: 7 Kg.\nO Canhão Portátil G-Lam é uma arma perigosa, capaz de lançar projéteis fotônicos diminutos, do tamanho de uma bola de spaceball. Seu “coice” ao disparar é poderoso, gerando uma lufada de vento inverso, na direção do disparador.\nIsto faz com que geralmente se use capacete ou alguma forma de proteção, e é comum ver o disparador com cabelos estufados e estáticos, devido às cargas fotônicas e a ação do vento inverso. Com um preço baixo em relação à outras armas do mesmo porte, o Canhão G-Lam tem um sistema primitivo de segurança, fazendo com que um erro crítico (tabela 7-5) possa ocorrer ao tirar um resultado “1”, “2” ou “3” ao atacar.",

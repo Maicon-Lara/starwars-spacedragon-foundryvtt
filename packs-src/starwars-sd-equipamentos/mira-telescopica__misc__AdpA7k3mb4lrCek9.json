@@ -3,7 +3,7 @@
   "name": "Mira Telescópica",
   "type": "misc",
   "_id": "AdpA7k3mb4lrCek9",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "mira-telescopica",
     "description": "Reduz penalidade de alcance longo.",

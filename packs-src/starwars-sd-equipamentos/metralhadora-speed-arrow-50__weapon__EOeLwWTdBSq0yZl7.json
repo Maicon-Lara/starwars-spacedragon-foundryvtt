@@ -3,7 +3,7 @@
   "name": "Metralhadora “Speed Arrow” .50",
   "type": "weapon",
   "_id": "EOeLwWTdBSq0yZl7",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "metralhadora-speed-arrow-50",
     "description": "Arsenal Galáctico vol. I, p. 34, por Michel Engelberg. Recompensa valiosa.\nTipo: arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: 2d10.\nAlcance: 20 / 40 / 60 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $95.000. Peso: 8 Kg.\n“Destruição” é o que essa arma causa.\nProjetada para combates em espaço aberto, seu peso considerável é justificado pela sua potência capaz de derrubar pequenas aeronaves. Sua composição material leva minérios finos resistentes ao calor, fazendo da “Speed Arrow”, uma arma praticamente impossível de esquentar mediante tantos disparos por minuto. Seu preço pode até ser alto, mas é uma arma que faz uma diferença tremenda em um confronto.",

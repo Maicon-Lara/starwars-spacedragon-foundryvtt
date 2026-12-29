@@ -3,7 +3,7 @@
   "name": "Faizer",
   "type": "weapon",
   "_id": "Q8QmVGM8vhWSIugZ",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "faizer",
     "description": "Arsenal Galáctico vol. I, p. 28, por Pedro Henrique Teixeira de Barros. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d4 / 1d6 / 1d8 (a ficha rola 1d6; o resto está no texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $120.000. Peso: 0,4 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nÉ utilizada pelo esquadrão de exploração galática como arma padrão, possui um bom peso e seu laser possui níveis de ajuste.Pode disparar até 80 lasers antes de precisar ser carregada. Possui um modo contínuo que faz com que a arma possa ser usada para reparos, detonações ou cortes nas mais várias circunstâncias (para esse modo, cada rodada utiliza até 5 cargas por rodada).",

@@ -152,6 +152,11 @@ function damageType(v) {
 //
 // Ordem importa: vence a primeira regra que casar, então o específico vem
 // antes do genérico ("Força Bruta" é músculo, não a Força mística).
+// "@fogo" é o ícone de arma de fogo do Space Dragon (1.56), no lugar do arco
+// do sistema; os demais nomes são ícones do Old Dragon 2.
+const caminhoDoIcone = (icone) =>
+  icone === "@fogo" ? "modules/spacedragon/icons/arma-de-fogo.svg" : `${OD2I}/${icone}.svg`;
+
 const REGRAS_ICONE = [
   // Sabre de luz e suas sete formas
   [/shii-cho|makashi|soresu|ataru|djem so|niman|juyo|vaapad|forma de sabre|formas de sabre|mudar de guarda|sabre/, "slashing"],
@@ -166,7 +171,7 @@ const REGRAS_ICONE = [
   // Ataque furtivo antes do combate genérico
   [/furtiv|ataque furtivo|golpe fatal|execucao|assassin/, "piercing"],
   // Tiro e armas de energia
-  [/armado e perigoso|marcar alvo|mira|blaster|canhao|pistola|repetidor|desintegrador|disruptor|paralisante|lanca-chamas|arma de energia/, "ranged"],
+  [/armado e perigoso|marcar alvo|mira|blaster|canhao|pistola|repetidor|desintegrador|disruptor|paralisante|lanca-chamas|arma de energia/, "@fogo"],
   // Explosivos e arremesso
   [/granada|detonita|missil|carga de|bomba/, "throw"],
   // Combate corpo a corpo
@@ -224,7 +229,7 @@ const ICONES_CLASSE = [
 export function iconeClasse(nome, padrao) {
   const alvo = normaliza(nome);
   for (const [regra, icone] of ICONES_CLASSE) {
-    if (regra.test(alvo)) return `${OD2I}/${icone}.svg`;
+    if (regra.test(alvo)) return caminhoDoIcone(icone);
   }
   return padrao;
 }
@@ -232,7 +237,7 @@ export function iconeClasse(nome, padrao) {
 export function iconeSemantico(texto, padrao) {
   const alvo = normaliza(texto);
   for (const [regra, icone] of REGRAS_ICONE) {
-    if (regra.test(alvo)) return `${OD2I}/${icone}.svg`;
+    if (regra.test(alvo)) return caminhoDoIcone(icone);
   }
   return padrao;
 }
@@ -249,6 +254,20 @@ export function nivelTecnologico(it) {
   if (Number.isInteger(it.nt)) return it.nt;
   const m = /^<p><strong>(?:Utilit[áa]rio|Ofensivo|Defensivo)[^<]*?,\s*NT\s*(\d+)/.exec(it.desc ?? "");
   return m ? Number(m[1]) : null;
+}
+
+// O ícone final, pelo tipo que a arma acabou tendo (1.56). O `ranged.svg` do
+// sistema é um arco: fica para arco, besta, zarabatana e funda. Arma de fogo
+// (pistola, rifle, blaster) usa o ícone do Space Dragon, e arremesso (granada,
+// detonador) o `throw.svg` do sistema. Ícone escrito à mão no dado não muda.
+const ICONE_FOGO = "modules/spacedragon/icons/arma-de-fogo.svg";
+const NAO_E_FOGO = /\b(arco|besta|zarabatana|funda)\b/;
+function iconeDaArma(doc, it) {
+  if (it.img || doc.img !== `${OD2I}/ranged.svg`) return doc.img;
+  if (doc.system.type === "throwing") return `${OD2I}/throw.svg`;
+  const nome = String(doc.name).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  if (doc.system.type === "ranged" && !NAO_E_FOGO.test(nome)) return ICONE_FOGO;
+  return doc.img;
 }
 
 // Ícone de arma conforme o tipo (alcance ou tipo de dano).
@@ -751,7 +770,7 @@ function equipmentBase(it) {
 // Item do tipo weapon (arma).
 export function weaponDoc(it, folderId, seedPrefix, sort) {
   const id = makeId(`weapon:${seedPrefix}:${it.nome}`);
-  return {
+  const doc = {
     folder: folderId,
     name: it.nome,
     type: "weapon",
@@ -794,6 +813,8 @@ export function weaponDoc(it, folderId, seedPrefix, sort) {
     ownership: { default: 0 },
     _key: `!items!${id}`,
   };
+  doc.img = iconeDaArma(doc, it);
+  return doc;
 }
 
 // Item do tipo armor (armadura).

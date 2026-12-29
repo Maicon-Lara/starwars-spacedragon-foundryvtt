@@ -3,7 +3,7 @@
   "name": "Hunter K5",
   "type": "weapon",
   "_id": "KM3eqeNur1JgkyGt",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "hunter-k5",
     "description": "Arsenal Galáctico vol. I, p. 31, por Atailton Miranda. Recompensa valiosa.\nTipo: arma de fogo. Porte média — duas mãos, ou uma por −2 no ataque.\nDano: 3d6.\nAlcance: 20 / 20 / 60 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $150.000. Peso: 0,8 Kg.\nEssa arma pesada e exótica é usada por caçadores e assassinos em diversos mundos. Possui uma tela ligada a um dispositivo de mira com infravermelho e minicomputador com banco de dados sobre diversas formas de vida ( considere que esses recursos anulam as penalidades por combater na escuridão, e a lente com zoom concede +2 em ataques em condições de boa iluminação; além disso mestres podem conceder beneficios especiais como informações sobre fraquezas de criaturas encontradas, etc...). Essas armas de raios são proibidas em diversos sistemas solares.",

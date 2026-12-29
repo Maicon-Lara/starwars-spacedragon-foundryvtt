@@ -3,7 +3,7 @@
   "name": "ZF-1",
   "type": "weapon",
   "_id": "TMbT8bOFwu9bUMiA",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "zf-1",
     "description": "Arsenal Galáctico vol. I, p. 58, por Pedro Henrique Teixeira de Barros. Recompensa rara.\nTipo: arma de fogo. Porte grande — obrigatoriamente duas mãos.\nDano: Ver texto (a ficha rola 1d8; o resto está no texto).\nAlcance: 20 / 30 / 40 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $300.000. Peso: 14 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nCriada Pela raça Khandor , Além de dar medo só de olhar, ela possui lançador de foguetes, de flechas envenenadas, metralhadora,, lança-chamas e raios que congelam. A raça criou uma arma multiuso para que pudesse estar pronta para qualquer situação em sua viagem de conquistas de planetas.Por enquanto eles estão em uma galáxia muito distante da Terra, mas até quando?\nDano: 1d6 (raio congelante/dardo de veneno), 1d8 (metralhadora/lança-chamas), 1d10 (mini-míssil).",

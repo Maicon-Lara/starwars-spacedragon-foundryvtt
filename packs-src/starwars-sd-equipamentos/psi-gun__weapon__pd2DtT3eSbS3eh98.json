@@ -3,7 +3,7 @@
   "name": "Psi Gun",
   "type": "weapon",
   "_id": "pd2DtT3eSbS3eh98",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "psi-gun",
     "description": "Arsenal Galáctico vol. I, p. 49, por Atailton Miranda. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver texto (a ficha rola 2d6; o resto está no texto).\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $150.000. Peso: 0,1 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nFabricada originalmente por uma misteriosa raça mentalista; essa arma é inutil nas mãos de portadores de mentes fracas. A Psi Gun canaliza o poder psiquico de seu portador, causando 2d6 pontos de dano por grandeza sacrificada pelo mentalista.\nExemplo: sacrificando um poder de 2° grandeza, a arma causará 4d6 pontos de dano em um disparo.\nOs poucos exemplares que aparecem no comércio atingem preços exorbitantes.",

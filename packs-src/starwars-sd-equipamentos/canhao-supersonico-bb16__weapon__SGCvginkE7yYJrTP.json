@@ -3,7 +3,7 @@
   "name": "Canhão Supersônico BB16",
   "type": "weapon",
   "_id": "SGCvginkE7yYJrTP",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "canhao-supersonico-bb16",
     "description": "Arsenal Galáctico vol. I, p. 20, por Thiago Correia. Recompensa comum.\nTipo: à distância. Porte grande — obrigatoriamente duas mãos.\nDano: 1d10 + 1d4m deslocamento (a ficha rola 1d10; o resto está no texto).\nAlcance: 10 / 15 / 20 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $9.000. Peso: 2 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nEsta não é uma arma discreta. O módulo amplificador de ondas sonoras, capaz de arremessar inimigos pelo ar, fez da BB16 a queridinha dos desajustados.\nInicialmente projetado para combater incêndios no espaço, o Canhão Barulhento ganhou nova utilidade nas mãos de engenheiros do mercado negro.\nBB16 é a ‘medida extrema’. Ela é a solução grande e barulhenta para aqueles que querem atingir seus inimigos com a capacidade destrutiva de um furacão.",

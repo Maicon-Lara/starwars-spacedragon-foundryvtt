@@ -3,7 +3,7 @@
   "name": "PYK – A Pistola das Galáxias",
   "type": "weapon",
   "_id": "OCuGowVmebG9ZnoW",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "pyk-a-pistola-das-galaxias",
     "description": "Arsenal Galáctico vol. I, p. 50, por Lyonn Jarrie. Recompensa valiosa.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d8.\nAlcance: 10 / 20 / 30 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $100.000. Peso: 1,5 Kg.\nA Pistola das Galáxias foi desenvolvida por um grupo de cientistas homenzinhos verdes, em uma pequena estação espacial de pesquisa e desenvolvimento, cujo nome não foi divulgado por questões de segurança, para resolver o problema da escassez e dos altos custos da indústria bélica do sistema solar. O diferencial desta arma é que ela se alimenta por oxigênio, entre outros gases presentes na atmosfera de vários planetas, através de um pequeno mecanismo acima do cano da arma, que converte o gás em energia e por sua vez dispara com uma forte raio. Foi feito apenas um protótipo desta arma. A informação sobre o protótipo vazou de alguma forma e o mesmo foi roubado juntamente com seu projeto. Suspeita-se que ela esteja sendo desenvolvida no submundo dos planetas e estações espaciais. Autoridades de vários locais estão investigando o paradeiro do protótipo, temendo que ela pare em mãos erradas e seja utilizada para outros fins. Até o presente momento não foi registrado nenhum uso desta arma fora da estação espacial onde a mesma foi testada.\nO cientista chefe desta estação divulgou que o projeto foi um grande sucesso, obtendo resultados magníficos nos testes.",

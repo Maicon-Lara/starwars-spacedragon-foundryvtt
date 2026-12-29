@@ -3,7 +3,7 @@
   "name": "Mira com Visão Noturna",
   "type": "misc",
   "_id": "eb8eVNqH1h21Bf27",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "mira-com-visao-noturna",
     "description": "Mira no escuro.",

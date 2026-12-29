@@ -3,7 +3,7 @@
   "name": "Blaster repetidor pesado",
   "type": "misc",
   "_id": "bFVzf3jeZ3KcxoOz",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "blaster-repetidor-pesado",
     "description": "Na galáxia: Blaster repetidor pesado. Aparato (SD): Metralhadora Energética, 5º NT. Aparato ofensivo de 5º nível tecnológico. Operam: Técnico. Custo 240.000 CR. Tempo de construção 1d4 dias. Esta arma pesada pode disparar raios laser até 4 vezes por rodada, causando 1d10 pontos de dano em cada um dos disparos. A rolagem de ataque é feita separadamente para cada disparo efetuado, mas a metralhadora precisará esfriar por 30 segundos se for usada por duas rodadas consecutivas.",

@@ -18,7 +18,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.qOtaqG5peSjNMG0D",
       "name": "Ares Predator SD-47",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -34,7 +34,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.jva6Fg75tVatm2Hf",
       "name": "Arma a Laser Paralisadora VMAS-33",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -50,7 +50,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.p4xQL9VR7m8C8GJJ",
       "name": "Arma de Raios dos Fuzileiros Coloniais",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -82,7 +82,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.lvf4a8i2rC9OvypP",
       "name": "Canhão Portátil G-Lam",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -98,7 +98,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.SGCvginkE7yYJrTP",
       "name": "Canhão Supersônico BB16",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -114,7 +114,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.UZRB8Y1DmZDnTeiK",
       "name": "Contensor Nebrático Zulkavoriano",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -130,7 +130,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.5dUObbaM0bKQckGI",
       "name": "Disruptor Emocional",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -146,7 +146,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.WzO3AkPYr9HvcAz2",
       "name": "Multi Gun",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -162,7 +162,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.GQfshaBKSVOy3b3s",
       "name": "Pistola “Zyklon X-39”",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -178,7 +178,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.BDdSjTxVCL7BPng6",
       "name": "Pistola d’Água",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -194,7 +194,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.hfWbAphm1QiMnLGZ",
       "name": "Pistola de Coronha Cristaloforjada, modelo A7",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -210,7 +210,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.4r0xKHhGiCYfvF3F",
       "name": "Rifle de Pulso Gravitacional MC5-mod2 Rodariano",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -226,7 +226,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.nX03PSo4jsDPFexx",
       "name": "Rifle Semi-automático W.S. 7.62",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [
@@ -242,7 +242,7 @@
       "type": "document",
       "documentUuid": "Compendium.starwars-sd.starwars-sd-equipamentos.Item.auXjnQaEAYl2sHES",
       "name": "Ring Blaster 2000",
-      "img": "systems/olddragon2e/assets/icons/ranged.svg",
+      "img": "modules/spacedragon/icons/arma-de-fogo.svg",
       "description": "",
       "weight": 1,
       "range": [

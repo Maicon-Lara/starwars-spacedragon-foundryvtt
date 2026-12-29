@@ -10,6 +10,15 @@ function carregar(n, tipo) {
     .replaceAll("Compendium.world.arsenal-galactico-guia.", "Compendium.starwars-sd.starwars-sd-journal."));
 }
 const armas = carregar(1,"armas");
+// O dado do Arsenal traz o `ranged.svg` do sistema, que é um arco. Arma de fogo
+// usa o ícone do Space Dragon e arremesso o `throw.svg`; arco, besta,
+// zarabatana e funda ficam com o arco (a mesma regra de lib.mjs, 1.60.9).
+for (const a of armas.items) {
+  if (a.img !== "systems/olddragon2e/assets/icons/ranged.svg") continue;
+  const nome = String(a.name).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  if (a.system?.type === "throwing") a.img = "systems/olddragon2e/assets/icons/throw.svg";
+  else if (a.system?.type === "ranged" && !/\b(arco|besta|zarabatana|funda)\b/.test(nome)) a.img = "modules/spacedragon/icons/arma-de-fogo.svg";
+}
 const catalogo=armas.items.map(a=>[a.system.odo_id,a.name,a.system.damage]);
 fs.writeFileSync(new URL("../starwars-sd-module/module/arsenal-catalogo.js",import.meta.url),
   "// Gerado por tools/arsenal.mjs\nexport default "+JSON.stringify(catalogo,null,2)+";\n");
@@ -50,6 +59,7 @@ for(const arma of armas.items){
 }
 
 const tabelas = carregar(2,"tabelas").items;
+const imgDaArma = new Map(armas.items.map((a) => [a._id, a.img]));
 const [guia] = carregar(3,"guia").items;
 const pasta = folderDoc(guia.name,"RollTable","tabelas");
 for (const f of armas.folders) f._key = "!folders!"+f._id;
@@ -57,7 +67,12 @@ for (const a of armas.items) a._key = "!items!"+a._id;
 for (const t of tabelas) {
   t._key = "!tables!"+t._id;
   t.folder = pasta._id;
-  for (const r of t.results) r._key = "!tables.results!"+t._id+"."+r._id;
+  for (const r of t.results) {
+    r._key = "!tables.results!"+t._id+"."+r._id;
+    // O resultado que aponta para uma arma mostra o ícone dela (ver acima).
+    const alvo = r.documentUuid && imgDaArma.get(r.documentUuid.split(".").pop());
+    if (alvo) r.img = alvo;
+  }
 }
 guia.pages[0].text.content=guia.pages[0].text.content.split("<h2>Na ficha</h2>")[0]+
   "<h2>Na ficha</h2><p>Ative a automação de armas do Space Dragon. Marque o alvo e clique em BAD ou BAC. Escolha o modo antes de rolar. O botão do cartão resolve o acerto no alvo, incluindo a resistência indicada. Use o QdV para receber os efeitos. Sem ele, registre as condições à mão.</p>"+

@@ -3,7 +3,7 @@
   "name": "Arma de Raios dos Fuzileiros Coloniais",
   "type": "weapon",
   "_id": "p4xQL9VR7m8C8GJJ",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "arma-de-raios-dos-fuzileiros-coloniais",
     "description": "Arsenal Galáctico vol. I, p. 12, por Francisco Martellini. Recompensa comum.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: 1d6+bônus (a ficha rola 1d6; o resto está no texto).\nAlcance: 10 / 15 / 20 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $12.000. Peso: 0,8 Kg.\nMais pesado que o modelo atual de arma de raios, a versão dos Fuzileiros Coloniais foi largamente empregada durante a Guerra Solar, pelos soldados terrestres e algumas forças rebeldes de outros mundos.\nMesmo com os avanços da tecnologia, este modelo continua a ser fabricado e usado, por seu baixo custo e maximização do dano, garantidas em detrimento da perda de alcance, especialmente pelos exércitos de mundos menos favorecidos como os assentamentos da Liga de Kuiper e da Nação Independente de Makemake.\nAtravés de um seletor no corpo da arma é possível escolher o nível do dano (leva 1 turno) a ser causado (bônus de +1 até +5), mas os modos de mais alta energia podem fazer a arma sobrecarregar (chance de 35% para +3, 55% para +4 e 75% para +5), o que causa um extenso dano por explosão no atirador e em sua área adjacente (1d8).",

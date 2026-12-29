@@ -3,7 +3,7 @@
   "name": "Ring Blaster 2000",
   "type": "weapon",
   "_id": "auXjnQaEAYl2sHES",
-  "img": "systems/olddragon2e/assets/icons/ranged.svg",
+  "img": "modules/spacedragon/icons/arma-de-fogo.svg",
   "system": {
     "odo_id": "ring-blaster-2000",
     "description": "Arsenal Galáctico vol. I, p. 53, por Atailton Miranda. Recompensa comum.\nTipo: arma de fogo. Porte pequena — uma mão, ou duas por +2 no ataque.\nDano: Ver texto (a ficha rola 4d6; o resto está no texto).\nAlcance: 5 / 10 / 15 metros: a segunda faixa dá −2 no ataque e a terceira −4. Preço: $20.000. Peso: 0,1 Kg.\n√ Mercado negro: arma ilegal ou restrita. O Contrabandista sabe onde consegui-la.\nEssa arma exótica feita pelo Cientista Procópius Bane a alguns anos (antes de seu desaparecimento) dispara aneis energéticos que são mortais a queima roupa (dano 4d6 em alcance curto) mas enfraquecem com a distancia (dano 1d6 em alcance médio e apenas 1 ponto de dano a longa distancia).\nSegundo os rumores, o projeto dessa arma foi roubado e agora réplicas podem ser encontradas à venda em alguns mundos onde contrabandistas e falsificadores se reunem.",
