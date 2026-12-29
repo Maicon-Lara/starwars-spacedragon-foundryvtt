@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.6 — Estilos sem cache velho
+
+- Os estilos também ficavam 4 horas no cache do navegador. O manifesto do zip agora aponta para cópias com a versão no nome (`styles/<nome>-<versão>.css`), na mesma pasta, então as fontes seguem carregando. Mudança visual passa a valer no F5 normal.
+
 ## 1.60.5 — Atualização sem código velho no cache
 
 - O servidor da mesa manda o navegador guardar os scripts por 4 horas, e quem atualizava continuava rodando a versão anterior. O zip agora traz uma entrada com a versão no nome (`module/sw-<versão>.js`) e todos os imports com `?v=<versão>`, então a página nova obriga o navegador a buscar os arquivos novos. O repositório não muda; o manifesto da release sai de `dist/module.json`.

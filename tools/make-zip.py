@@ -58,10 +58,19 @@ def versionar_imports(texto, versao):
     return IMPORT_RELATIVO.sub(lambda m: f"{m.group(1)}{m.group(2)}{m.group(3)}?v={versao}{m.group(2)}", texto)
 
 
+def estilo_versionado(caminho, versao):
+    """styles/livro.css -> styles/livro-1.60.6.css (mesma pasta: os url() das fontes seguem valendo)."""
+    base, ext = os.path.splitext(caminho)
+    return f"{base}-{versao}{ext}"
+
+
 def manifesto_do_zip(manifesto):
     m = dict(manifesto)
     nova = entrada_versionada(m["version"])
     m["esmodules"] = [nova if e == ENTRADA else e for e in m.get("esmodules", [])]
+    # O CSS também fica 4 horas no cache: o manifesto do zip aponta para uma
+    # cópia com a versão no nome, como a entrada dos scripts.
+    m["styles"] = [estilo_versionado(e, m["version"]) for e in m.get("styles", [])]
     return m
 
 
@@ -118,6 +127,11 @@ def main():
                     z.write(full, arc)
                 entradas.append(arc)
 
+        for estilo in manifesto.get("styles") or []:
+            copia = estilo_versionado(estilo, versao)
+            z.write(os.path.join(SRC, estilo.replace("/", os.sep)), copia)
+            entradas.append(copia)
+
         z.writestr(entrada_versionada(versao), f'// Entrada da {versao}: o nome muda a cada versão para furar o cache do navegador.\nimport "./starwars-sd.js?v={versao}";\n')
         entradas.append(entrada_versionada(versao))
 
@@ -153,7 +167,7 @@ def main():
     if not versionados:
         faltando.append("nenhum import ganhou ?v= — o cache do navegador voltaria a servir o código antigo")
     for campo in ("esmodules", "scripts", "styles"):
-        for caminho in (do_zip if campo == "esmodules" else manifesto).get(campo) or []:
+        for caminho in (manifesto if campo == "scripts" else do_zip).get(campo) or []:
             if caminho not in dentro:
                 faltando.append(f"{campo}: {caminho}")
     for pack in manifesto.get("packs") or []:
@@ -208,7 +222,7 @@ def main():
 
     pastas = sorted({n.split("/")[0] for n in dentro if "/" in n})
     print(f"  OK starwars-sd.zip: {len(entradas)} entradas · {', '.join(pastas)}")
-    print(f"  cache: {versionados} arquivos .js com ?v={versao}, entrada {entrada_versionada(versao)}")
+    print(f"  cache: {versionados} arquivos .js com ?v={versao}, entrada {entrada_versionada(versao)}, {len(do_zip.get('styles') or [])} estilos versionados")
     print("  manifesto da release: dist/module.json (anexe este, não o de starwars-sd-module/)")
 
 
