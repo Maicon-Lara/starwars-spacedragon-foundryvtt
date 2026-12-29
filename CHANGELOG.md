@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.60.8 — Saque para o Baú da Tripulação
+
+- No cartão de saque, o **Entregar** lista primeiro o Baú da Tripulação do Space Dragon 1.51, quando o mundo tem um. O saque comum vai para lá, e cada jogador pega o que quiser.
+- Os arquivos `LOCK` dos packs saíram do git (já ficavam fora do zip).
+
 ## 1.60.7 — Conferido no OD2 2.6.1
 
 - O manifesto passa a declarar o Old Dragon 2 **2.6.1** como versão verificada, depois das sessões de teste da mesa nessa versão.

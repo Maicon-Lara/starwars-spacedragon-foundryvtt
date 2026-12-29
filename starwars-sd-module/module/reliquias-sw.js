@@ -93,8 +93,10 @@ export async function entregar(msg,i,ator) {
   } finally {bloqueios.delete(ref);}
 }
 async function destinatario(msg,i){
+  // O Baú da Tripulação (Space Dragon 1.51) vem primeiro: é para onde vai o saque comum.
+  const bau=a=>a.flags?.spacedragon?.bau===true;
   const opcoes=game.actors.filter(a=>["character","retainer"].includes(a.type) && a.isOwner)
-    .sort((a,b)=>a.name.localeCompare(b.name,"pt-BR"));
+    .sort((a,b)=>(bau(b)-bau(a)) || a.name.localeCompare(b.name,"pt-BR"));
   if(!opcoes.length) return ui.notifications.warn("Nenhum personagem ou ajudante no mundo.");
   const id=await foundry.applications.api.DialogV2.wait({
     window:{title:"Entregar · "+msg.getFlag(mod,"lote").itens[i].nome},
