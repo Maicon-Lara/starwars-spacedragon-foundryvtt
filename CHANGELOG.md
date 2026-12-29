@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.60.7 — Conferido no OD2 2.6.1
+
+- O manifesto passa a declarar o Old Dragon 2 **2.6.1** como versão verificada, depois das sessões de teste da mesa nessa versão.
+
 ## 1.60.6 — Estilos sem cache velho
 
 - Os estilos também ficavam 4 horas no cache do navegador. O manifesto do zip agora aponta para cópias com a versão no nome (`styles/<nome>-<versão>.css`), na mesma pasta, então as fontes seguem carregando. Mudança visual passa a valer no F5 normal.
