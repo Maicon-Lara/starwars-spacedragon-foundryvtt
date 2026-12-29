@@ -236,7 +236,7 @@ confere(numeros.size === journals.length,
   }
   for (const [, sel, corpo] of regras.slice(0, 2)) {
     confere(/^html body\.sd-tema-pdf(\.theme-dark)? /.test(sel.trim()), `tema-pdf-sw.css: seletor sem a opção: ${sel.trim()}`);
-    confere(sel.includes(".olddragon2e.sheet:is(.character, .retainer, .monster)"), "tema-pdf-sw.css: a paleta vale nas fichas de ator, como o tema");
+    confere(sel.includes(".olddragon2e.sheet:is(.character, .retainer, .monster, .item)"), "tema-pdf-sw.css: a paleta vale nas fichas de ator, como o tema");
     const props = corpo.split(";").map((d) => d.trim()).filter(Boolean).map((d) => d.split(":")[0].trim());
     const fora = props.filter((p) => !p.startsWith("--sdp-"));
     confere(fora.length === 0, `tema-pdf-sw.css: propriedade que não é variável do tema: ${fora.join(", ")}`);

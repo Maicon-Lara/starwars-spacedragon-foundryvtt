@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.63.0 — Paleta também nas fichas de item (tema em teste)
+
+- Acompanha o Space Dragon 1.59: a paleta Star Wars do tema "ficha impressa"
+  vale também nas fichas de item (arma, armadura, raça, classe, poder…).
+
 ## 1.62.0 — Paleta escura e todas as fichas (tema em teste)
 
 - `tema-pdf-sw.css` ganha a paleta escura (a de tela do livro: o espaço, texto

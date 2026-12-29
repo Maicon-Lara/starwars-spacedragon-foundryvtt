@@ -19,7 +19,7 @@
  * aparece para quem liga a opção; antes de valer para todos, perguntar à mesa.
  */
 
-html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) {
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .item) {
   --sdp-tinta: #0b0e14;
   --sdp-barra: #0b0e14;
   --sdp-barra-tinta: #ffd93b;
@@ -38,7 +38,7 @@ html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) {
 /* O escuro, quando o Foundry do jogador está no escuro (ver tema-pdf.css do
  * Space Dragon): é a paleta de TELA do livro, o espaço com o texto claro e o
  * crawl. Mais específico que o escuro do Space Dragon pelo mesmo `html`. */
-html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .monster) {
+html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .monster, .item) {
   --sdp-tinta: #d9d6cc;
   --sdp-barra: #2a2e38;
   --sdp-barra-tinta: #ffd93b;
@@ -56,12 +56,12 @@ html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .m
 /* O painel do astromecânico (astro.js) tem fundo creme próprio, e no escuro do
  * tema ficava uma caixa clara no meio da ficha. Com o tema, ele segue a
  * paleta; sem a opção, fica como sempre foi. */
-html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) .sw-droid-body {
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .item) .sw-droid-body {
   background: var(--sdp-campo);
   color: var(--sdp-tinta);
   border-color: var(--sdp-azul);
 }
-html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) .sw-droid-title {
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .item) .sw-droid-title {
   color: var(--sdp-tinta);
   font-family: var(--sdp-fonte);
 }
