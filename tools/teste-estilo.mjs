@@ -226,10 +226,17 @@ confere(numeros.size === journals.length,
 {
   const pal = ler(MOD, "styles", "tema-pdf-sw.css").replace(/\/\*[\s\S]*?\*\//g, "");
   const regras = [...pal.matchAll(/([^{}]+)\{([^}]*)\}/g)];
-  confere(regras.length === 1, `tema-pdf-sw.css: esperava 1 regra, achou ${regras.length}`);
-  for (const [, sel, corpo] of regras) {
+  // As duas primeiras são as paletas, clara e escura (1.62, o escuro segue o
+  // theme-dark do Foundry). As outras só podem pintar com a paleta: nenhuma
+  // cor fixa, para seguirem o claro e o escuro sozinhas.
+  confere(/^html body\.sd-tema-pdf\.theme-dark /.test(regras[1]?.[1].trim() ?? ""), "tema-pdf-sw.css: a segunda paleta tem de ser a escura");
+  for (const [, sel, corpo] of regras.slice(2)) {
     confere(/^html body\.sd-tema-pdf /.test(sel.trim()), `tema-pdf-sw.css: seletor sem a opção: ${sel.trim()}`);
-    confere(/:not\(\.spacedragon-nave-pc\)/.test(sel), "tema-pdf-sw.css: a paleta não pode alcançar a nave");
+    confere(!/#[0-9a-f]{3,8}\b|rgba?\(/i.test(corpo), `tema-pdf-sw.css: cor fixa fora da paleta em ${sel.trim()}`);
+  }
+  for (const [, sel, corpo] of regras.slice(0, 2)) {
+    confere(/^html body\.sd-tema-pdf(\.theme-dark)? /.test(sel.trim()), `tema-pdf-sw.css: seletor sem a opção: ${sel.trim()}`);
+    confere(sel.includes(".olddragon2e.sheet:is(.character, .retainer, .monster)"), "tema-pdf-sw.css: a paleta vale nas fichas de ator, como o tema");
     const props = corpo.split(";").map((d) => d.trim()).filter(Boolean).map((d) => d.split(":")[0].trim());
     const fora = props.filter((p) => !p.startsWith("--sdp-"));
     confere(fora.length === 0, `tema-pdf-sw.css: propriedade que não é variável do tema: ${fora.join(", ")}`);

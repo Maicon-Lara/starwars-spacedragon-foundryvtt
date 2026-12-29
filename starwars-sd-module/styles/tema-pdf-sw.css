@@ -19,8 +19,9 @@
  * aparece para quem liga a opção; antes de valer para todos, perguntar à mesa.
  */
 
-html body.sd-tema-pdf .olddragon2e.sheet.character.spacedragon-ficha:not(.spacedragon-nave-pc) {
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) {
   --sdp-tinta: #0b0e14;
+  --sdp-barra: #0b0e14;
   --sdp-barra-tinta: #ffd93b;
   --sdp-azul: #8a6d00;
   --sdp-cabeca-a: #0b0e14;
@@ -32,4 +33,35 @@ html body.sd-tema-pdf .olddragon2e.sheet.character.spacedragon-ficha:not(.spaced
   --sdp-fundo: #f2f1ec;
   --sdp-campo: #ffffff;
   --sdp-fonte: "Saira Condensed", "SD Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+/* O escuro, quando o Foundry do jogador está no escuro (ver tema-pdf.css do
+ * Space Dragon): é a paleta de TELA do livro, o espaço com o texto claro e o
+ * crawl. Mais específico que o escuro do Space Dragon pelo mesmo `html`. */
+html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .monster) {
+  --sdp-tinta: #d9d6cc;
+  --sdp-barra: #2a2e38;
+  --sdp-barra-tinta: #ffd93b;
+  --sdp-azul: #ffd93b;
+  --sdp-cabeca-a: #151a24;
+  --sdp-cabeca-b: #1f2430;
+  --sdp-cabeca-c: #2a2e38;
+  --sdp-cabeca-tinta: #ffd93b;
+  --sdp-rotulo: #a8b2c1;
+  --sdp-papel: #0b0e14;
+  --sdp-fundo: #07090d;
+  --sdp-campo: #151a24;
+}
+
+/* O painel do astromecânico (astro.js) tem fundo creme próprio, e no escuro do
+ * tema ficava uma caixa clara no meio da ficha. Com o tema, ele segue a
+ * paleta; sem a opção, fica como sempre foi. */
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) .sw-droid-body {
+  background: var(--sdp-campo);
+  color: var(--sdp-tinta);
+  border-color: var(--sdp-azul);
+}
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster) .sw-droid-title {
+  color: var(--sdp-tinta);
+  font-family: var(--sdp-fonte);
 }

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.62.0 — Paleta escura e todas as fichas (tema em teste)
+
+- `tema-pdf-sw.css` ganha a paleta escura (a de tela do livro: o espaço, texto
+  claro e o crawl), que vale quando o esquema de cores das aplicações do
+  Foundry está escuro.
+- Acompanha o Space Dragon 1.58: o tema passa a valer em personagem, nave,
+  ameaça, ajudante e astromecânico. O painel do astromecânico segue a paleta
+  quando o tema está ligado.
+
 ## 1.61.0 — Paleta Star Wars da ficha impressa (em teste)
 
 - Nova folha `styles/tema-pdf-sw.css`: quando a opção do Space Dragon 1.57
