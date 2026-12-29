@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.64.0 — Paleta no chat, no livro e nos compêndios (tema em teste)
+
+- Acompanha o Space Dragon 1.60: com o tema ligado, a paleta Star Wars vale
+  também no chat (os cartões do Star Wars, do Space Dragon e o ataque do QDV
+  num desenho só), no livro de regras (`.starwars-sd-doc`; os diários do
+  Mestre não mudam) e nas janelas dos compêndios dos dois módulos.
+- `tema-pdf-sw.css` só ganha seletores nos dois blocos de paleta; nenhuma
+  regra nova. O `livro.css` continua como a mesa pediu na 1.47.0.
+
 ## 1.63.0 — Paleta também nas fichas de item (tema em teste)
 
 - Acompanha o Space Dragon 1.59: a paleta Star Wars do tema "ficha impressa"

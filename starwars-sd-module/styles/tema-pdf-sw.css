@@ -19,7 +19,10 @@
  * aparece para quem liga a opção; antes de valer para todos, perguntar à mesa.
  */
 
-html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .item) {
+html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .item),
+html body.sd-tema-pdf .chat-message,
+html body.sd-tema-pdf .journal-entry:has(.spacedragon-doc, .starwars-sd-doc),
+html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-starwars-sd_"]) {
   --sdp-tinta: #0b0e14;
   --sdp-barra: #0b0e14;
   --sdp-barra-tinta: #ffd93b;
@@ -38,7 +41,10 @@ html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .it
 /* O escuro, quando o Foundry do jogador está no escuro (ver tema-pdf.css do
  * Space Dragon): é a paleta de TELA do livro, o espaço com o texto claro e o
  * crawl. Mais específico que o escuro do Space Dragon pelo mesmo `html`. */
-html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .monster, .item) {
+html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .monster, .item),
+html body.sd-tema-pdf.theme-dark .chat-message,
+html body.sd-tema-pdf.theme-dark .journal-entry:has(.spacedragon-doc, .starwars-sd-doc),
+html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-starwars-sd_"]).theme-dark {
   --sdp-tinta: #d9d6cc;
   --sdp-barra: #2a2e38;
   --sdp-barra-tinta: #ffd93b;
