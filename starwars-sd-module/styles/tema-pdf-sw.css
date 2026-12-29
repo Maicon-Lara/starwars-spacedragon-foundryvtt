@@ -1,0 +1,35 @@
+/* A paleta Star Wars do tema "ficha impressa" do Space Dragon (em teste).
+ *
+ * O tema é do Space Dragon (spacedragon-module/styles/tema-pdf.css, desde a
+ * 1.57): papel branco, caixas de borda preta, barras pretas nos títulos. Ele
+ * só vale com a opção "Ficha no estilo da impressa (em teste)" ligada no
+ * navegador, que põe `sd-tema-pdf` no <body>. Aqui só se troca a PALETA,
+ * redefinindo as variáveis --sdp-*: nenhuma regra é repetida.
+ *
+ * O `html` à frente deixa este seletor mais específico que o do Space Dragon,
+ * para ganhar seja qual for a ordem em que o Foundry carregar as duas folhas.
+ *
+ * As cores são as do livro: o espaço (#0b0e14) e o painel de impressão
+ * (#2a2e38) na faixa do cabeçalho, o amarelo do crawl (#ffd93b) nos rótulos
+ * sobre ela, e no papel o mesmo amarelo escurecido que o livro usa na
+ * impressão (#8a6d00), porque o amarelo puro sobre branco não se lê.
+ * A fonte é a Saira Condensed, que já vem neste módulo (fontes.css).
+ *
+ * Lembrete: na 1.47.0 a mesa pediu tirar as cores do módulo. Este tema só
+ * aparece para quem liga a opção; antes de valer para todos, perguntar à mesa.
+ */
+
+html body.sd-tema-pdf .olddragon2e.sheet.character.spacedragon-ficha:not(.spacedragon-nave-pc) {
+  --sdp-tinta: #0b0e14;
+  --sdp-barra-tinta: #ffd93b;
+  --sdp-azul: #8a6d00;
+  --sdp-cabeca-a: #0b0e14;
+  --sdp-cabeca-b: #151a24;
+  --sdp-cabeca-c: #2a2e38;
+  --sdp-cabeca-tinta: #ffd93b;
+  --sdp-rotulo: #3a4252;
+  --sdp-papel: #ffffff;
+  --sdp-fundo: #f2f1ec;
+  --sdp-campo: #ffffff;
+  --sdp-fonte: "Saira Condensed", "SD Barlow Condensed", "Arial Narrow", sans-serif;
+}

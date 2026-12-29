@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.61.0 — Paleta Star Wars da ficha impressa (em teste)
+
+- Nova folha `styles/tema-pdf-sw.css`: quando a opção do Space Dragon 1.57
+  "Ficha no estilo da impressa (em teste)" está ligada no navegador, a ficha de
+  personagem usa as cores do livro (faixa do espaço, rótulos em amarelo crawl,
+  amarelo escurecido no papel) e a fonte Saira Condensed. Só troca as
+  variáveis `--sdp-*` do tema; com a opção desligada nada muda.
+- Lembrete: na 1.47.0 a mesa pediu tirar as cores. O tema só aparece para quem
+  liga a opção; antes de valer para todos, perguntar à mesa.
+
 ## 1.60.9 — Ícone de arma de fogo
 
 - Blasters, pistolas, rifles e as armas do Arsenal Galáctico trazem o ícone de arma de fogo do Space Dragon no lugar do arco do sistema; granadas e detonadores, o ícone de arremesso. Arco e funda ficam com o arco. Os resultados das tabelas do Arsenal mostram o ícone da arma sorteada.

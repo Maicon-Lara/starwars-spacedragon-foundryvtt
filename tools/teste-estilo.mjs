@@ -79,11 +79,13 @@ for (const fam of ["Orbitron", "Saira Condensed", "Source Serif 4"]) {
 // ── O module.json declara as três folhas, na ordem ────────────────────────
 //
 // A ordem importa: fontes.css antes de livro.css (que usa as famílias) e
-// livro.css antes de starwars-sd.css (que lê as variáveis --sw-*).
+// livro.css antes de starwars-sd.css (que lê as variáveis --sw-*), e por
+// último tema-pdf-sw.css (1.61), a paleta do tema "ficha impressa" do Space
+// Dragon: usa a Saira Condensed de fontes.css.
 const mj = JSON.parse(ler(MOD, "module.json"));
 confere(
   JSON.stringify(mj.styles) ===
-    JSON.stringify(["styles/fontes.css", "styles/livro.css", "styles/starwars-sd.css"]),
+    JSON.stringify(["styles/fontes.css", "styles/livro.css", "styles/starwars-sd.css", "styles/tema-pdf-sw.css"]),
   `styles fora de ordem: ${JSON.stringify(mj.styles)}`
 );
 
@@ -216,6 +218,24 @@ confere(numeros.size === journals.length,
   }
 }
 
+// ── A paleta do tema "ficha impressa" (1.61) ─────────────────────────────
+//
+// Só pode redefinir as variáveis --sdp-* do tema do Space Dragon, sob a classe
+// que a opção põe no <body>: uma regra solta repintaria a ficha de todo mundo,
+// e a mesa pediu na 1.47 para não haver cor sem ela escolher.
+{
+  const pal = ler(MOD, "styles", "tema-pdf-sw.css").replace(/\/\*[\s\S]*?\*\//g, "");
+  const regras = [...pal.matchAll(/([^{}]+)\{([^}]*)\}/g)];
+  confere(regras.length === 1, `tema-pdf-sw.css: esperava 1 regra, achou ${regras.length}`);
+  for (const [, sel, corpo] of regras) {
+    confere(/^html body\.sd-tema-pdf /.test(sel.trim()), `tema-pdf-sw.css: seletor sem a opção: ${sel.trim()}`);
+    confere(/:not\(\.spacedragon-nave-pc\)/.test(sel), "tema-pdf-sw.css: a paleta não pode alcançar a nave");
+    const props = corpo.split(";").map((d) => d.trim()).filter(Boolean).map((d) => d.split(":")[0].trim());
+    const fora = props.filter((p) => !p.startsWith("--sdp-"));
+    confere(fora.length === 0, `tema-pdf-sw.css: propriedade que não é variável do tema: ${fora.join(", ")}`);
+  }
+}
+
 if (problemas.length) {
   for (const p of problemas) console.error(`  ✘ ${p}`);
   process.exit(1);
@@ -224,3 +244,4 @@ console.log(
   "  ✔ estilo: selos e tarjas (e o que não é marcador), as fontes citadas existem, " +
     "a ordem das folhas, --sw-* sem variável órfã, e todo capítulo com cor, faixa e epígrafe"
 );
+
