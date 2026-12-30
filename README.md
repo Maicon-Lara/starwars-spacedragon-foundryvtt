@@ -30,11 +30,10 @@ Foundry faz o papel do livro básico.
 Galáctico, as munições e o compêndio de Efeitos usam a automação de ataque e de
 efeitos dele.
 
-> **A ficha é a do Old Dragon 2**, e ela calcula o modificador de atributo pela
-> tabela *dela* (faixa neutra 9–12 e teto 20, contra 10–11 e 29 do Space
-> Dragon). Quem calcula é o sistema, e um módulo não consegue mudar isso:
-> **ignore o modificador que a ficha exibe** e use as tabelas T1-1 a T1-6, no
-> compêndio de Regras do Space Dragon.
+> **A ficha é a do Old Dragon 2, com a escala do Space Dragon.** A opção
+> *Modificadores de atributo do Space Dragon*, ligada por padrão, faz a ficha
+> calcular modificador, ataque, CP, PV e JP pela escala do livro (faixa neutra
+> 10–11, teto 29). Desligada, volta à tabela do Old Dragon 2 (9–12, teto 20).
 
 ## O que vem no módulo
 
