@@ -1,139 +1,163 @@
 # Star Wars — Suplemento para Space Dragon (Foundry VTT)
 
-Módulo de conteúdo para o **Foundry VTT v13**, sistema **Old Dragon 2e**, que traz
-o suplemento de cenário *Star Wars para Space Dragon* como compêndios.
+Módulo para o **Foundry VTT v13**, sistema **Old Dragon 2e**, que traz o
+suplemento de cenário *Star Wars para Space Dragon*: espécies, classes, Força,
+equipamentos, droides, bestiário e as tabelas do Mestre, prontos para jogar.
 
-É o **Space Dragon com outro céu**: as quatro classes (Veterano, Operativo,
+É o **Space Dragon com outro céu**. As quatro classes (Veterano, Operativo,
 Técnico, Sensível à Força) são os chassis do Space Dragon (Cosmonauta, Gatuno,
-Cientista, Mentálico), do nível 1 ao 20, vestidos de Star Wars. O módulo **não
-repete as regras**. Ele depende do módulo
+Cientista, Mentálico), do 1º ao 20º nível, vestidos de Star Wars. O módulo
+**não repete as regras**: elas vêm do módulo
 [Space Dragon](https://github.com/Maicon-Lara/space-dragon-foundryvtt), que no
-Foundry faz o papel do livro básico: escala de atributos, testes de
-porcentagem, Danos Mortais, alcance mental e a ficha.
+Foundry faz o papel do livro básico.
 
-## A pilha
+![Ficha de personagem com a paleta Star Wars](docs/img/ficha-personagem-escuro.png)
 
-Três camadas, e **nenhuma delas é um sistema próprio**:
+## Instalação
 
-```
-sistema  olddragon2e          oficial, da Old Dragon Editora
-   └── módulo  spacedragon     as regras do livro básico
-          └── módulo  starwars-sd   este: o cenário
-```
+1. Instale o sistema **Old Dragon 2e** (2.0 ou mais novo; conferido no 2.6.1).
+2. Instale o módulo **Space Dragon** (1.54.0 ou mais novo; o tema completo pede
+   a **1.69.0**).
+3. Em *Instalar Módulo*, cole o manifesto:
+
+   ```
+   https://github.com/Maicon-Lara/starwars-spacedragon-foundryvtt/releases/latest/download/module.json
+   ```
+
+4. No mundo, ative **Space Dragon** e **Star Wars SD**.
+
+**Recomendado:** o módulo *Old Dragon 2 — Qualidade de Vida* (QdV). O Arsenal
+Galáctico, as munições e o compêndio de Efeitos usam a automação de ataque e de
+efeitos dele.
 
 > **A ficha é a do Old Dragon 2**, e ela calcula o modificador de atributo pela
-> tabela *dela* — faixa neutra 9–12 e teto 20, contra 10–11 e 29 do Space
-> Dragon. Não há como consertar isso de dentro de um módulo, porque quem calcula
-> é o sistema: **ignore o modificador que a ficha exibe** e use as tabelas T1-1 a
-> T1-6, no compêndio de Regras do módulo Space Dragon.
+> tabela *dela* (faixa neutra 9–12 e teto 20, contra 10–11 e 29 do Space
+> Dragon). Quem calcula é o sistema, e um módulo não consegue mudar isso:
+> **ignore o modificador que a ficha exibe** e use as tabelas T1-1 a T1-6, no
+> compêndio de Regras do Space Dragon.
 
-### Os outros repositórios, e por que não são este
+## O que vem no módulo
 
-- **`sw-spacedragon-nativo`** — fazia a mesma adaptação sobre o **Custom System
-  Builder**, com ficha sob medida (CP, JP única, Alcance da Força em %, Ordem de
-  Ação). **Arquivado em 25/09/2026:** cobria um terço do conteúdo. A ficha dele
-  era melhor; o acervo daqui é maior, e foi a troca escolhida.
-- **`sw-spacedragon-foundryvtt`** (Star Dragon) — Star Wars convertido para Old
-  Dragon 2 *de verdade*, com CA, três JPs, Carisma, nível 1–15 e Foco Diário.
-  Outro jogo, e pode ficar ligado no mesmo mundo que este.
+### Compêndios
 
-## De onde vem o conteúdo
+| Compêndio | O que traz |
+|---|---|
+| **Espécies** | as espécies do cenário, com as habilidades funcionando na ficha, e seis chassis de droide jogável |
+| **Classes** | as quatro classes e as especializações, do 1º ao 20º nível, conferidas contra as tabelas do livro |
+| **Equipamentos** | blasters, sabres e cristais, armaduras, aparatos, o **Arsenal Galáctico vol. I** (49 armas), as munições e os dez módulos da oficina de droides |
+| **Poderes da Força** | os poderes por Grandeza, com o botão **Usar** |
+| **Bestiário** | as criaturas e os PNJs do cenário |
+| **Referência do Mestre** | criação de personagem, a Força e as Ordens, naves e combate espacial no cenário, a Seção do Mestre |
+| **Tabelas** | as tabelas roláveis do Mestre, do Arsenal e dos droides |
+| **Efeitos (QdV)** | 58 modelos de efeito para o QdV |
 
-Do cofre, em `Documents\Ekhoria\20 Space Dragon\Space Dragon Suplemento\`.
-Cada nota vira um arquivo em `tools/data/`:
+### Na mesa
 
-| Nota do cofre | Arquivo | Compêndio |
-|---|---|---|
-| SW-SUP-Usando-o-Basico | `criacao-journal.mjs` | Referência do Mestre |
-| SW-SUP-Especies | `especies.mjs` | Espécies |
-| SW-SUP-Classes, SW-SUP-Forca | `classes.mjs`, `variantes.mjs` | Classes |
-| SW-SUP-Sabre-e-Cristais, SW-SUP-Senda-Mandaloriana | `avulsas.mjs` | Classes / Espécies |
-| SW-SUP-Equipamentos, SW-SUP-Sabre-e-Cristais | `equipamentos.mjs`, `equipamentos-journal.mjs` | Equipamentos |
-| SW-SUP-Aparatos-e-Feitos | `equipamentos.mjs`, `feitos-journal.mjs` | Equipamentos |
-| SW-SUP-Poderes-da-Forca | `poderes.mjs` | Poderes da Força |
-| SW-SUP-Forca, SW-SUP-Ordens-e-Ranks | `poderes.mjs` (journal) | Referência do Mestre |
-| SW-SUP-Naves, SW-SUP-Combate-Tatico-de-Naves | `naves.mjs` e a ficha de Nave (`module/nave-*.js`) | Referência do Mestre |
-| SW-SUP-Bestiario | `bestiario-journal.mjs` (links para o Bestiário do Space Dragon) | Referência do Mestre |
-| SW-SUP-Secao-do-Mestre | `mestre-journal.mjs`, `tabelas.mjs` | Referência do Mestre / Tabelas |
+- **Pontos de Força.** Painel na ficha de personagem, de ameaça e de ajudante.
+  O gasto pergunta "Em quê?" antes de rolar (ataque, JP, teste, talento,
+  Recuperação da Força, escapar da morte), com um ponto por rodada em combate.
+  PNJ comum tem 1 ponto, e o Mestre marca quem é protagonista.
+- **Espécies que reagem.** Regeneração do Trandoshano, Fúria do Wookiee, Sangue
+  Frio do Rodiano, o droide contra armas de íon e as JP por situação aparecem
+  como botões e caixas na ficha, não como texto para lembrar.
+- **Botão Usar.** Poderes da Força e aparatos rolam o que pedem, e cada alvo
+  resolve a JP e aplica o resultado pelo cartão do chat.
+- **Droides astromecânicos.** O Mestre gera um ajudante pronto na lista de
+  Atores. A ficha reúne programas, módulos e memória, e a oficina instala e
+  retira peças contando os espaços do chassi.
+- **Saque e relíquias tecnológicas.** Na ficha de ameaça, **Gerar** sorteia
+  saque comum, relíquia ou os dois, em segredo para o Mestre. O botão
+  **Entregar** manda os itens para o Baú da Tripulação do Space Dragon.
+- **Arsenal Galáctico.** As 49 armas com 80 perfis de munição. Os perfis da
+  mesma arma dividem o saldo, e o QdV pergunta o modo no disparo.
+- **Tema "ficha impressa" com a paleta Star Wars.** Com a opção *Ficha no
+  estilo da impressa* do Space Dragon ligada pelo Mestre, fichas, chat, livro de
+  regras, compêndios e janelas ganham as cores do livro (a faixa do espaço e o
+  amarelo do crawl), no claro e no escuro. Desligada, tudo fica com o visual do
+  sistema.
 
-O cofre é **só leitura**: o módulo copia dele, nunca escreve nele.
+As naves (tipos, câmaras, combustível, combate espacial e Ordem de Ação) são
+do **livro básico** e estão no módulo Space Dragon desde a 1.48.0. O journal
+*Naves & Combate Espacial* daqui explica a regra com os exemplos do cenário.
 
-O texto longo — as tabelas de progressão, as seções de regra, as espécies e a
-lista de poderes — entra por `node tools/importar-cofre.mjs`, que grava
-`tools/data/progressoes.mjs` e `tools/data/textos-do-cofre.mjs`. Esses dois
-são **gerados e versionados**: o build não lê o cofre, então um clone sem ele
-continua compilando. Rode o importador quando o cofre mudar.
+## Como fica na mesa
 
-Os Poderes da Força trazem os números do Poder Mental nativo, lidos do
-`packs-src` do módulo Space Dragon (`../space-dragon-foundryvtt`) pelo mesmo
-importador.
+Com o tema ligado. O esquema de cores (claro ou escuro) segue a configuração
+do Foundry de cada jogador.
 
-## As duas regras de combate de nave
+| Ficha no claro | Astromecânico no escuro |
+|---|---|
+| ![Ficha de personagem no claro](docs/img/ficha-personagem-claro.png) | ![Ficha de astromecânico](docs/img/ficha-astromecanico-escuro.png) |
 
-A ficha de Nave atende **duas** regras, e a mesa escolhe qual vale em
-*Configurações do Módulo → Regras de combate de naves*. É opção de **mundo**,
-não de nave: combate é coletivo, e com metade das naves cancelando dados em d6
-e a outra metade fazendo JP a cena não fecha.
+| Ameaça do bestiário | Compêndio de Equipamentos |
+|---|---|
+| ![Ficha de ameaça com saque e relíquias](docs/img/ficha-ameaca-claro.png) | ![Janela do compêndio](docs/img/compendio.png) |
 
-| | **Tático** (padrão) | **Livro** |
-|---|---|---|
-| Fonte | o Combate Tático do Suplemento, desenhado sobre o **X-Wing Miniatures Game** da FFG | *Space Dragon*, **§10.6** |
-| Movimento | dial de manobras no hex, giros de 60°, planejado em segredo | sem grid nem dial |
-| Iniciativa | `1d20 + Destreza` do piloto | a **ação** é o valor (T10-6), e o menor age primeiro |
-| Disparo | `1d20 + BA de casco`, com faixa de alcance | `1d20 + BA da nave + BA à distância do artilheiro` |
-| Defesa | CP, e dados de Esquiva cancelam dados de dano inteiros | CP; só nave **pequena** troca por **JP**, na manobra evasiva (1× a cada 5 rodadas) |
-| Estado de rodada | Sobrecarga (o *stress*) e Trava dos Sensores | a manobra evasiva ativa |
-| 20 natural | soma um dado e rola avaria; a Brecha dobra | T10-6: dano ×2 nos 1–4, ataque extra no 5, pane no 6 |
-| 1 natural | — | T10-6 de **falhas críticas**, inclusive o fogo amigo |
+No chat, o ataque e o dano do QdV aparecem num cartão enxuto, com o total em
+destaque e o acerto em verde, e o Ponto de Força ganha o cartão do módulo:
 
-No modo Livro a ficha esconde o dial, o planejar/revelar e a Sobrecarga, e os
-dois botões mudam de nome: *iniciativa* vira **ordem de ação** e *esquivar* vira
-**manobra evasiva**.
+![Cartões de ataque, dano e Ponto de Força no chat, no claro e no escuro](docs/img/chat.png)
 
-## Estrutura
+## O que mudou
 
-A mesma do Star Dragon, para quem mexe num achar as coisas no outro:
+O histórico completo, versão a versão, está no [CHANGELOG](CHANGELOG.md).
+Resumo das versões recentes:
+
+| Versões | Mudança |
+|---|---|
+| **1.61 a 1.65** | Paleta Star Wars do tema "ficha impressa": fichas de personagem, nave, ameaça, ajudante, astromecânico e itens, depois o chat, o livro de regras, os compêndios e as janelas do módulo. Tem modo escuro e vale para a mesa toda quando o Mestre liga a opção no Space Dragon. |
+| **1.60** | Painel do Mestre com atalhos para gerar astromecânico e saque. Armas nativas dos droides (descarga e serra circular), 80 perfis de munição e 15 cargas. Ícone de arma de fogo nos blasters. Saque entregue ao Baú da Tripulação. Atualização sem código velho no cache do navegador. |
+| **1.54 a 1.59** | Droides astromecânicos: gerador, ficha, oficina com dez módulos e seis chassis jogáveis. Arsenal Galáctico vol. I. Saque e relíquias tecnológicas. Compêndio de Efeitos para o QdV. |
+| **1.50 a 1.53** | Botão Usar nos poderes e aparatos. Mecânicas das espécies na ficha. Pontos de Força conferidos contra a regra, também nas fichas de ameaça e de ajudante. |
+| **1.48 a 1.49** | Naves passam para o Space Dragon, e as que já existiam no mundo migram sozinhas. Tabelas das especializações conferidas contra o livro. |
+
+## Conteúdo e créditos
+
+O texto vem das notas do autor sobre o suplemento. O build não lê essas notas:
+o conteúdo entra gerado e versionado em `tools/data/`, e um clone deste
+repositório compila sem elas.
+
+Repositórios irmãos:
+
+- **`sw-spacedragon-nativo`**: a mesma adaptação sobre o Custom System Builder,
+  arquivada em 25/09/2026. Cobria um terço do conteúdo.
+- **`sw-spacedragon-foundryvtt`** (Star Dragon): Star Wars convertido para Old
+  Dragon 2 de verdade (CA, três JPs, nível 1–15). É outro jogo e pode ficar
+  ligado no mesmo mundo que este.
+
+## Para quem mexe no código
 
 ```
-starwars-sd-module/       o que vai para o Foundry
+starwars-sd-module/          o que vai para o Foundry
   module.json
-  module/starwars-sd.js   só o que é do cenário (game.starwarsSD)
-  module/nave-*.js        a ficha de Nave: modelo, ficha e movimento no hex
-  styles/starwars-sd.css  só os journals; a ficha é a do Space Dragon
-  lang/                   só chaves "starwars-sd.*", nada global
-  assets/banners/         capas dos compêndios (geradas)
-  templates/nave.hbs      o template da ficha de Nave
-  packs/                  LevelDB (gerado)
-packs-src/                fonte JSON dos compêndios (gerada, versionada)
+  module/starwars-sd.js      entrada: só o que é do cenário
+  module/pontos-de-forca.js  o painel de Pontos de Força
+  module/racas.js            as mecânicas das espécies
+  module/automacao.js        o botão Usar dos poderes e aparatos
+  module/astro*.js           gerador e ficha de astromecânico
+  module/arsenal-*.js        Arsenal Galáctico e munições
+  module/saque*.js           saque; reliquias-sw.js, as relíquias
+  styles/                    fontes, livro, starwars-sd e tema-pdf-sw (a paleta)
+  lang/                      só chaves "starwars-sd.*"
+  packs/                     LevelDB (gerado)
+packs-src/                   fonte JSON dos compêndios (gerada, versionada)
+docs/img/                    os prints deste README (fora do pacote)
 tools/
-  build.mjs               tools/data → packs-src → packs
-  lib.mjs, lib-actors.mjs construtores de documento
-  validar.mjs             pega o que compila mas quebra na mesa
-  teste-nave.mjs          a regra da Nave, com um Foundry simulado
-  make-zip.py             starwars-sd.zip
-  make-banners.mjs        capas
-  importar-cofre.mjs      cofre (e poderes do Space Dragon) → tools/data/
-  extract.mjs             packs → _verify/, para conferir
-  data/                   um arquivo por nota do cofre
+  build.mjs                  tools/data → packs-src → packs
+  validar.mjs, teste-*.mjs   o que compila mas quebraria na mesa
+  make-zip.py                starwars-sd.zip e dist/module.json
+  data/                      o conteúdo, um arquivo por tema
 ```
 
-## Comandos
-
 ```
-npm install          # uma vez: instala o foundryvtt-cli (^3.0.3)
-node tools/importar-cofre.mjs   # relê o cofre; exige ../space-dragon-foundryvtt clonado ao lado
+npm install          # uma vez: instala o foundryvtt-cli
 npm run build        # gera os compêndios
-npm run validar      # build + validação + teste da Nave
-npm run banners      # regera as capas
-npm run empacotar    # gera starwars-sd.zip
+npm run validar      # build + todos os testes
+npm run empacotar    # gera starwars-sd.zip e dist/module.json
 ```
 
-## Distribuição
-
-Por GitHub Releases, como o módulo Space Dragon. Cada versão sobe o
-`module.json` e o `starwars-sd.zip` como anexos, e o manifesto aponta para
-`releases/latest/download/`. O jsDelivr foi descartado porque servia versão
-velha.
+Distribuição por GitHub Releases: cada versão sobe `starwars-sd.zip` e
+`dist/module.json`, e o manifesto aponta para `releases/latest/download/`.
 
 ---
 
