@@ -98,7 +98,7 @@ async function destinatario(msg,i){
   const opcoes=game.actors.filter(a=>["character","retainer"].includes(a.type) && a.isOwner)
     .sort((a,b)=>(bau(b)-bau(a)) || a.name.localeCompare(b.name,"pt-BR"));
   if(!opcoes.length) return ui.notifications.warn("Nenhum personagem ou ajudante no mundo.");
-  const id=await foundry.applications.api.DialogV2.wait({
+  const id=await foundry.applications.api.DialogV2.wait({ classes: ["sd-dialogo"],
     window:{title:"Entregar · "+msg.getFlag(mod,"lote").itens[i].nome},
     content:'<label>Ficha de destino<select name="destino">'+opcoes.map(a=>'<option value="'+a.id+'">'+esc(a.name)+" · "+a.id.slice(-4)+"</option>").join("")+"</select></label>",
     buttons:[{action:"ok",label:"Entregar",callback:(_,b)=>b.form.elements.destino.value},{action:"cancelar",label:"Cancelar"}],

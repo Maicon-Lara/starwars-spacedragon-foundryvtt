@@ -22,7 +22,8 @@
 html body.sd-tema-pdf .olddragon2e.sheet:is(.character, .retainer, .monster, .item),
 html body.sd-tema-pdf .chat-message,
 html body.sd-tema-pdf .journal-entry:has(.spacedragon-doc, .starwars-sd-doc),
-html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-starwars-sd_"]) {
+html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-starwars-sd_"]),
+html body.sd-tema-pdf .application.sd-dialogo {
   --sdp-tinta: #0b0e14;
   --sdp-barra: #0b0e14;
   --sdp-barra-tinta: #ffd93b;
@@ -44,7 +45,9 @@ html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-star
 html body.sd-tema-pdf.theme-dark .olddragon2e.sheet:is(.character, .retainer, .monster, .item),
 html body.sd-tema-pdf.theme-dark .chat-message,
 html body.sd-tema-pdf.theme-dark .journal-entry:has(.spacedragon-doc, .starwars-sd-doc),
-html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-starwars-sd_"]).theme-dark {
+html body.sd-tema-pdf :is([id^="compendium-spacedragon_"], [id^="compendium-starwars-sd_"]).theme-dark,
+html body.sd-tema-pdf.theme-dark .application.sd-dialogo,
+html body.sd-tema-pdf .application.sd-dialogo.theme-dark {
   --sdp-tinta: #d9d6cc;
   --sdp-barra: #2a2e38;
   --sdp-barra-tinta: #ffd93b;

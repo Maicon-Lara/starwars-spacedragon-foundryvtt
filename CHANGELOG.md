@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.65.0 — Janelas do módulo no tema (tema em teste)
+
+- Acompanha o Space Dragon 1.68: os diálogos do Star Wars SD (Pontos de
+  Força, saque, relíquias, opções antigas) levam a classe `sd-dialogo` e, com
+  o tema ligado, seguem a paleta Star Wars. Os diálogos do sistema e de outros
+  módulos não mudam.
+- `tema-pdf-sw.css` só ganha o seletor das janelas nos dois blocos de paleta.
+
 ## 1.64.0 — Paleta no chat, no livro e nos compêndios (tema em teste)
 
 - Acompanha o Space Dragon 1.60: com o tema ligado, a paleta Star Wars vale

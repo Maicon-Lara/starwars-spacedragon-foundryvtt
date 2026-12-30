@@ -41,7 +41,7 @@ import { sdUrl } from "./sd-url.js";
 async function escolherModo(){
   const D=globalThis.foundry?.applications?.api?.DialogV2;
   if(!D) return "comum";
-  return D.wait({
+  return D.wait({ classes: ["sd-dialogo"],
     window:{title:"Gerar saque"},
     content:"<p>Por letra marcada, sorteie um equipamento, uma relíquia da T11-3 ou ambos. Só os Mestres recebem o resultado.</p>",
     buttons:[{action:"comum",label:"Saque comum"},{action:"reliquia",label:"Relíquia tecnológica",default:true},{action:"completo",label:"Saque completo"}],

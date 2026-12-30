@@ -309,7 +309,7 @@ async function escolherUso(ator) {
   if (!V2) return null;
   const opcoes = usosDe(ator)
     .map((u, i) => `<option value="${u.chave}" ${i ? "" : "selected"}>${u.rotulo}</option>`).join("");
-  const r = await V2.wait({
+  const r = await V2.wait({ classes: ["sd-dialogo"],
     window: { title: "Gastar Ponto de Força" },
     content:
       `<div class="form-group"><label>Em quê?</label><select name="uso">${opcoes}</select></div>` +

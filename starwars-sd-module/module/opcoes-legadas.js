@@ -25,7 +25,7 @@ export function conferirLegadas(){
   const conteudo="<p>As regras compartilhadas ficam em Configurações do módulo → Space Dragon. Os valores em uso foram preservados.</p><ul>"+linhas.join("")+"</ul><p>Confirmar arquiva o aviso e preserva os valores antigos. Para rever as regras antes, feche a janela.</p>";
   const dialog=globalThis.foundry?.applications?.api?.DialogV2;
   if(!dialog) return ui.notifications.warn("Confira as opções antigas de Star Wars nas configurações do Space Dragon.");
-  return dialog.confirm({window:{title:"Opções antigas de Star Wars"},content:conteudo,defaultYes:false,
+  return dialog.confirm({ classes: ["sd-dialogo"],window:{title:"Opções antigas de Star Wars"},content:conteudo,defaultYes:false,
     rejectClose:false}).then(async ok=>{
       if(ok) await game.settings.set(antigo,"opcoesConferidas",true);
     });
