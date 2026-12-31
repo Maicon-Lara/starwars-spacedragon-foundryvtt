@@ -17,7 +17,7 @@ Foundry faz o papel do livro básico.
 
 1. Instale o sistema **Old Dragon 2e** (2.0 ou mais novo; conferido no 2.6.1).
 2. Instale o módulo **Space Dragon** (1.54.0 ou mais novo; recomendado a
-   **1.78.0** ou mais nova, que traz o tema completo, a macro de rolar atributos
+   **1.79.0** ou mais nova, que traz o tema completo, a macro de rolar atributos
    e a janela de disparo só com as munições da arma).
 3. Em *Instalar Módulo*, cole o manifesto:
 
@@ -71,10 +71,10 @@ efeitos dele.
 - **Arsenal Galáctico.** As 49 armas com 80 perfis de munição. Os perfis da
   mesma arma dividem o saldo, e o QdV pergunta o modo no disparo.
 - **Tema "ficha impressa" com a paleta Star Wars.** Com a opção *Ficha no
-  estilo da impressa* do Space Dragon ligada pelo Mestre, fichas, chat, livro de
-  regras, compêndios e janelas ganham as cores do livro (a faixa do espaço e o
-  amarelo do crawl), no claro e no escuro. Desligada, tudo fica com o visual do
-  sistema.
+  estilo da impressa* do Space Dragon, que vem ligada de fábrica com este módulo
+  (Space Dragon 1.79.0 ou mais novo), fichas, chat, livro de regras, compêndios e
+  janelas ganham as cores do livro (a faixa do espaço e o amarelo do crawl), no
+  claro e no escuro. O Mestre pode desligar; aí tudo fica com o visual do sistema.
 
 Do Space Dragon, e valendo aqui do mesmo jeito:
 
