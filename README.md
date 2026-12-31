@@ -17,7 +17,7 @@ Foundry faz o papel do livro básico.
 
 1. Instale o sistema **Old Dragon 2e** (2.0 ou mais novo; conferido no 2.6.1).
 2. Instale o módulo **Space Dragon** (1.54.0 ou mais novo; recomendado a
-   **1.75.0** ou mais nova, que traz o tema completo, a macro de rolar atributos
+   **1.77.0** ou mais nova, que traz o tema completo, a macro de rolar atributos
    e a janela de disparo só com as munições da arma).
 3. Em *Instalar Módulo*, cole o manifesto:
 
@@ -81,7 +81,9 @@ Do Space Dragon, e valendo aqui do mesmo jeito:
 - **Rolar atributos.** A macro *Rolar atributos* (compêndio de macros do Space
   Dragon, pasta *Ferramentas da mesa*) rola 3d6 seis vezes no chat e grava na
   ficha do token selecionado depois da distribuição, nos campos que este
-  suplemento usa (Ciência, Intelecto, Comunicação).
+  suplemento usa (Ciência, Intelecto, Comunicação). Desde o Space Dragon 1.77
+  ela soma o ajuste fixo da espécie ("+2 em Força, −2 em Comunicação" do
+  Wookiee, por exemplo).
 - **Munição na janela de disparo.** Com o QdV, a janela de disparo mostra só as
   munições da arma, inclusive os perfis do Arsenal, com a certa já escolhida.
   A ficha mostra o dano do blaster e o rola sem somar Força.
